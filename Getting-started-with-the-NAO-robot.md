@@ -1,4 +1,4 @@
-<img width="200px" align="right" src="/itech-utwente/I-Tech-Lab/wiki/images/nao/nao.png">
+<img width="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/nao/nao.png">
 
 # Getting started with the NAO robot
 

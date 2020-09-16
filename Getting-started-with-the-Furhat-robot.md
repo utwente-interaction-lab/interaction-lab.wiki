@@ -1,6 +1,6 @@
 # Getting started with the Furhat robot
 
-<img width="300px" align="right" src="/itech-utwente/I-Tech-Lab/wiki/images/furhat/furhat.png">
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/furhat/furhat.png">
 
 The [Furhat robot](https://furhatrobotics.com/furhat-robot/) is a life-size robot head on a fixed base. It uses a small internal projector to display an animated face on the outer shell. This allows quite a realistic human face and very detailed facial expressions. The robot has no body and limbs, so it cannot do animations and gestures. However, it can engage with users through gaze, speech and facial expressions. It is ideal for user studies involving face-to-face conversations.
 
