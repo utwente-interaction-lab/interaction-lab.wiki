@@ -4,6 +4,9 @@ The wiki is currently under construction. In time, we will update it with inform
 
 Please contact the lab manager [Daniel Davison](mailto:d.p.davison@utwente.nl) if you have any questions.
 
+# Reserving equipment
+The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
+
 # Tutorials
 * [[Getting started with the NAO robot]]
 * [[Getting started with the Pepper robot]]
