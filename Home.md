@@ -1,12 +1,12 @@
 # Welcome to the Interaction Lab Wiki
 
-**Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
-
-The Wiki is under construction. We regularly update the Wiki and add more detailed information and documentation about using the lab's equipment and software.
+The Interaction Lab brings together I-Tech students and HMI researchers to collaborate on all things that involve the use and creation of interactive technology. As part of your I-Tech courses and projects you will often be working with all kinds of different facilities that fall under our lab. This Wiki is the central starting point for everything lab-related. We regularly update the Wiki and add more detailed information and documentation about using the lab's equipment and software.
 
 [Daniel Davison](mailto:d.p.davison@utwente.nl) is the lab manager. The lab is located on the second floor of the [Zilverling](https://goo.gl/maps/H6Cy33bijsM191Q57), room ZI-2070. 
 
 Your input is very welcome! Please contact the lab manager if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
+
+**Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
 
 # Reserving equipment
 The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
