@@ -1,8 +1,12 @@
-# Welcome to the Interaction Lab wiki
+# Welcome to the Interaction Lab Wiki
 
-The wiki is currently under construction. In time, we will update it with information and documentation about reserving and using the lab's equipment and software.
+**Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
 
-Please contact the lab manager [Daniel Davison](mailto:d.p.davison@utwente.nl) if you have any questions.
+The Wiki is under construction. We regularly update the Wiki and add more detailed information and documentation about using the lab's equipment and software.
+
+[Daniel Davison](mailto:d.p.davison@utwente.nl) is the lab manager. The lab is located on the second floor of the [Zilverling](https://goo.gl/maps/H6Cy33bijsM191Q57), room ZI-2070. 
+
+Your input is very welcome! Please contact the lab manager if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
 
 # Reserving equipment
 The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
