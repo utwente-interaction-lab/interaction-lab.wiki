@@ -4,7 +4,7 @@ The Interaction Lab brings together I-Tech students and HMI researchers to colla
 
 [Daniel Davison](mailto:d.p.davison@utwente.nl) is the lab manager. The lab is located on the second floor of the [Zilverling](https://goo.gl/maps/H6Cy33bijsM191Q57), room ZI-2070. 
 
-Your input is very welcome! Please contact the lab manager if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
+Your input is very welcome! Please contact the lab manager or create a [GitHub issue](https://github.com/utwente-interaction-lab/interaction-lab/issues) if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
 
 **Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
 
