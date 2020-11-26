@@ -13,7 +13,7 @@ This can be used, for example, to provide a haptic feedback when interacting wit
 
 # In the box
 
-The box contains the board with the speakers and embedded Leap Motion, a power adapter and various USB cables. There is also a USB stick with all required software and SDKs.
+The box contains the board with the speakers and embedded Leap Motion, a power adapter and various USB cables. There is also a USB stick with all required software and SDKs. Note that you should use these specific software versions, the latest ones from the website may not work correctly for our UHEV-1 device.
 
 [[images/ultrahaptics/box.jpg]]
 [[images/ultrahaptics/contents.jpg]]
