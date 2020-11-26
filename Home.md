@@ -12,9 +12,14 @@ Your input is very welcome! Please contact the lab manager or create a [GitHub i
 The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
 
 # Tutorials
+
+**Robots**
 * [[Getting started with the NAO robot]]
 * [[Getting started with the Pepper robot]]
 * [[Getting started with the Furhat robot]]
+
+**Haptics**
+* [[Getting started with the Ultrahaptics]]
 
 # Unity Assets
 We have a curated collection of [Unity game assets](https://github.com/utwente-interaction-lab/unity-assets) available to use in your projects. This includes models, textures, prefabs, scripts, scenes, etc. 
