@@ -1,8 +1,8 @@
-<img width="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/quest/quest1.jpg">
-<img width="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/quest/quest2.jpg">
+
+<img height="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/quest/quest2.jpg">
+<img height="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/quest/quest1.jpg">
 
 # Getting started with the Oculus Quest
-
 The Quest 1 and Quest 2 are standalone headsets from Oculus/Facebook. They offer a great all-in-one user experience because they can operate wirelessly without a PC and can be deployed easily in almost any location. The Quest uses inside-out 6-DOF tracking with 4 camera's on the headset. In practice this works quite well, although the controllers may lose tracking if they are out of view from the headset. Additionally, there is experimental support for [hand tracking](https://developer.oculus.com/documentation/unity/unity-handtracking/) without controllers. The headsets run on embedded Android and have good support for Unity development. However, they are obviously less powerful than a gaming PC, so the complexity and graphics of the project need to be adjusted accordingly. The battery lasts for around 2 hours, but can be charged with a USB battery pack for prolonged sessions.
 
 The Quest 1 (black) was released in 2019 and was replaced with the Quest 2 (white) in 2020. The main differences in favour of the Q2 are:
