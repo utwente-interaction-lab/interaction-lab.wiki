@@ -40,11 +40,11 @@ After launching IntelliJ for the first time, it shows a `Welcome` screen. You ar
 # Installing the SDK
 Follow the [installation process](https://docs.furhat.io/getting_started/) outlined in the official documentation. We highlight some important steps below.
 
-You must first create a developer account and [request access to the SDK](https://furhat.io/). Mention that you are from the University of Twente and are following a course by Daniel Davison. We have informed the Furhat team that our students will be working with the SDK this week, so I expect them to respond quickly. If not, please contact [Daniel Davison](mailto:d.p.davison@utwente.nl) to get a copy of a pre-registered SDK (limited availability).
+You must first create a developer account and [request access to the SDK](https://furhat.io/). Mention that you are from the University of Twente and are following a course that uses the Furhat. Do not wait till the last moment as it may take some time for the Furhat team to process your request.
 
 [[images/furhat/request-sdk-access.png]]
 
-You will receive an e-mail with an invitiation to register a developer account. Follow the steps on the registration page. When you have created your account, use it to log in and [download](https://furhat.io/downloads) the latest version of the SDK for your operating system.
+You will then receive an e-mail with an invitiation to register a developer account. Follow the steps on the registration page. When you have created your account, use it to log in and [download](https://furhat.io/downloads) the latest version of the SDK for your operating system.
 
 [[images/furhat/download.png]]
 
