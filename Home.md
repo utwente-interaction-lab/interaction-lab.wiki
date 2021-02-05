@@ -30,3 +30,6 @@ Let us know if you have created your own assets that you would like to include h
 
 # Mixed / Virtual / Augmented Reality in Unity
 If you are getting started with XR/VR/AR development in Unity, check out the various device-specific tutorials and head over to our [collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics) to get started quickly.
+
+# High Performance Computing Cluster
+* [[Working with the DSI computation cluster]]
