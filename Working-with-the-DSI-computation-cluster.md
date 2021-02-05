@@ -1,6 +1,6 @@
 # Guide for experiments related to NLP/NLG
 
-<img height="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/hpcc/rack.jpg">
+<img height="400px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/hpcc/rack.jpg">
 
 This guide contains notes on setting up everything for working with BERT (language model) on the computing cluster of the UT, which is managed by Digital Society Institute (DSI), formerly known as CTIT. 
 
