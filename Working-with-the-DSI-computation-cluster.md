@@ -72,7 +72,9 @@ Before installing or running anything, double-check that you are running the rig
 
 ## Python library transformers
 To work with BERT we need Python library transformers (by huggingface). [Transformers documentation](https://huggingface.co/transformers/). 
-Transformers uses either pytorch or tensorflow for the back-end. In this guide we use pytorch.
+Transformers uses either pytorch or Tensorflow for the back-end. In this guide we use pytorch.
+
+If you want to use CUDA and Tensorflow, check out [this compatibility overview](https://stackoverflow.com/questions/50622525/which-tensorflow-and-cuda-version-combinations-are-compatible).
 
 To install Transformers, follow the regular [installation instructions](https://huggingface.co/transformers/installation.html).
 
