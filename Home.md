@@ -18,6 +18,9 @@ The lab has a bunch of equipment available that you can use for your projects. W
 * [[Getting started with the Pepper robot]]
 * [[Getting started with the Furhat robot]]
 
+**Virtual Agents**
+* [Creating interactive dialogues with virtual agents in Unity](https://github.com/AgentsUnited/documentation/wiki)
+
 **Haptics**
 * [[Getting started with the Ultrahaptics]]
 
