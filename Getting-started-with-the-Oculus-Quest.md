@@ -39,6 +39,11 @@ Now you are all set to create your scene using the Oculus Integration tools. Whe
 
 To run your scene on the headset make sure it is connected with USB and developer mode is enabled. Then select from the main menu `File -> Build and Run`. It should now show up in the headset's app list under "Unknown Sources", you can disconnect the USB cable and play with your scene. Alternatively, for quick testing you can use `OVR Build tools` from the main menu `Oculus -> OVR Build -> OVR Build APK And Run`.
 
+# Returning the device
+Please undo any (software) modifications you have made. If necessary you should perform a factory reset and login to the device with the Oculus Test user before returning it. Please remember to charge the device before returning it.
+
+Warning: If you have logged in to the headset with your personal Facebook account, make sure you do a factory reset! If not, the next user may gain access to your Facebook.
+
 # Other resources
 There are many excellent online tutorials on how to develop for Oculus Quest headsets. For example:
 - [Oculus Quest 2 Development Setup With Unity (Oculus Integration)](https://www.youtube.com/watch?v=YwFXQeBmxZ4)
