@@ -53,6 +53,7 @@ Unzip the contents of the file `Furhat-SDK-xxx-1.xx.x.zip` somewhere to your har
 [[images/furhat/unzipped.png]]
 
 # Running the SDK
+> Note: The new Furhat SDK Desktop Launcher will open graphically. In the app you click ``launch SDK``. If you are using an older version, proceed as described below. 
 
 Open a terminal and navigate to the `<YOUR-FURHAT-INSTALL-DIRECTORY>`. 
 
