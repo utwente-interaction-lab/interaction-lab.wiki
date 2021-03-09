@@ -21,7 +21,7 @@ The lab has various disinfection supplies available and a few "mobile COVID kits
 * Alcohol spray bottle & tissues (for cleaning large objects / surfaces like tables, chairs, etc)
 * Disposable gloves (mandatory when physical contact with participant is required)
 * Disposable paper eye masks (for VR/AR headsets)
-* [[Using the UV cleanbox]]
+* [An Ultraviolet disinfection box](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Using-the-UV-cleanbox)
 
 # Reserving equipment
 
