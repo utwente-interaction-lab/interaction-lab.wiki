@@ -2,7 +2,7 @@
 
 This UV cleanbox  is for disinfecting your equipment. It is suitable primarily for VR headsets but can also be used with other devices that fit inside like tablets, smartphones, wearables, etc. It works by blasting the item from all directions with UltraViolet light to kill surface germs, and hot air to reduce moisture. The UV light is emitted from the central white cone, but there may still be areas where the UV light cannot reach or penetrate on your headset. 
 
-> *WARNING*: You should use the cleanbox as an additional disinfection method! 
+> **WARNING**: You should use the cleanbox as an additional disinfection method! 
 
 That means: only use it in addition to existing protocols for hygiene and disinfections like health checklists, hand disinfectant, alcohol wipes, disposable face masks and eye masks, disposable gloves, social distancing, etc. It is not a replacement for properly disinfecting your equipment; instead the cleanbox is an extra barrier on top of everything else to further reduce the risk of spreading the COVID virus.
 
