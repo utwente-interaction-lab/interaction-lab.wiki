@@ -11,28 +11,39 @@ Your input is very welcome! Please contact the lab manager or create a [GitHub i
 # Reserving equipment
 The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
 
-# Tutorials
+# Robots
 
-**Robots**
+The lab has several robots that you can use for your projects, check out the full list [here](https://hmi-utwente.github.io/). Below are some tutorials to get you started with the most popular robots:
+
 * [[Getting started with the NAO robot]]
 * [[Getting started with the Pepper robot]]
 * [[Getting started with the Furhat robot]]
 
-**Virtual Agents**
+# Virtual Agents
+
+Virtual agents can be a great way to add a human embodiment to your project. In I-Tech and HMI we have quite some experience building conversational agents. Check out the following tutorial:
+
 * [Creating interactive dialogues with virtual agents in Unity](https://github.com/AgentsUnited/documentation/wiki)
 
-**Haptics**
+# Haptics
+
+With haptics you add the modality of touch as part of your interaction. Although most implementations are custom-built (using e.g. vibration motors) we have some off-the-shelf products for you to use:
+
 * [[Getting started with the Ultrahaptics]]
 
-**Virtual Reality**
+# Virtual Reality and Augmented Reality
+
+Many of our projects use Virtual Reality to immerse users in a 3D virtual world. The lab has a wide variety of headsets including HTC Vive, HTC Vive Pro Eye, Valve Index, HP Reverb G2, Oculus Quest (2), Microsoft Hololens (2). The following resources should help get you started:
+
 * [[Getting started with the Oculus Quest]]
+* [Our collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics
 
 # Unity Assets
-We have a curated collection of [Unity game assets](https://github.com/utwente-interaction-lab/unity-assets) available to use in your projects. This includes models, textures, prefabs, scripts, scenes, etc. 
+We have a curated collection of open source [Unity game assets](https://github.com/utwente-interaction-lab/unity-assets) available to use in your projects. This includes models, textures, prefabs, scripts, scenes, etc. that have been created as part of projects and courses.
 Let us know if you have created your own assets that you would like to include here.
 
-# Mixed / Virtual / Augmented Reality in Unity
-If you are getting started with XR/VR/AR development in Unity, check out the various device-specific tutorials and head over to our [collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics) to get started quickly.
-
 # High Performance Computing Cluster
+
+I-Tech and HMI have access to the DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
+
 * [[Working with the DSI computation cluster]]
