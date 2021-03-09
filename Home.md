@@ -36,7 +36,7 @@ With haptics you add the modality of touch as part of your interaction. Although
 Many of our projects use Virtual Reality to immerse users in a 3D virtual world. The lab has a wide variety of headsets including HTC Vive, HTC Vive Pro Eye, Valve Index, HP Reverb G2, Oculus Quest (2), Microsoft Hololens (2). The following resources should help get you started:
 
 * [[Getting started with the Oculus Quest]]
-* [Our collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics
+* [Our collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics)
 
 # Unity Assets
 We have a curated collection of open source [Unity game assets](https://github.com/utwente-interaction-lab/unity-assets) available to use in your projects. This includes models, textures, prefabs, scripts, scenes, etc. that have been created as part of projects and courses.
