@@ -27,6 +27,12 @@ The lab has various disinfection supplies available and a few "mobile COVID kits
 
 The lab has a bunch of equipment available that you can use for your projects. We are currently evaluating the reservation and registration procedure, always include the [lab manager](mailto:d.p.davison@utwente.nl) in your request. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/)
 
+# Gather Town
+
+HMI and I-Tech have a license for [Gather Town](https://gather.town/), a social meeting platform. Check out the tutorials below to see if this platform is something for you:
+
+* [[Getting started with Gather Town]]
+
 # Robots
 
 The lab has several robots that you can use for your projects, check out the full list [here](https://hmi-utwente.github.io/). Below are some tutorials to get you started with the most popular robots:
