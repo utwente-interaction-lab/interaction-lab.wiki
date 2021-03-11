@@ -1,12 +1,14 @@
 <img width="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/gathertown/gathertown.png">
 
-[Gather Town](https://gather.town/) is a virtual video and audio conferencing platform. Unlike typical meetings in Teams or Zoom, Gather Town is more similar to a top-down 2-dimensional game (like Pokemon, Diablo, Balder's Gate, etc.) You can walk around in the virtual world and talk to people who are nearby you. It is ideal for small informal meetings, social gatherings, project- and group-based work, poster sessions, ... basically whenever multiple smaller groups of people interact simultaneously. An impression of how this looks in practice:
+[Gather Town](https://gather.town/) is a virtual video and audio conferencing platform. Unlike typical meetings in Teams or Zoom, Gather Town is more similar to a top-down 2-dimensional game (like Pokemon, Diablo, Balder's Gate, etc.) You can walk around in the virtual world and talk to people who are nearby you. It is ideal for small informal meetings, social gatherings, project- and group-based work, poster sessions, ... basically whenever multiple smaller groups of people interact simultaneously. 
 
-[[images/gathertown/demo.gif]]
+The free version of Gather Town supports up to 25 people simultaneously. Contact Daniel Davison for more information or if you want to schedule a larger event: HMI and I-Tech have a license for up to 50 people.
+
+An impression of how this looks in practice:
 
 (Demo video is from the official [Gather Town - About Us](https://gather.town/about) page)
 
-The free version of Gather Town supports up to 25 people simultaneously. Contact Daniel Davison for more information or if you want to schedule a larger event: HMI and I-Tech have a license for up to 50 people.
+[[images/gathertown/demo.gif]]
 
 # Your first steps
 
@@ -34,9 +36,9 @@ Take a few minutes to get yourself accustomed to the user interface and controls
 
 "Private spaces" are an exception to the interaction distance. When entering a private space you can see and hear everyone else within the same space, but nobody outside it. This is ideal for talking privately in a crowded area, or for having simultaneous group discussions. A private space is usually around a table/chairs and is often (but not always) recognisable by a slightly darker-coloured rectangle, as seen on the screenshot below.
 
-[[images/gathertown/private-spaces.png]]
-
 > **Note**: Even though it is called a "private space", anyone can actually listen to your conversation just by walking into the same space. Take care not to discuss anything sensitive!
+
+[[images/gathertown/private-spaces.png]]
 
 When entering a private space the surrounding area will darken and the private space will light up. You will also get a notification at the bottom of your screen. Private spaces overrule the regular interaction distance; this allows you to have group discussions where people sit further apart. For example, see the below situation where user "Daniel" and "Other person" are sitting far apart, but because they are in the same private space they can still see and hear each other.
 
