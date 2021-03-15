@@ -18,11 +18,11 @@ Press the "+" to add a new room, and give it a name (press enter to confirm).
 
 In the "Create New Room" dialogue, select "Start with a template". Then select the "conference-poster-room-12" or "conference-poster-room-24" to create your new room for 12 or 24 posters, respectively. The new room will have the necessary private areas already set up with dummy posters (the section below shows how to replace the dummy posters with actual posters).
 
-[[images/gathertowm/new-room.png]]
+[[images/gathertown/new-room.png]]
 
 Your new room should look something like this. The numbered purple squares indicate private areas where your guests can discuss their poster with visitors. 
 
-[[images/gathertowm/poster-room-mapmaker.png]]
+[[images/gathertown/poster-room-mapmaker.png]]
 
 ## Making the room accessible
 
@@ -30,7 +30,7 @@ First go back to your main room where people usually enter your space. You will 
 
 For example, in the screenshot below, we have added two portal tiles to the doorway labelled "Posters". Stepping on one of these tiles will teleport a person to the entrance of our poster room.
 
-[[images/gathertowm/portal-tile.png]]
+[[images/gathertown/portal-tile.png]]
 
 Don't forget to press the save icon in the top menu when you are done. Head over to [your space](https://gather.town/app/) to test whether everything works as planned.
 
@@ -40,11 +40,11 @@ Posters can be added to the room in the map maker or [directly from within the a
 
 First delete the existing (dummy) poster: From your main map maker menu select the "Object Mode" and enable the "Eraser Mode". Now lick on a tile with the poster you'd like to erase. Keep in mind that the underlying private area and impassable area will remain intact.
 
-[[images/gathertowm/erase-object.png]]
+[[images/gathertown/erase-object.png]]
 
 To add a new poster, first disable the "Eraser Mode" and from the left menu select "+" under "Objects". In the search bar, search for "poster" and click the "Poster Set" object. From the "Object Interactions" select "Embedded image".
 
-[[images/gathertowm/add-poster.png]]
+[[images/gathertown/add-poster.png]]
 
 There are several fields you should fill (ask your attendees to prepare the necessary files):
 
@@ -57,6 +57,6 @@ There are several fields you should fill (ask your attendees to prepare the nece
 
 When you have filled the fields, press "Select" and position the poster set over one of the empty areas in the room. A semi-transparent preview will be shown when you move your mouse around. Make sure that the poster aligns with the red impassible tiles and the purple private area tiles. Click the mouse to place it.
 
-[[images/gathertowm/place-poster.png]]
+[[images/gathertown/place-poster.png]]
 	
 As always, make sure to press the save icon in the main menu after you are satisfied with the changes. Head over to your space in the app to check out how the poster looks.
