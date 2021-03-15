@@ -46,14 +46,14 @@ To add a new poster, first disable the "Eraser Mode" and from the left menu sele
 
 [[images/gathertown/add-poster.png]]
 
-There are several fields you should fill (ask your attendees to prepare the necessary files):
+There are several fields you should fill (ask your attendees to [prepare the necessary files](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Preparing-poster-materials-for-Gather-Town)):
 
-* In the "Image" field: upload the main high-resolution poster. This is the image that will be shown full-screen when people press "x" to open the poster
-* In the "Preview image" field: upload a small preview of the poster. This is the image that will be shown at the bottom of people's screen when they stand nearby the poster, along with the "Press x to view poster" message. The preview image will be scaled to about 450 pixels wide, and will display the top 100 pixels of the image.
+* In the "Image" field: upload the main high-resolution poster (e.g. `poster-full.png`). This is the image that will be shown full-screen when people press "x" to open the poster
+* In the "Preview image" field: upload a small preview of the poster (e.g. `poster-preview.png`). This is the image that will be shown at the bottom of people's screen when they stand nearby the poster, along with the "Press x to view poster" message. The preview image will be scaled to 433 pixels wide, and will display the top 100 pixels of the image.
 * The "Activation distance": this is the distance that people stand from a poster to see the "Press x to view poster" message. Setting it at 0 means that only people in the private area will be able to view a poster. Setting it to 1 (default) means that people 1 tile outside the poster private area can still see it, but will obviously not be able to interact with the poster presenter. (In the default poster rooms you should not set it higher than 1, as it will cause overlap with other nearby posters)
 * Under "Advanced options":
-	* In the "Object image" field: upload the image for the poster board object that will be shown in-game to people walking in the room. The image must be png (because of transparency) and must be exactly 96x160 pixels (to cover the 3x5 tiles of poster + private area). If you leave this blank it will show a default poster board with a generic poster preview.
-	* In the "Active image" field: upload the image for the poster board object that will be shown when people are nearby, when the "Press x to view poster" message is shown. This often includes a yellow highlighted box around the poster so people know which one they are selecting. If you leave this blank it will show the default poster board.
+	* In the "Object image" field: upload the image for the poster board object that will be shown in-game to all people walking in the room (e.g. `poster-stand.png`). The image must be png (because of transparency) and must be exactly 96x160 pixels (to cover the 3x5 tiles of poster + private area). If you leave this blank it will show a default poster board with a generic poster preview.
+	* In the "Active image" field: upload the image for the poster board object that will be shown to people who are nearby (e.g. `poster-stand-active.png`). This image is displayed when the "Press x to view poster" message is shown. It is good practice to include a yellow highlighted box around the poster so people know which one they are selecting. If you leave this blank it will show the default poster board.
 
 When you have filled the fields, press "Select" and position the poster set over one of the empty areas in the room. A semi-transparent preview will be shown when you move your mouse around. Make sure that the poster aligns with the red impassible tiles and the purple private area tiles. Click the mouse to place it.
 
