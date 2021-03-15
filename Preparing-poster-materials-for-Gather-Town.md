@@ -24,14 +24,14 @@ The event organiser will ask you to prepare the following files for your poster 
 * No transparent background (it will become black)
 * File size: 3MB max
 * File type: PNG or JPG (PDF not supported!) 
-* File name: [ID]-poster-full.png
+* File name: [your-id]-poster-full.png
 
 **Poster preview popup** - (Optional) The popup box has a wide aspect ratio (433:100). The image will be scaled so that the width fits the popup box. It shows the top part of the uploaded image and will add a scrollbar if there is more vertical content. If you do not provide a preview image, a scaled down image of the main poster will be used.
 
 * Minimum resolution: 433 pixels wide and 100 pixels high (for ideal aspect ratio without scrolling)
 * No transparent background
 * File type: PNG or JPG
-* File name: [ID]-poster-preview.png
+* File name: [your-id]-poster-preview.png
 
 **Poster stand & thumbnail** - (Optional) The stand includes the poster miniature, the poster board backdrop and the square transparent private space in front of the poster stand. The dimensions are very strict, since it must fit exactly in the allotted space in the Gather Town room. You can use one of the existing default images as a basis for your poster stand, and just edit in your own poster: [green](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(green)%20%5B3x5%5D.png) [black](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(black).png) [blue](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(blue).png) [orange](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(orange).png) [purple](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(purple).png) [red](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(red)%20%5B3x5%5D.png) [white](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20set%20(white)%20%5B3x5%5D.png) [lime](https://github.com/gathertown/mapmaking/blob/master/assets/conference/poster%20setpiece%20(lime).png). If you do not provide a poster stand one of the default images will be used instead.
 
@@ -41,8 +41,8 @@ Include two variants of your poster stand: the regular version that all visitors
 * Max resolution for poster miniature: 80 pixels wide and 48 pixels high (this *just* fits on the poster board)
 * The lower part of the poster stand (where the private space is) **must** be semi-transparent
 * File type: PNG
-* File name for regular poster stand: [ID]-poster-stand.png 
-* File name for active poster stand: [ID]-poster-stand-active.png
+* File name for regular poster stand: [your-id]-poster-stand.png 
+* File name for active poster stand: [your-id]-poster-stand-active.png
 
 [[images/gathertown/poster-files.png]]
 
