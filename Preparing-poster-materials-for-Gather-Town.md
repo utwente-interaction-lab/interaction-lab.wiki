@@ -48,4 +48,4 @@ Include two variants of your poster stand: the regular version that all visitors
 
 Create a zip with the four files and send it to the event organiser along with your assigned (group) ID. The organiser will then upload your poster to the assigned location.
 
-An example of a prepared poster, poster preview and poster stand with thumbnail can be downloaded [here]().
+[An example of a prepared poster, poster preview and poster stand with thumbnail can be downloaded here](https://raw.githubusercontent.com/wiki/utwente-interaction-lab/interaction-lab/images/gathertown/example-poster-package.zip).
