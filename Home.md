@@ -32,6 +32,8 @@ The lab has a bunch of equipment available that you can use for your projects. W
 HMI and I-Tech have a license for [Gather Town](https://gather.town/), a social meeting platform. Check out the tutorials below to see if this platform is something for you:
 
 * [[Getting started with Gather Town]]
+* [[Hosting poster sessions in Gather Town]]
+* [[Preparing poster materials for Gather Town]]
 
 # Robots
 
