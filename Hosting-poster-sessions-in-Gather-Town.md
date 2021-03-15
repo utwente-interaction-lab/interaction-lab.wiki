@@ -2,7 +2,7 @@
 
 [Gather Town](https://gather.town) is suitable for hosting interactive events like poster sessions. This page lists some tips & tricks when preparing such an event. To learn more about the Gather Town application, [start here](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Gather-Town).
 
-> Note that the HMI/I-Tech space already has a poster room set up for 24 posters, and a licence for up to 50 simultaneous users
+> Note that the HMI/I-Tech space already has a poster room set up for 24 posters, and a license for up to 50 simultaneous users
 
 To host your event you will need to create your own space based on a template that contains poster rooms. For example, the pre-built "basic conference" and "deluxe conference" are suitable for this. 
 
