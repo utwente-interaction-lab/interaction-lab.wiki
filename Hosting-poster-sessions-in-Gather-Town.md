@@ -46,7 +46,7 @@ To add a new poster, first disable the "Eraser Mode" and from the left menu sele
 
 [[images/gathertown/add-poster.png]]
 
-There are several fields you should fill (ask your attendees to [prepare the necessary files](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Preparing-poster-materials-for-Gather-Town)):
+There are several fields you should fill (ask your attendees to [prepare the necessary files](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Preparing-poster-materials-for-Gather-Town). An example is [here](https://raw.githubusercontent.com/wiki/utwente-interaction-lab/interaction-lab/images/gathertown/example-poster-package.zip).):
 
 * In the "Image" field: upload the main high-resolution poster (e.g. `poster-full.png`). This is the image that will be shown full-screen when people press "x" to open the poster
 * In the "Preview image" field: upload a small preview of the poster (e.g. `poster-preview.png`). This is the image that will be shown at the bottom of people's screen when they stand nearby the poster, along with the "Press x to view poster" message. The preview image will be scaled to 433 pixels wide, and will display the top 100 pixels of the image.
