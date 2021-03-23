@@ -37,7 +37,7 @@ The event organiser will ask you to prepare the following files for your poster 
 
 Include two variants of your poster stand: the regular version that all visitors will see & the "active / highlighted" version that nearby visitors will see. The active version typically has a yellow border around the poster to indicate that it can be interacted with.
 
-* Exact resolution for entire poster stand: 96 pixels wide and 160 pixels high
+* Exact resolution for entire poster stand: 96 pixels wide and 160 pixels high (or 160 pixels wide, if your organiser allows XL poster stands)
 * Max resolution for poster miniature: 80 pixels wide and 48 pixels high (this *just* fits on the poster board)
 * The lower part of the poster stand (where the private space is) **must** be semi-transparent
 * File type: PNG
