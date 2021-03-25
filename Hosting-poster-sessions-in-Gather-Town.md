@@ -4,7 +4,7 @@
 
 # Using a pre-built space with a poster room
 
-> Note that the HMI/I-Tech space already has a poster room set up for 24 posters, and a license for up to 50 simultaneous users. Ask the lab manager for details.
+> Note that the HMI/I-Tech space already has a poster room set up for several posters, and a license for up to 50 simultaneous users. Ask the lab manager for details.
 
 To host your event you will need to create your own space based on a template that contains poster rooms. For example, the pre-built "basic conference" and "deluxe conference" are suitable for this. 
 
