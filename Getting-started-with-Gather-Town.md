@@ -48,7 +48,7 @@ When entering a private space the surrounding area will darken and the private s
 
 A powerful feature of Gather Town are the editing tools: you can completely customise your space however you want! For example: custom background images, room layouts, objects and decorations, private spaces, etc.
 
-The [official documentation](https://support.gather.town/help/mapmaker) is a good place to start.
+The [official documentation](https://support.gather.town/help/mapmaker) and [tutorial videos](https://www.youtube.com/watch?v=nQLPdZ489Bw&list=PL1kH0DAGlAzARA4fovEAfsPfnHUCcQtWv) are a good place to start.
 
 # Making an account
 
