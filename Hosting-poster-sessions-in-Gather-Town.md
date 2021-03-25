@@ -38,7 +38,7 @@ Don't forget to press the save icon in the top menu when you are done. Head over
 
 # Adding custom posters
 
-Posters can be added to the room in the map maker or [directly from within the app](https://support.gather.town/help/objects#objects-101). We'll cover the map maker here, since it seems a bit quicker and more intuitive. 
+Posters can be added to the room in the [map maker](https://support.gather.town/help/mapmaker) or [directly from within the app](https://support.gather.town/help/objects#objects-101). We'll cover the map maker here, since it seems a bit quicker and more intuitive. 
 
 First delete the existing (dummy) poster: From your main map maker menu select the "Object Mode" and enable the "Eraser Mode". Now lick on a tile with the poster you'd like to erase. Keep in mind that the underlying private area and impassable area will remain intact.
 
