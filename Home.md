@@ -1,6 +1,6 @@
 # Welcome to the Interaction Lab Wiki
 
-The Interaction Lab brings together I-Tech students and HMI researchers to collaborate on all things that involve the use and creation of interactive technology. As part of your I-Tech courses and projects you will often be working with all kinds of different facilities that fall under our lab. This Wiki is the central starting point for everything lab-related. We regularly update the Wiki and add more detailed information and documentation about using the lab's equipment and software.
+The Interaction Lab brings together I-Tech and CreaTe students and HMI researchers to collaborate on all things that involve the use and creation of interactive technology. As part of your I-Tech courses and projects you will often be working with all kinds of different facilities that fall under our lab. This Wiki is the central starting point for everything lab-related. We regularly update the Wiki and add more detailed information and documentation about using the lab's equipment and software.
 
 [Daniel Davison](mailto:d.p.davison@utwente.nl) is the lab manager. The lab is located on the second floor of the [Zilverling](https://goo.gl/maps/H6Cy33bijsM191Q57), room ZI-2070. 
 
@@ -29,7 +29,7 @@ The lab has a bunch of equipment available that you can use for your projects. W
 
 # Gather Town
 
-HMI and I-Tech have a license for [Gather Town](https://gather.town/), a social meeting platform. Check out the tutorials below to see if this platform is something for you:
+We have a license for [Gather Town](https://gather.town/), a social meeting platform. Check out the tutorials below to see if this platform is something for you:
 
 * [[Getting started with Gather Town]]
 * [[Hosting poster sessions in Gather Town]]
@@ -45,7 +45,7 @@ The lab has several robots that you can use for your projects, check out the ful
 
 # Virtual Agents
 
-Virtual agents can be a great way to add a human embodiment to your project. In I-Tech and HMI we have quite some experience building conversational agents. Check out the following tutorial:
+Virtual agents can be a great way to add a human embodiment to your project. We have quite some experience building conversational agents. Check out the following tutorial:
 
 * [Creating interactive dialogues with virtual agents in Unity](https://github.com/AgentsUnited/documentation/wiki)
 
@@ -68,6 +68,6 @@ Let us know if you have created your own assets that you would like to include h
 
 # High Performance Computing Cluster
 
-I-Tech and HMI have access to the DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
+Our students and researchers can request access to the DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
 
 * [[Working with the DSI computation cluster]]
