@@ -8,7 +8,7 @@ Your input is very welcome! Please contact the lab manager or create a [GitHub i
 
 **Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
 
-# Assembling Interaction Lab support team
+# Looking for student assistants
 
 To keep running smoothly, we have a lot of small jobs and tasks where students can help out. This includes things like: exploring and documenting new smart technology, updating and maintaining inventory and reservation information, building and maintaining basic static webpages, building custom software tools, designing 3D assets, implementing demo's and writing accompanying tutorials / documentation, contributing to and maintaining our public wiki and GitHub. 
 
