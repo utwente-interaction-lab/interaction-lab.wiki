@@ -8,6 +8,12 @@ Your input is very welcome! Please contact the lab manager or create a [GitHub i
 
 **Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
 
+# Assembling Interaction Lab support team
+
+To keep running smoothly, we have a lot of small jobs and tasks where students can help out. This includes things like: exploring and documenting new smart technology, updating and maintaining inventory and reservation information, building and maintaining basic static webpages, building custom software tools, designing 3D assets, implementing demo's and writing accompanying tutorials / documentation, contributing to and maintaining our public wiki and GitHub. 
+
+Please approach Daniel Davison (d.p.davison@utwente.nl) if you are interested in a flexible and diverse student assistant position as part of the growing Interaction Lab. Remuneration will go through the standard [UT Flex](https://www.utwente.nl/en/hr/ut-flex/) job system.
+
 # User studies during COVID
 
 Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Always consult with your supervisor and the lab manager regarding the proper procedures.
