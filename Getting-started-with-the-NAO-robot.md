@@ -43,7 +43,8 @@ When Choregraphe has started, you will see an empty project.
 
 [[images/nao/new-project.png]]
 
-First, we need to configure to use a virtual NAO robot, instead of the default Pepper. Go to `Edit -> Preferences` in the menu bar and click on tab `Virtual Robot` and select `NAO H25 (V6)` and press OK. Press OK again if you are asked to restart the robot.
+First, we need to configure to use a (virtual) NAO robot, instead of the default Pepper. Go to `Edit -> Preferences` in the menu bar and click on tab `Virtual Robot` and select `NAO H25 (V6)` and press OK. Press OK again if you are asked to restart the robot.
+If you choose to use a virtual robot, please keep in mind that not all functions are accessible, such as object recognition or age estimation. 
 
 [[images/nao/select-virtual-robot.png]]
 
@@ -51,6 +52,29 @@ Click on `Connection -> Connect to virtual robot` from the menu bar. You should 
 
 [[images/nao/connect-virtual.png]]
 [[images/nao/connected.png]]
+
+If you want to use the physical Nao, start by removing the hatch on back of the head of Nao to plug the ethernet cable. 
+Connect the other end to your router or laptop. 
+Press the center button on Nao's chest to have him tell you its IP-address. 
+Enter this in the search bar of your browser to access Nao's Web page. It will ask you for a user name and passowrd. 
+
+[[images/nao/connect-physical.png]]
+
+If they haven't been set before, the default is 'nao' for both input boxes. 
+If you enter the right credentials, you will access Nao's Web page where you can adjust some settings, such as its language, volume or connect it to the Wi-Fi. 
+If the Nao has not been configured before, please use [configuration guide](http://doc.aldebaran.com/2-1/nao/first_conf.html#getting-started) provided by Aldebaran. 
+
+[[images/nao/connected-physical.png]]
+
+To connect your Nao to the Wi-Fi (which is strongly recommended when Nao is supposed to move), press the global icon. 
+Tap on the Wi-Fi network that you would like to connect to and if necessary, enter the credentials. Click the 'Connect' button. 
+If you have succesfully connected to the network, you can remove the ethernet cable and continue working without it. 
+
+[[images/nao/connected-wifi.png]]
+
+Now move to Choregraphe and click 'Connection -> Connect to...' and select your Nao. 
+
+# Start programming Nao
 
 Make your first program by letting NAO dance. First, in the `Box libraries` area, navigate to `Entertainment -> Dances -> NAO` and drag the `Disco` dance to the main editor canvas. It now appears as an action box that you can use in the flow of your program.
 
