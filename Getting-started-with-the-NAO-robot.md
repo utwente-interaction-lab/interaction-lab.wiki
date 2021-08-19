@@ -77,12 +77,22 @@ Now move to Choregraphe and click 'Connection -> Connect to...' and select your 
 # Start programming Nao
 
 Make your first program by letting NAO dance. First, in the `Box libraries` area, navigate to `Entertainment -> Dances -> NAO` and drag the `Disco` dance to the main editor canvas. It now appears as an action box that you can use in the flow of your program.
+The 'Box libraries' area contains folders with pre-programmed actions grouped according to their functions. For example, the movement folder consists of actions to make Nao move or switch position. 
+It is also possible to create your own box library using the 'new box library' button. Box libraries are especially useful for repetitvely used actions.  
 
 [[images/nao/add-dance.png]]
 
 Then you must connect this action box to the flow of the program, by connecting its `onStart` trigger to the main `onStart`. Do this by dragging a line from the top-left play icon in the main editing canvas to the play icon in the Disco action.
+If there's no follow-up action, you can also connect the 'onStopped' trigger to the main 'onStopped' on the top-right of the screen. 
 
 [[images/nao/connect-dance.png]]
+
+Some action boxes allow you to adjust parameters. In order to see the default parameters or adjust them, click the tool on the bottom-left of the box. A window will open that shows you the paramaters available for that action to adjust. 
+
+[[images/nao/adjust-parameters.png]][[images/nao/adjust-available-parameters.png]]
+
+By double-clicking an action box, you will open the script editor or a timeline window. This depends on which action you double click. Animations will open a timeline screen, while logics and the like open the script editor.  
+The script editor allows you to adjust the code to your wishes. The timeline screen enables you to create your own animations as well. If you would like to learn more about how to create animations, please visit the reference provided at the bottom of this page.
 
 Now play your script by pressing the play button in the main toolbar or by pressing F5. You should see the virtual robot performing a dance.
 
@@ -93,6 +103,7 @@ Now play your script by pressing the play button in the main toolbar or by press
 # Next steps
 
 Head over to the [official documentation](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/choregraphe-suite) for more details on [moving the robot's joints](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/choregraphe-suite/main-panels/robot-view) and [creating and editing animations](https://developer.softbankrobotics.com/nao6/naoqi-developer-guide/choregraphe-suite/mastering-movements).
+In case you prefer watching videos over reading, [this playlist](https://www.youtube.com/playlist?list=PLma9tC7VHPpi8Bz4i2P5FuMlfMhjZ3nJ-) hepls you through the basic principles of programming Nao using Choregraphe. 
 
 While editing animations it may help to turn `autonomous life` off.
 
