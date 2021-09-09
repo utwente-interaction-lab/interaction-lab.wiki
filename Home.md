@@ -4,7 +4,7 @@ The Interaction Lab brings together I-Tech and CreaTe students and HMI researche
 
 [Daniel Davison](mailto:d.p.davison@utwente.nl) is the lab manager. The lab is located on the second floor of the [Zilverling](https://goo.gl/maps/H6Cy33bijsM191Q57), room ZI-2070. 
 
-General contact e-mail address: [mailto:interaction-lab-eemcs@utwente.nl](interaction-lab-eemcs@utwente.nl)
+General contact e-mail address: [interaction-lab-eemcs@utwente.nl](mailto:interaction-lab-eemcs@utwente.nl)
 
 Your input for this Wiki is very welcome! Please contact the lab manager or create a [GitHub issue](https://github.com/utwente-interaction-lab/interaction-lab/issues) if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
 
