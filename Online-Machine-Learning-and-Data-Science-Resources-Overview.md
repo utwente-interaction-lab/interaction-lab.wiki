@@ -16,7 +16,7 @@ Open-source options. There are so many open-source options in the space of machi
 
 ## Data Visualization 
  
- Data Visualization can be done on a number of platforms with both code-heavy and code light options.  If you need a data set to get started with or learn from https://www.kaggle.com/ is a site with many data sets, the site also has learning resources to help you. Data visualization is a step in the Data Science Methodology process. Remember that garbage in, garbage out, so clean data is a must. 
+ Data Visualization can be done on a number of platforms with both code-heavy and code light options.  If you need a data set to get started with or learn from https://www.kaggle.com/ is a site with many data sets, the site also has learning resources to help you. Data visualization is a step in the Data Science Methodology process. Remember that garbage in, garbage out, so clean data is a must. Many of the tools will help you with the data preparation step and the data understanding step , like the process of data exploration, data cleaning and data transformation. 
  
 For data visualization, there are code integration options like using python with Jupiter notebooks and then using a visualization tool like matplotlib, seaborn or PixieDust. When using large data sets, it is advisable to use Jupiter notebooks or clean your data in a separate step to avoid slowing yourself down by running heavy data processing more often than you need to. 
  
@@ -29,7 +29,8 @@ Tableau desktop, public and online, is a drag and drop system with a dashboard d
 Microsoft Power BI is a dashboard and report drag and drop system, there is a free trial available for anyone but no special student option (at time of writing). The system layout is similar to other Microsoft products so will be familiar to most. The documentation is at https://docs.microsoft.com/en-us/power-bi/. For reports there are accessibility options built-in, see https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports for more information. 
  
 ## Computer Vision 
-There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. 
+There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. there are many opportunities for this technology so it may be helpful to ask yourself and your team about the possible impact can be. a few questions to get you started are: Does testing show that all races, genders and ages are equally accurate? If not, how may that impact your application/deployment? What are the consequences if the application/deployment misidentify someone? Are there mitigations we can put in place? 
+
  
 Scikit-image is an open-source library for python that lets you process images. The gallery is a good starting point https://scikit-image.org/docs/dev/auto_examples/index.html. If you can not find your starting point in the gallery then the user guide may be more useful, https://scikit-image.org/docs/stable/user_guide.html. 
 
@@ -109,5 +110,5 @@ AWS has Amazon Lex for its conversational interface. See  https://aws.amazon.com
 Google has a chatbot API that you can learn at https://developers.google.com/chat/quickstart/apps-script-bot.  
 
 
-**As more resources are found they will be added. **
+**As more resources are found they will be added.**
 
