@@ -43,7 +43,7 @@ When Choregraphe has started, you will see an empty project.
 
 [[images/nao/new-project.png]]
 
-First, we need to configure to use a (virtual) NAO robot, instead of the default Pepper. Go to `Edit -> Preferences` in the menu bar and click on tab `Virtual Robot` and select `NAO H25 (V6)` and press OK. Press OK again if you are asked to restart the robot.
+It might be necessary to configure to use a (virtual) NAO robot, instead of the default Pepper robot. Go to `Edit -> Preferences` in the menu bar and click on tab `Virtual Robot` and select `NAO H25 (V6)` and press OK. Press OK again if you are asked to restart the robot.
 If you choose to use a virtual robot, please keep in mind that not all functions are accessible, such as object recognition or age estimation. 
 
 [[images/nao/select-virtual-robot.png]]
