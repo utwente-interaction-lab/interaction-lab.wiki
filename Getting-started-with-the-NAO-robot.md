@@ -20,7 +20,7 @@ Install the downloaded file (the default settings should be fine). You may see i
 
 [[images/nao/installation.png]]
 
-Launch Choregraphe after installation. You may get several popups from your firewall, make sure you allow all programs access on the network (e.g. qilaunch.exe, naoqi.exe, choregraphe-bin.exe)
+Launch Choregraphe after installation. You may get several popups from your firewall, make sure you **allow all programs** access on the network (e.g. qilaunch.exe, naoqi.exe, choregraphe-bin.exe). If you don't do this, Choregraphe will not work correctly and you will need to manually update your firewall rules later (or disable it)!
 
 [[images/nao/firewall.png]]
 
