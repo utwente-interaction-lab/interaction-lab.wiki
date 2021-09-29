@@ -13,7 +13,7 @@ If you [use or collect Personally Identifiable Information (PII)](https://www.ut
 
 # To gain student access
  
-IBM Watson has student access via CAS Benelux and the IBM Academic Initiative. Go to[the IBM Academic Initiative] (https://www.ibm.com/academic/home) and register with your UTwente email to get lite access. The [tutorials library](https://cloud.ibm.com/docs?tab=tutorials) and has many demos, use the filters on the side to narrow down the search.  From cloud.ibm.com --> catalog (in the upper bar, Right side) you can add services to your workspace. 
+IBM Watson has student access via CAS Benelux and the IBM Academic Initiative. Go to [the IBM Academic Initiative] (https://www.ibm.com/academic/home) and register with your UTwente email to get lite access. The [tutorials library](https://cloud.ibm.com/docs?tab=tutorials) and has many demos, use the filters on the side to narrow down the search.  From cloud.ibm.com --> catalog (in the upper bar, Right side) you can add services to your workspace. 
  
 Microsoft Azure has student access standard with your UTwente email. From the [Azura website](https://portal.azure.com/) you can log in and download software. https://docs.microsoft.com/ --> learn --> browse the full catalog, which will bring you to a search bar that lets you look for tutorials related to your task. Microsoft has a robust learning catalog for most of the products available. 
  
@@ -27,11 +27,11 @@ Open-source options. There are so many open-source options in the space of machi
 
 # Data Visualization 
  
- Data Visualization can be done on a number of platforms with both code-heavy and code light options. If you need a data set to get started with or learn from https://www.kaggle.com/ is a site with many data sets, the site also has learning resources to help you. Data visualization is a step in the Data Science Methodology process. Remember that garbage in, garbage out, so clean data is a must. Many of the tools will help you with the data preparation step and the data understanding step, like the process of data exploration, data cleaning and data transformation. 
+ Data Visualization can be done on a number of platforms with both code-heavy and code light options. If you need a data set to get started with or learn from [kaggle](https://www.kaggle.com/) is a site with many data sets, the site also has learning resources to help you. Data visualization is a step in the Data Science Methodology process. Remember that garbage in, garbage out, so clean data is a must. Many of the tools will help you with the data preparation step and the data understanding step, like the process of data exploration, data cleaning and data transformation. 
  
 For data visualization, there are code integration options like using python with Jupiter notebooks and then using a visualization tool like matplotlib, seaborn or PixieDust. When using large data sets, it is advisable to use Jupiter notebooks or clean your data in a separate step to avoid slowing yourself down by running heavy data processing more often than you need to. 
  
-[D3JS](https://d3js.org/) is a library for JavaScript that has a robust inspirations library and tutorials are available at https://github.com/d3/d3/wiki/Tutorials. There is a notebook option for this option from[Observable](https://observablehq.com/).  
+[D3JS](https://d3js.org/) is a library for JavaScript that has a robust inspirations library and tutorials are available at https://github.com/d3/d3/wiki/Tutorials. There is a notebook option for this option from [Observable](https://observablehq.com/).  
   
 For software options with less coding, there are several options. 
 
@@ -43,21 +43,21 @@ Microsoft Power BI is a dashboard and report drag and drop system, there is a fr
 There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. there are many opportunities for this technology so it may be helpful to ask yourself and your team about the possible impact can be. a few questions to get you started are: Does testing show that all races, genders and ages are equally accurate? If not, how may that impact your application/deployment? What are the consequences if the application/deployment misidentify someone? Are there mitigations we can put in place? 
 
  
-Scikit-image is an open-source library for python that lets you process images. The gallery is a good starting point https://scikit-image.org/docs/dev/auto_examples/index.html. If you can not find your starting point in the gallery then the user guide may be more useful, https://scikit-image.org/docs/stable/user_guide.html. 
+Scikit-image is an open-source library for python that lets you process images. The [gallery](https://scikit-image.org/docs/dev/auto_examples/index.html) is a good starting point. If you can not find your starting point in the gallery then the [user guide](https://scikit-image.org/docs/stable/user_guide.html) may be more useful. 
 
 To convert between OpenCV and scikit-image or vis-versa see https://scikit-image.org/docs/dev/user_guide/data_types.html#working-with-opencv
 
-OpenCV (https://opencv.org/)  is another good option that is more geared towards faces and this makes it useful in Interaction Technologies, this tutorial is a good start https://realpython.com/face-recognition-with-python/ with this extension being relevant if you want to use a webcam https://realpython.com/face-detection-in-python-using-a-webcam/ . 
+OpenCV (https://opencv.org/)  is another good option that is more geared towards faces and this makes it useful in Interaction Technologies, this tutorial is a good start https://realpython.com/face-recognition-with-python/ with this extension being relevant if you want to use a webcam https://realpython.com/face-detection-in-python-using-a-webcam/. 
 
 Google cloud vision AI at https://cloud.google.com/vision has several built-in options or objects and faces. (Requires credit card even for free use) 
 
 Deep AI https://deepai.org/machine-learning-model/facial-expression-recognition. Does very poorly on age prediction as well as other demographic information. It is also bad at predicting emotion in quick testing with a younger white woman’s face. 
 
-Media Pipe https://google.github.io/mediapipe/ is an option that has face detection, face mesh, iris, hand and poses tracking. This option also has Model cards available; more info can be found in https://dl.acm.org/doi/10.1145/3287560.3287596 .  
+[Media Pipe]( https://google.github.io/mediapipe/) is an option that has face detection, face mesh, iris, hand and pose tracking. This option also has [Model cards](https://dl.acm.org/doi/10.1145/3287560.3287596) available. 
 
 IBM no longer does face recognition in Watson or any other platform. 
 
-AWS Rekognition https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc (5000 images free per month for 12 months). This AWS service requires a credit card for free use. 
+[AWS Rekognition] (https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc) is the ASW option and has 5000 images free per month for 12 months. This AWS service requires a credit card for free use. 
 
 
 # ASR (Automatic Speech Recognition) and STT (Speech To Text) 
