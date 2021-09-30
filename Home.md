@@ -74,3 +74,12 @@ A large part of what we do in CreaTe and ITech is recognising and interpreting/u
 Alternatively, our students and researchers can request access to the on-campus DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
 
 * [[Working with the DSI computation cluster]]
+
+
+
+# Getting started with electronics
+The InteractionLab currently does not have the necessary equipment to use lower-level electronics (temperature sensors, microcontrollers). This is a guide if you do need to use them. Where to find good resources but also where you can work and lend/buy the components necessary. 
+
+*[Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
+
+
