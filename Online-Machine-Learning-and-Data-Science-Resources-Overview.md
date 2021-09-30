@@ -2,7 +2,7 @@
 
 [[images/cloud-ml-ds/big-four.png]]
 
-As part of our interactive projects we often need to run Machine Learning or other Data Science models to detect and interpret human behaviour. While you can often do that on your own computer or on the [DSI cluster](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Working-with-the-DSI-computation-cluster), it can be helpful to use tools available on the various cloud compute platforms. The "big four" cloud platforms (IBM Watson, Microsoft Azure, Amazon Web Services, Google Cloud) each offer some specialised tools. The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not excessive but can act as a starting point for projects. 
+As part of our interactive projects we often need to run Machine Learning or other Data Science models to detect and interpret human behaviour. While you can often do that on your own computer or on the [DSI cluster](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Working-with-the-DSI-computation-cluster), it can be helpful to use tools available on the various cloud computing platforms. The "big four" cloud platforms (IBM Watson, Microsoft Azure, Amazon Web Services, Google Cloud) each offer some specialized tools. The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not excessive but can act as a starting point for projects. 
 
 # Ethics and GDPR
 As with many new technologies, the implementation and its ramifications are not fully known. Make sure to do your due diligence when it to come vetting the data sets that underpin the technology you are using and possible unintended negative outcomes. 
@@ -35,9 +35,9 @@ For data visualization, there are code integration options like using python wit
   
 For software options with less coding, there are several options. 
 
-Tableau desktop, public and online, is a drag and drop system with a dashboard display system that lets you make visualizations and has one-year free licenses (with free renewal) available for students at https://www.tableau.com/academic/students#form.  There is inspiration at the [Gallery](https://public.tableau.com/en-us/gallery/?tab=viz-of-the-day&type=viz-of-the-day) and tutorials are available via the e-learning community that you gain access to with a student account (info in the email you get when you sign up).  Tableau prep has data flow options that can help you clean and prep your data for visualizing, this is also available via the student account.  A quick [start guide and free training](https://www.tableau.com/learn/training/20212) are available.
+Tableau desktop, public and online, is a drag and drop system with a dashboard display system that lets you make visualizations and has one-year free licenses (with free renewal) available for students at https://www.tableau.com/academic/students#form.  There is inspiration at the [Gallery](https://public.tableau.com/en-us/gallery/?tab=viz-of-the-day&type=viz-of-the-day) and tutorials are available via the e-learning community that you gain access to with a student account (info in the email you get when you sign up).  Tableau Prep has data flow options that can help you clean and prep your data for visualizing, this is also available via the student account.  A quick [start guide and free training](https://www.tableau.com/learn/training/20212) are available.
  
-Microsoft Power BI is a dashboard and report drag and drop system, there is a free trial available for anyone but no special student option (at time of writing). The system layout is similar to other Microsoft products so will be familiar to most.[Documentation](https://docs.microsoft.com/en-us/power-bi/) and [accessible reports](https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports) are available. 
+Microsoft Power BI is a dashboard and report drag and drop system, there is a free trial available for anyone but no special student option (at time of writing). The system layout is similar to other Microsoft products so will be familiar to most.[Documentation](https://docs.microsoft.com/en-us/power-bi/) and information on [accessible reports](https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports) are available. 
  
 # Computer Vision 
 There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. there are many opportunities for this technology so it may be helpful to ask yourself and your team about the possible impact can be. a few questions to get you started are: Does testing show that all races, genders and ages are equally accurate? If not, how may that impact your application/deployment? What are the consequences if the application/deployment misidentify someone? Are there mitigations we can put in place? 
@@ -49,9 +49,9 @@ To convert between OpenCV and scikit-image or vis-versa see https://scikit-image
 
 OpenCV (https://opencv.org/)  is another good option that is more geared towards faces and this makes it useful in Interaction Technologies, this tutorial is a good start https://realpython.com/face-recognition-with-python/ with this extension being relevant if you want to use a webcam https://realpython.com/face-detection-in-python-using-a-webcam/. 
 
-Google cloud vision AI at https://cloud.google.com/vision has several built-in options or objects and faces. (Requires credit card even for free use) 
+[Google cloud vision AI](https://cloud.google.com/vision) has several built-in options or objects and faces. (Requires credit card even for free use) 
 
-Deep AI https://deepai.org/machine-learning-model/facial-expression-recognition. Does very poorly on age prediction as well as other demographic information. It is also bad at predicting emotion in quick testing with a younger white woman’s face. 
+[Deep AI](https://deepai.org/machine-learning-model/facial-expression-recognition) does very poorly on age prediction as well as other demographic information. It is also bad at predicting emotion in quick testing with a younger white woman’s face. 
 
 [Media Pipe]( https://google.github.io/mediapipe/) is an option that has face detection, face mesh, iris, hand and pose tracking. This option also has [Model cards](https://dl.acm.org/doi/10.1145/3287560.3287596) available. 
 
@@ -66,11 +66,11 @@ Cloud test to speech (Google) is an API that returns a transcript of an audio fi
 	
 AWS has Amazon Transcribe which has (the free Tier is 60 min per month so this may not work well for a student project where prototyping and testing are on a short time frame but more intensively). https://aws.amazon.com/transcribe/getting-started/ is the get started guide, with additional links to more information.  This AWS service requires a credit card for free use. 
 
-In IBM cloud there is Speech to text via the speech to text service (add it via Catalog) see https://cloud.ibm.com/docs/speech-to-text?topic=speech-to-text-gettingStarted for a getting started guide. Dutch is supported and the lite plan has 500 minutes per month. 
+In IBM cloud there is Speech to text via the speech to text service (add it via Catalog) see the [getting started guide] (https://cloud.ibm.com/docs/speech-to-text?topic=speech-to-text-gettingStarted). Dutch is supported and the lite plan has 500 minutes per month. 
 
-Microsoft has Speech to Text under cognitive services, https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/index-speech-to-text has the documentation. Dutch is supported and the free Instance has 5 audio hours per month. 
+Microsoft has Speech to Text under cognitive services, this services documentation can be found [here](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/index-speech-to-text). Dutch is supported and the free Instance has 5 audio hours per month. 
 
-DeepSpeech is an open-source option that is supported by Mozilla. See https://github.com/mozilla/DeepSpeech/wiki for the GitHub and  https://medium.com/visionwizard/train-your-own-speech-recognition-model-in-5-simple-steps-512d5ac348a5 for a tutorial. The documentation can be found at https://deepspeech.readthedocs.io/en/r0.9/. 
+DeepSpeech is an open-source option that is supported by Mozilla. See the [GitHub](https://github.com/mozilla/DeepSpeech/wiki) and [tutorial](train-your-own-speech-recognition-model-in-5-simple-steps-512d5ac348a5) for more information. The documentation can be found at https://deepspeech.readthedocs.io/en/r0.9/. 
 
 Once you have your transcript you can apply sentiment analysis or other NLP components. 
 
@@ -86,37 +86,35 @@ Amazon Polly can be found at https://aws.amazon.com/polly/
 
 Microsoft text to speech is at https://azure.microsoft.com/en-us/services/cognitive-services/text-to-speech/#overview.
 
-TTS is an open-source option that comes with pre-trained models that has a high life-like quality. https://github.com/mozilla/TTS . Here is a sample https://soundcloud.com/user-565970875/pocket-article-wavernn-and-tacotron2.  
+TTS is an open-source option that comes with pre-trained models that has a high life-like quality. [Github](https://github.com/mozilla/TTS) and a [Sample] (https://soundcloud.com/user-565970875/pocket-article-wavernn-and-tacotron2).  
  
 # Natural Language Processing (NLP) 
  
 ## Sentiment Analysis
 Sentiment analysis is when a text is analyzed to determine if the options and/or writer's attitude on the topic is positive, negative or neutral.  
 
-NLTK (natural language tool kit) library for python (https://www.nltk.org/) 
-https://www.guru99.com/nltk-tutorial.html.  NLTK can help you do this, https://www.kaggle.com/ngyptr/python-nltk-sentiment-analysis is a tutorial in Python 3, https://www.datacamp.com/community/tutorials/simplifying-sentiment-analysis-python  is an additional tutorial. 
+[NLTK](https://www.nltk.org/) (natural language tool kit) library for python.  
+There is a [Kaggle](https://www.kaggle.com/ngyptr/python-nltk-sentiment-analysis) tutorial in Python 3, https://www.datacamp.com/community/tutorials/simplifying-sentiment-analysis-python is an additional tutorial. 
 
 
 # Non-verbal speech understanding 
 	
 ## Eye-tracking 
 	
-PyGaze http://www.pygaze.org/ is an open-source python option.  
+[PyGaze](http://www.pygaze.org/) is an open-source python option.  
 
 PsychoPy has capabilities for eye tracking. Building Experiments in PsychoPy chapter 19: Add eye-tracking to your experiment may be useful, code can be found at https://study-sagepub-com.ezproxy2.utwente.nl/psychology/resources/peirce-macaskill-building-experiments-in-psychopy 
-
-https://nbviewer.jupyter.org/github/gestaltrevision/python_for_visres/blob/master/index.ipynb 
  
 # Chatbot 
 There are several options for chatbot platforms, all big 4 have a chatbot system but there are also easy-to-use options outside of that.  When you are choosing a chatbot platform think about how complex the interaction needs to be, where it will be deployed (slack, word press, a website or Twitter) and if you need it to work in multiple languages (if your client or brief is for a Dutch audience it may be useful to see it the platform you are working with can help you build for them).  
  
-For a Twitter chatbot that is simple, Tracery is a nice option. http://www.crystalcodepalace.com/traceryTut.html is a tutorial that can help you get comfortable with the grammar.  
+For a Twitter chatbot that is simple, Tracery is a nice option. This [tutorial](http://www.crystalcodepalace.com/traceryTut.html) can help you get comfortable with the grammar.  
  
 Microsoft has a quick (40 minutes) tutorial at https://docs.microsoft.com/en-us/learn/modules/how-build-basic-chatbot/2-create-chatbot. This can help you get started and then you can adapt to your project. 
  
-IBM has its chatbot in Watson Assistant. Use https://cloud.ibm.com/docs/assistant?topic=assistant-getting-started. Watson supports Dutch and English.  
+IBM has its chatbot in [Watson Assistant](https://cloud.ibm.com/docs/assistant?topic=assistant-getting-started). Watson supports Dutch and English.  
  
-AWS has Amazon Lex for its conversational interface. See  https://aws.amazon.com/lex/getting-started/?nc=sn&loc=4  for a getting started guide.  You will need an Amazon account not just an AWS account for training.
+AWS has [Amazon Lex](https://aws.amazon.com/lex/getting-started/?nc=sn&loc=4) for its conversational interface. You will need an Amazon account not just an AWS account for training.
  
 Google has a chatbot API that you can learn at https://developers.google.com/chat/quickstart/apps-script-bot.  
 
