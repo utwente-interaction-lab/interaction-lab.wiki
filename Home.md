@@ -80,6 +80,6 @@ Alternatively, our students and researchers can request access to the on-campus 
 # Getting started with electronics
 The InteractionLab currently does not have the necessary equipment to use lower-level electronics (temperature sensors, microcontrollers). This is a guide if you do need to use them. Where to find good resources but also where you can work and lend/buy the components necessary. 
 
-*[Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
+* [Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
 
