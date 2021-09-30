@@ -13,7 +13,7 @@ If you [use or collect Personally Identifiable Information (PII)](https://www.ut
 
 # To gain student access
  
-IBM Watson has student access via CAS Benelux and the IBM Academic Initiative. Go to [the IBM Academic Initiative] (https://www.ibm.com/academic/home) and register with your UTwente email to get lite access. The [tutorials library](https://cloud.ibm.com/docs?tab=tutorials) and has many demos, use the filters on the side to narrow down the search.  From cloud.ibm.com --> catalog (in the upper bar, Right side) you can add services to your workspace. 
+IBM Watson has student access via CAS Benelux and the IBM Academic Initiative. Go to [the IBM Academic Initiative](https://www.ibm.com/academic/home) and register with your UTwente email to get lite access. The [tutorials library](https://cloud.ibm.com/docs?tab=tutorials) and has many demos, use the filters on the side to narrow down the search.  From cloud.ibm.com --> catalog (in the upper bar, Right side) you can add services to your workspace. 
  
 Microsoft Azure has student access standard with your UTwente email. From the [Azura website](https://portal.azure.com/) you can log in and download software. https://docs.microsoft.com/ --> learn --> browse the full catalog, which will bring you to a search bar that lets you look for tutorials related to your task. Microsoft has a robust learning catalog for most of the products available. 
  
