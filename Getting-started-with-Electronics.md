@@ -1,7 +1,7 @@
-### **Introduction**
+# Introduction
 The InteractionLab currently does not have the necessary equipment to use lower-level electronics (temperature sensors, microcontrollers). This is a guide if you do need to use them. Where to find good resources but also where you can work and lend/buy the components necessary.
 
-### **Resources to get started with**
+# Resources to get started with
 An easy way to get started with electronics is googling the idea that you have. Or divide it into smaller parts and integrate those later. But if you want some general inspiration or help some YouTube channels might help. Some are more in-depth than others. Some more general channels that focus on using digital stuff like microcontrollers and digital sensors are:
 [Adreas Spiess](https://www.youtube.com/c/AndreasSpiess)
 [DroneBot workshop](https://www.youtube.com/channel/UCzml9bXoEM0itbcE96CB03w)
@@ -23,17 +23,17 @@ If you want some fun channels related to electronics for inspiration there are l
 [Allen pan-sufficiently advanced](https://www.youtube.com/channel/UCVS89U86PwqzNkK2qYNbk5A)
 [William Osman](https://www.youtube.com/c/williamosman)
 
-### **Where to get components**
+# Where to get components
 
-**_Campus_**
-**Stores**
+## Campus
+### Stores
 There are a few places where you can get resources for your electronics projects. The easier place is Stores. Stores is located in the Starbucks at the O&O Square and is usually open during the break from 12:45 to 13:30 on weekdays. They sell a lot of small components and if you want to check what they have you can go to https://www.stores.utwente.nl/. They are comparable in price to aliexpress but you can physically pick and get components which mean if they have it you have it immediately available.
 
-**SmartXP**
+### SmartXP
 If you want to borrow components on campus you can go to the smartXP located in the Zilverling. At the counter in the back, you can ask to borrow stuff with your student card. To see what is available to borrow you can go to https://smartxpwiki.ewi.utwente.nl/doku.php. You can also go here if you have something that needs to be laser cut or 3d printed.
 
 
-**_Online_**
+### Online
 Besides places on campus, there are also lots of places online where you can get Components. They can vary in delivery time, price and collection size.  
 
 
@@ -103,9 +103,9 @@ Pros ✅ | Cons ❌
 | <ul><li>Free shipping above €50,-</li><li>Fast delivery</li><li>Large collection</li></ul>| <ul><li>Can be expensive</li></ul> |
 
 
-### **Where to work**
+# Where to work
 
-**Designlab**
+## Designlab
 The designlab is located in the gallery and is a large workspace. Within the Designlab you have the eWorkshop, here you have all the equipment you need to make your circuits and 3D print housings for your project. Some of the equipment they have is:
 
 - 3D printers (resin and FDM)
@@ -119,5 +119,5 @@ The designlab is located in the gallery and is a large workspace. Within the Des
 
 They also have components you can use freely if you don’t use too much. If you do you can ask at the desk. To be able to work in the designlab you have to have had a safety tour which you can ask about at the desk there or mail to designlab@utwente.nl.
 
-**Flexoffice**
+## Flexoffice
 In the hall where the smartXP is located, there is also the ZL A-126 (flexoffice). This is a room where you can work on projects. They have tools you can use there like a soldering iron, lab bench power supply, saws and grippers. If you need any help you can ask Alfred who is located in between the smartXP and flexoffice.
