@@ -6,9 +6,9 @@ Currently, the DOT is used in various fields, like sports, health, ergonomics an
 ## In the box
 After opening the box, you will find a container with five small DOT's. This case is not only a good way to store the sensors, it is also used to charge them by plugging a cable into the side of the container. When looking further, you will also find a small envelope with different patches. These patches can be used to 'glue' the sensors to the skin of a user. Another way to attach the sensors is to use the black bandages that can be found in the 'Xsens DOT' box in the Media Lab. It is recommended to use the bandages since these can be used for an unlimited amount of time. 
 
-<img width="415px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot1.jpg"> <img width="550px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot4.jpg">
+<img width="280px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot1.jpg"> <img width="370px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot4.jpg">
 
-<img width="415px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot2.jpg"> <img width="505px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot6.jpg">
+<img width="280px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot2.jpg"> <img width="340px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/dot6.jpg">
 
 # How to get started
 ## The DOT app
