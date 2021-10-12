@@ -35,7 +35,7 @@ Inside the app, you can create your model with simple pre-made parts, it’s jus
 
 Below are two examples of what the KineXYZ application looks like: [KineXYZ demo](https://www.youtube.com/watch?app=desktop&v=bRVdvstQYVQ) and a [live demo](https://www.youtube.com/watch?v=Tce6pGyvcb0)
 
-<img width="600px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo1.gif"> <img width="600px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo2.gif">
+<img width="350" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo1.gif"> <img width="350px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo2.gif">
 
 
 # Useful links and documents
