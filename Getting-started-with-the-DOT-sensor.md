@@ -37,6 +37,22 @@ Below are two examples of what the KineXYZ application looks like: [KineXYZ demo
 
 <img width="350" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo1.gif"> <img width="350px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/KineXYZ_demo2.gif">
 
+## The Xsens DOT SDK
+1. Download the software [here](https://content.xsens.com/xsens-dot-software-development-kit?hsCtaTracking=71e2a4ee-af10-4508-afd6-0751611c86f2%7C2f4c65bd-777b-4d6a-a352-49a1397fae49). On the website, enter your mail information and the file will be sent to your mailbox.
+2. Extract and open the folder. Open the Xsens DOT SDK Programming Guide for Android. This contains all the information you need to get started with the SDK. The file also contains very useful examples that you can follow to get going with the DOT. The folder also contains a file named `Xsens_DOT_SDK_Core_Android.aar`.
+3. Download Android Studio. Select `file` > `new` > `new project`. From the pop-up select `Empty Activity`. Provide a name and a location, and check if the minimum SDK is at least 26. Click `finish`.
+
+<img width="350px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/androidstudio1.jpg"> <img width="350px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/androidstudio2.jpg">
+
+
+4. Import the AAR file from the download into your environment. Select `file` > `new` > `New Module`. When the pop-up opens, scroll to the bottom and select `Import JAR/AAR Package`, and import the aar. file. If this is not working, refer to the following [site](https://stackoverflow.com/questions/67724242/how-to-import-aar-module-on-android-studio-4-2/67724530#67724530)
+5. Select `File` > `Project structure`. In the pop-up, go to `dependencies` and click on the `+` plus sign. Here, select the `JAr/AAR Dependency` option. Now, specify where your aar package is located, and confirm. 
+
+<img width="350px" src="/utwente-interaction-lab/interaction-lab/wiki/images/DOT/androidstudio3.jpg">
+
+6. Your SDK is now correctly set up!
 
 # Useful links and documents
 The [developer page](https://www.xsens.com/developer?hsCtaTracking=d7bb80c7-d240-49d0-9617-9d27a12dd3d6%7C912fb577-e882-47ec-b893-d4870567f952) on the Xsens website is a good starting point if you want to develop your own application with the DOT sensor. The website provides a user manual, a download link for the Xsens DOT SDK and [useful tutorials](https://tutorial.xsens.com/?_ga=2.153715832.1369582815.1633000750-1110517328.1622199439&_gac=1.194318687.1631276361.Cj0KCQjw7pKFBhDUARIsAFUoMDYYXibAwAJzNLwniTbpVQKIoACXnWnr7E-jRw81qxNaqlJSNd7k-PEaAttkEALw_wcB) to get started with your sensors, with the app, the output data and the SDK environment. More information can be found [here, on the Xsens DOT forum](https://base.xsens.com/knowledgebase/s/xsens-dot-landing-page?language=en_US)
+
+# Comparing different motion sensors
