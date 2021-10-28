@@ -4,6 +4,8 @@
 
 As part of our interactive projects we often need to run Machine Learning or other Data Science models to detect and interpret human behaviour. While you can often do that on your own computer or on the [DSI cluster](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Working-with-the-DSI-computation-cluster), it can be helpful to use tools available on the various cloud computing platforms. The "big four" cloud platforms (IBM Watson, Microsoft Azure, Amazon Web Services, Google Cloud) each offer some specialized tools. The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not excessive but can act as a starting point for projects. 
 
+**Before you get started: before using external data processing tools make sure to get consent from your participants to send the data to that tool, also where possible do not gather, process or use PII. If you do use PII you must make a GRPD registration via the University. Note that audio/video recordings of people are also considered PII. **
+
 # Ethics and GDPR
 As with many new technologies, the implementation and its ramifications are not fully known. Make sure to do your due diligence when it to come vetting the data sets that underpin the technology you are using and possible unintended negative outcomes. 
 
