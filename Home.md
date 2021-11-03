@@ -82,4 +82,8 @@ The InteractionLab currently does not have the necessary equipment to use lower-
 
 * [Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
+# Overview of common study activities
+The InteractionLab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
+*  [Questionnaires](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Questionnaires)
+ 
