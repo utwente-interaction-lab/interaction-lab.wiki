@@ -20,6 +20,7 @@ In addition to the introduces you will need a Consent statement. (you will need 
 * Keep this in simple language. 
 * Keep in mind if underaged individuals will come in contact with your survey.  
 
+## Recommendations for platforms
 There will be additional information coming regarding the recommendations for platforms but currently, the recommendations are
 * Qualtrics online survey tool (for use by staff and students in the BMS faculty) 
 * Students may use their Google account for creating surveys, since it is hosted within the EU.
