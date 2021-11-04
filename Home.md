@@ -27,7 +27,7 @@ The lab has various disinfection supplies available and a few "mobile COVID kits
 
 # Reserving equipment
 
-The lab has a bunch of equipment available that you can use for your projects. Please check the availability and make a reservation: [https://hmi-utwente.github.io/](https://hmi-utwente.github.io/). Reservation requests can be sent to: [interaction-lab-eemcs@utwente.nl](interaction-lab-eemcs@utwente.nl)
+The lab has a bunch of equipment available that you can use for your projects. You check the availability and make a reservation: [https://utwente-interaction-lab.github.io/reservations.html](https://utwente-interaction-lab.github.io/reservations.html). If the equipment is not listed or if you have questions or remarks please contact us: [interaction-lab-eemcs@utwente.nl](interaction-lab-eemcs@utwente.nl)
 
 # Gather Town
 
