@@ -69,11 +69,12 @@ We have a curated collection of open source [Unity game assets](https://github.c
 Let us know if you have created your own assets that you would like to include here.
 
 # Cloud computing and DSI cluster
-A large part of what we do in CreaTe and ITech is recognising and interpreting/understanding human behaviour. Doing so requires specialised AI and Machine Learning tools, as well as considerable computing power. Many cloud providers offer tools for this, often with free trials for students. Head over to our [[Online Machine Learning and Data Science Resources Overview]] to get started.
+A large part of what we do in CreaTe and ITech is recognising and interpreting/understanding human behaviour. Doing so requires specialised AI and Machine Learning tools, as well as considerable computing power. Many cloud providers offer tools for this, often with free trials for students.
 
-The university also offers the [Virtual Research Environment](https://www.utwente.nl/en/service-portal/research-support/research-support-topics/it-facilities-for-research/virtual-research-environment-vre#virtual-research-environment), which runs in the Microsoft Azure cloud. Alternatively, our students and researchers can request access to the on-campus DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
+The university offers the [Virtual Research Environment](https://www.utwente.nl/en/service-portal/research-support/research-support-topics/it-facilities-for-research/virtual-research-environment-vre#virtual-research-environment), which runs in the Microsoft Azure cloud. Alternatively, our students and researchers can request access to the on-campus DSI cluster, a network of high-performance servers and workstations that can be used for heavy computational tasks. Check out the following tutorials to get started:
 
 * [[Working with the DSI computation cluster]]
+* [[Online Machine Learning and Data Science Resources Overview]]
 
 
 
