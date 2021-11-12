@@ -26,8 +26,7 @@ Example: if your name is "First Middle Lastname" then your AD username is "Lastn
 
 You need to be at the campus or [connected to the VPN of the UT](https://www.utwente.nl/en/service-portal/hardware-software-network/network-eduroam-vpn-etc/vpn-openvpn) if you want ssh access to Korenvliet:
 
-Access Korenvliet by logging in via SSH, use your regular UTwente password when prompted:
-`$ ssh your_ad_username@korenvliet.ewi.utwente.nl`
+Access Korenvliet by logging in via SSH, use your regular UTwente password when prompted. Download [Putty](https://www.putty.org/) if you use Windows. If you use MacOS or Linux you can enter this command in the terminal to connect with SSH: `$ ssh your_ad_username@korenvliet.ewi.utwente.nl`
 
 # Installing prerequisites for working with BERT on Korenvliet 
 We need to make sure our development environment on Korenvliet can successfully run the code/experiments we want to submit to the cluster.
