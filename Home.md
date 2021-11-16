@@ -12,7 +12,7 @@ Your input for this Wiki is very welcome! Please contact the lab manager or crea
 
 # User studies during COVID
 
-Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Please refer to the [general Corona regulations of the UT](https://www.utwente.nl/en/research/themes/resilient/fighting-corona-crisis/UT-corona-regulations.pdf). Always consult with your supervisor and the lab manager regarding the proper procedures.
+Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Please refer to the [general Corona regulations of the UT](https://www.utwente.nl/en/service-portal/health-safety/coronavirus-covid-19/covid-19-information). Always consult with your supervisor and the lab manager regarding the proper procedures.
 
 The lab has various disinfection supplies available and a few "mobile COVID kits" that contain the essentials. Please take what you need and return what is left after your study is completed.
 
