@@ -16,18 +16,21 @@ The following is a list of all available headsets in no apparent order with link
 * Fove
 * ????
 
+see also: [VRcompare](https://vr-compare.com/)
 
 # Specifications per HMD
 The specifications down below are according to the pages referenced.
 
-|                              | Quest 1 <sup>(1)</sup> | Quest 2 <sup>(2)</sup> | Vive <sup>(3)</sup> | Vive Pro <sup>(4)</sup> | Vive Pro Eye <sup>(5)</sup> | Valve Index <sup>(6)</sup> | Fove <sup>(7)</sup> |
-|------------------------------|------------------------|------------------------|---------------------|-------------------------|-----------------------------|----------------------------|---------------------|
-| Resolution<br>T(otal)/ E(ye) |                        |                        |                     |                         |                             |                            |                     |
-| Refresh Rate                 |                        |                        |                     |                         |                             |                            |                     |
-| Weight                       |                        |                        |                     |                         |                             |                            |                     |
-| Tethered                     |                        |                        |                     |                         |                             |                            |                     |
-| Tracking Stations            |                        |                        |                     |                         |                             |                            |                     |
-| Tracking Area                |                        |                        |                     |                         |                             |                            |                     |
+|                         | Fove <sup>(1)</sup> | Valve Index <sup>(2)</sup> | Vive <sup>(3)</sup> | Vive Pro <sup>(4)</sup> | Vive Pro Eye <sup>(5)</sup> | Quest 1 <sup>(6)</sup> | Quest 2 <sup>(7)</sup> |
+|-------------------------|---------------------|----------------------------|---------------------|-------------------------|-----------------------------|------------------------|------------------------|
+| Resolution per Eye      |     1280 × 1440     |         1440 × 1600        |     1080 x 1200     |       1440 × 1600       |         1440 x 1600         |       1440 × 1600      |       1832 × 1920      |
+| Refresh Rate (Hz)       |        70 Hz        |           144 Hz           |        90 Hz        |          90 Hz          |            90 Hz            |          72 Hz         |          72 Hz         |
+| Field of View (degrees) |         100         |             130            |         110         |           110           |             110             |                        |                        |
+| Weight                  |                     |                            |                     |                         |                             |                        |                        |
+| Tethered                |                     |                            |                     |                         |                             |                        |                        |
+| Tracking Stations       |                     |                            |                     |                         |                             |                        |                        |
+| Tracking Area           |                     |                            |                     |                         |                             |                        |                        |
+| Release Date            | 2017-01-22          |                            | 2016-04-05          |                         |                             |                        |                        |
 
 
 
