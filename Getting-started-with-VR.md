@@ -18,21 +18,21 @@ The following is a list of all available headsets in no apparent order with link
 
 see also: [VRcompare](https://vr-compare.com/)
 
+See also: [wikipedia](https://en.wikipedia.org/wiki/Comparison_of_virtual_reality_headsets)
+
 # Specifications per HMD
 The specifications down below are according to the pages referenced.
 
-|                         | Fove <sup>(1)</sup> | Valve Index <sup>(2)</sup> | Vive <sup>(3)</sup> | Vive Pro <sup>(4)</sup> | Vive Pro Eye <sup>(5)</sup> | Quest 1 <sup>(6)</sup> | Quest 2 <sup>(7)</sup> |
-|-------------------------|---------------------|----------------------------|---------------------|-------------------------|-----------------------------|------------------------|------------------------|
-| Resolution per Eye      |     1280 × 1440     |         1440 × 1600        |     1080 x 1200     |       1440 × 1600       |         1440 x 1600         |       1440 × 1600      |       1832 × 1920      |
-| Refresh Rate (Hz)       |        70 Hz        |           144 Hz           |        90 Hz        |          90 Hz          |            90 Hz            |          72 Hz         |          72 Hz         |
-| Field of View (degrees) |         100         |             130            |         110         |           110           |             110             |                        |                        |
-| Weight                  |                     |                            |                     |                         |                             |                        |                        |
-| Tethered                |                     |                            |                     |                         |                             |                        |                        |
-| Tracking Stations       |                     |                            |                     |                         |                             |                        |                        |
-| Tracking Area           |                     |                            |                     |                         |                             |                        |                        |
-| Release Date            | 2017-01-22          |                            | 2016-04-05          |                         |                             |                        |                        |
-
-
+|                            | Fove <sup>(1)</sup>   | Valve Index <sup>(2)</sup>   | HTC Vive <sup>(3)</sup>      | HTC Vive Pro <sup>(4)</sup>  | HTC Vive Pro Eye <sup>(5)</sup> | Oculus Quest 1 <sup>(6)</sup> | Oculus Quest 2 <sup>(7)</sup> |
+|----------------------------|-----------------------|------------------------------|------------------------------|------------------------------|---------------------------------|-------------------------------|-------------------------------|
+| Resolution per Eye         |      1280 × 1440      |          1440 × 1600         |          1080 x 1200         |          1440 × 1600         |           1440 x 1600           |          1440 × 1600          |          1832 × 1920          |
+| Refresh Rate (Hz)          |         70 Hz         |            144 Hz            |             90 Hz            |             90 Hz            |              90 Hz              |             72 Hz             |             72 Hz             |
+| Field of View (degrees)    |          100          |              130             |              110             |              110             |               110               |               90              |               90              |
+| Tethered                   |          Yes          |              Yes             |              Yes             |              Yes             |               Yes               |              Yes              |               No              |
+| Tracking Method            | Fove/SteamVR Stations |     SteamVR 2.0 Stations     |     SteamVR 1.0 Stations     |      SteamVR 2.0 Station     |       SteamVR 2.0 Stations      |            Headset            |            Headset            |
+| Tracking Area*             |         Seated        | 5mx5m (2), up to 10mx10m (4) | 5mx5m (2), up to 10mx10m (4) | 5mx5m (2), up to 10mx10m (4) |   5mx5m (2), up to 10mx10m (4)  |      2mx2m for room-scale     |      2mx2m for room scale     |
+| Game Engine Integrations** |     Unreal, Unity     |         Unreal, Unity        |         Unreal, Unity        |         Unreal, Unity        |          Unreal, Unity          |         Unreal, Unity         |         Unreal, Unity         |
+| Release Date (YYYY-MM-DD)  |       2017-01-22      |          2019-05-01          |          2016-04-05          |          2018-04-05          |            2019-06-06           |           2019-11-18          |           2020-10-13          |
 
 
 
