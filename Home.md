@@ -83,6 +83,10 @@ The InteractionLab currently does not have the necessary equipment to use lower-
 
 * [Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
+# Getting started with controllers
+When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and raspberry pi), these controllers read the sensors, command the actuators and send the data around.
+* [Getting started with controllers](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-controllers)
+
 # Overview of common study activities
 The InteractionLab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
