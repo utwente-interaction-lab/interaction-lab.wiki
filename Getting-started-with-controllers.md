@@ -1,7 +1,7 @@
 
 # Introduction
 
-When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and raspberry pi), these controllers read the sensors, command the actuators and send the data around. For some more in-depth overview of specific components or examples, you can also go to [edwin dertiens site](https://wiki.edwindertien.nl/doku.php). To get the login you can mail [Daniel Davison](mailto:d.p.davison@utwente.nl) 
+When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and raspberry pi), these controllers read the sensors, command the actuators and send the data around. For some more in-depth overview of specific components or examples, you can also go to [edwin dertiens site](https://wiki.edwindertien.nl/doku.php). To get the login you can mail [Daniel Davison](mailto:d.p.davison@utwente.nl). For an introduction on working with electronics components you can also look at [Getting started with Electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics).
 
 # What Controllers are there?
 There are multiple types of controllers, the biggest division is the raspberry pi and the actual microcontrollers. The raspberry pi runs on an operating system and is basically a small computer but does have the ability to read sensors and control actuators with its GPIO header. But since the pi does a lot of other stuff it is not always the best option for time-critical things. Below is an overview of the most commonly used controllers with their pros and cons.
