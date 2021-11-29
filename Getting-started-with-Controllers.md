@@ -85,21 +85,22 @@ UART is related to the normal USB port but is a bit lower level. The communicati
 
 ## I2C (Inter-Integrated Circuit)
 I2C is a protocol used by newer digital sensors and can be used for slow short-distance communication. Just like with UART it used 4 pins:
-Power (3.3V/5V)
-Ground
-SDA (Serial data)
-SCL (Serial Clock)
+* Power (3.3V/5V)
+* Ground
+* SDA (Serial data)
+* SCL (Serial Clock)
+
 With these 4 pins, multiple sensors can be connected since the protocol is a bus where every sensor has its own address. Meaning on the same 4 pins a temperature sensor and an OLED screen can be controlled. But connecting two of the exact same sensors is usually not possible. 
 Almost all sensors that adafruit makes use I2C like for example [this](https://learn.adafruit.com/adafruit-sht31-d-temperature-and-humidity-sensor-breakout) temperature sensor
 
 ## SPI - (Serial Peripheral Interface)
 SPI is related to I2C since it is a bus type interface so multiple sensors can be connected to the same pins. But instead of two wires for communication four are needed and a higher transfer speed. This is useful with sensors that can read data very fast or multiple faster sensors are on the same bus. The six pins used for SPI are;
-Ground
-Power (5V/3.3V)
-SCLK (Serial Clock)
-MOSI (Master Out Slave In) - data output from master (Microcontroller)
-MISO (Master In Slave Out) - data output from slave (Sensor)
-CS/SS (Chip/Slave select) - Indicates that data is received by the master to the slave
+* Ground
+* Power (5V/3.3V)
+* SCLK (Serial Clock)
+* MOSI (Master Out Slave In) - data output from master (Microcontroller)
+* MISO (Master In Slave Out) - data output from slave (Sensor)
+* CS/SS (Chip/Slave select) - Indicates that data is received by the master to the slave
 In practice, a lot of sensors that support SPI also support I2C an example of an SPI sensor and how to wire it is can be found [here](https://www.arduino.cc/en/Tutorial/LibraryExamples/BarometricPressureSensor).
 
 
