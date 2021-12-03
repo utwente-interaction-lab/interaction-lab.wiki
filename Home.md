@@ -76,20 +76,17 @@ The university offers the [Virtual Research Environment](https://www.utwente.nl/
 * [[Working with the DSI computation cluster]]
 * [[Online Machine Learning and Data Science Resources Overview]]
 
+# Working with electronics
+When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and Raspberry Pi), these controllers read the sensors, command the actuators and send the data around to other connected devices.
 
+* [Getting started with Controllers](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Controllers)
 
-# Getting started with electronics
-The InteractionLab currently does not have the necessary equipment to use lower-level electronics (microcontrollers, motors, sensors, etc). But often you might find yourself using them in your projects. We have compiled some guides to help you choose which microcontroller might be suitable for your project, and some tips and tricks about how to get started, where to find good resources but also where you can work and lend/buy the components necessary. 
+The Interaction Lab currently does not have the necessary equipment to work with lower-level electronics (microcontrollers, motors, sensors, etc). But often you might find yourself using them in your projects. We have compiled some tips and tricks about how to get started, where to find good resources but also where you can work and lend/buy the components necessary. 
 
-* [[Getting started with Controllers]]
 * [Getting started with Electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
-# Getting started with controllers
-When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and raspberry pi), these controllers read the sensors, command the actuators and send the data around.
-* [Getting started with controllers](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-controllers)
-
 # Overview of common study activities
-The InteractionLab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
+The Interaction Lab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
 *  [Questionnaires](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Questionnaires)
  
