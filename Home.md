@@ -79,9 +79,10 @@ The university offers the [Virtual Research Environment](https://www.utwente.nl/
 
 
 # Getting started with electronics
-The InteractionLab currently does not have the necessary equipment to use lower-level electronics (temperature sensors, microcontrollers). This is a guide if you do need to use them. Where to find good resources but also where you can work and lend/buy the components necessary. 
+The InteractionLab currently does not have the necessary equipment to use lower-level electronics (microcontrollers, motors, sensors, etc). But often you might find yourself using them in your projects. We have compiled some guides to help you choose which microcontroller might be suitable for your project, and some tips and tricks about how to get started, where to find good resources but also where you can work and lend/buy the components necessary. 
 
-* [Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
+* [[Getting started with Controllers]]
+* [Getting started with Electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
 # Getting started with controllers
 When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and raspberry pi), these controllers read the sensors, command the actuators and send the data around.
