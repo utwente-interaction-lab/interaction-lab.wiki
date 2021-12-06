@@ -12,7 +12,7 @@ Your input for this Wiki is very welcome! Please contact the lab manager or crea
 
 # User studies during COVID
 
-Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Please refer to the [general Corona regulations of the UT](https://www.utwente.nl/en/research/themes/resilient/fighting-corona-crisis/UT-corona-regulations.pdf). Always consult with your supervisor and the lab manager regarding the proper procedures.
+Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Please refer to the [general Corona regulations of the UT](https://www.utwente.nl/en/service-portal/health-safety/coronavirus-covid-19/covid-19-information). Always consult with your supervisor and the lab manager regarding the proper procedures.
 
 The lab has various disinfection supplies available and a few "mobile COVID kits" that contain the essentials. Please take what you need and return what is left after your study is completed.
 
@@ -76,15 +76,17 @@ The university offers the [Virtual Research Environment](https://www.utwente.nl/
 * [[Working with the DSI computation cluster]]
 * [[Online Machine Learning and Data Science Resources Overview]]
 
+# Working with electronics
+When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and Raspberry Pi), these controllers read the sensors, command the actuators and send the data around to other connected devices.
 
+* [Getting started with Controllers](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Controllers)
 
-# Getting started with electronics
-The InteractionLab currently does not have the necessary equipment to use lower-level electronics (temperature sensors, microcontrollers). This is a guide if you do need to use them. Where to find good resources but also where you can work and lend/buy the components necessary. 
+The Interaction Lab currently does not have the necessary equipment to work with lower-level electronics (microcontrollers, motors, sensors, etc). But often you might find yourself using them in your projects. We have compiled some tips and tricks about how to get started, where to find good resources but also where you can work and lend/buy the components necessary. 
 
-* [Getting started with electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
+* [Getting started with Electronics](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Electronics)
 
 # Overview of common study activities
-The InteractionLab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
+The Interaction Lab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
 *  [Questionnaires](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Questionnaires)
  
