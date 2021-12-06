@@ -61,6 +61,7 @@ With haptics you add the modality of touch as part of your interaction. Although
 
 Many of our projects use Virtual Reality to immerse users in a 3D virtual world. The lab has a wide variety of headsets including HTC Vive, HTC Vive Pro Eye, Valve Index, HP Reverb G2, Oculus Quest (2), Microsoft Hololens (2). When using headsets during COVID, make sure you properly disinfect the headset and controllers, and use disposable paper eye masks (available in the lab). The following resources should help get you started:
 
+* [[Getting started with VR]]
 * [[Getting started with the Oculus Quest]]
 * [Our collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics)
 
