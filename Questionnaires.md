@@ -1,6 +1,8 @@
 Questionnaires are a data collection method that you may choose to use for your projects/studies. These data collection methods involve gathering information from or about individuals, their perceptions and/or actions.  
 
-**The UT and faculty are working on more centralized policies and procedures regarding GRPD and academic studies, below are general tips and suggestions which are subject to change, always discuss your detailed research plans with your supervisor, as well as the ethics check that is required by the university. When doing a study, you must always [follow proper procedures](https://www.utwente.nl/en/eemcs/research/ethics/) by submitting your request to the Ethics Committee. There are also GDPR considerations for [PII (Personally Identifiable Information)](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/)**
+**IMPORTANT NOTICE REGARDING GDPR:** The UT and faculty are working on more centralized policies and procedures regarding [Personally Identifiable Information (PII) and GRPD](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/). There is a flowchart available to help you understand how your research complies with GDPR (open de PDF listed under "[Appropriate use of personal data in scientific research](https://www.utwente.nl/en/cyber-safety/privacy/guideline-for-research/)"). When preparing a study, you must always [follow proper procedures](https://www.utwente.nl/en/eemcs/research/ethics/) by submitting your request to the Ethics Committee . 
+
+Below are general tips and suggestions which are subject to change, always discuss your detailed research plans with your supervisor, as well as the ethics check that is required by the university. 
 
 Best practices for surveys include starting off with an introductory statement, which will help inform the participant about the survey. There are several things to include: 
 * Overview of the reason for the survey 
