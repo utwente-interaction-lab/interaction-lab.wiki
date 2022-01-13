@@ -90,4 +90,5 @@ The Interaction Lab currently does not have the necessary equipment to work with
 The Interaction Lab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
 *  [Questionnaires](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Questionnaires)
+*  [GDPR: Working with Personal Data](https://www.utwente.nl/en/cyber-safety/privacy/guideline-for-research/)
  
