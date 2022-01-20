@@ -54,6 +54,12 @@ Click on `Connection -> Connect to virtual robot` from the menu bar. You should 
 [[images/pepper/connect-virtual.png]]
 [[images/pepper/connected.png]]
 
+### Connecting to a physical Pepper
+If you want to connect to a physical Pepper, turn this on by pressing the start button underneath the tablet. During the start-up, Pepper is making sounds and also moves slightly around to sense the environment. When colorfull bubbles show on the screen and Pepper stopped moving a lot, it is started up. This might take some minutes. Note, that Pepper might still move slightly in between even when you did not it to do something. 
+
+To connect with the physical Pepper, make sure to use the same Wifi as Pepper is connected to. In Choregraphe, click on the green connection symbol or click on `Connection -> Connect to ...` from the menu bar. In the window appearing, Pepper should be displayed, together with the status 'green' icon on the left side. Click on this row and then click on select. The connection window should disappear and on the right, in the virtual environment a Pepper should be displayed and in the title bar it should say 'Connected to Pepper'. You should recognize that all movements done by the pysical Pepper should be also done by the virtual one in Choregraphe. 
+
+# Start Programming Pepper
 Make your first program by letting Pepper dance. First, in the `Box libraries` area, navigate to `Entertainment -> Dances -> Pepper` and drag the `Disco` dance to the main editor canvas. It now appears as an action box that you can use in the flow of your program.
 
 [[images/pepper/add-dance.png]]
