@@ -53,7 +53,7 @@ Click on `Connection -> Connect to virtual robot` from the menu bar. You should 
 [[images/nao/connect-virtual.png]]
 [[images/nao/connected.png]]
 
-## Connecting with a physical NAO
+## Connecting to a physical NAO
 
 If you want to use the physical Nao, start by removing the hatch on back of the head of Nao to plug the ethernet cable. 
 Connect the other end to your router or laptop. 
