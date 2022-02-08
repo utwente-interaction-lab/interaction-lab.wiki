@@ -81,6 +81,7 @@ The university offers the [Virtual Research Environment](https://www.utwente.nl/
 When choosing the brains of projects, a lot of options are available and sometimes a combination of multiple. These brains are also called Micro Controllers (and Raspberry Pi), these controllers read the sensors, command the actuators and send the data around to other connected devices.
 
 * [Getting started with Controllers](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Getting-started-with-Controllers)
+* [Wireless communication with microcontrollers through MQTT](https://github.com/utwente-interaction-lab/MQTT-Communication)
 
 The Interaction Lab currently does not have the necessary equipment to work with lower-level electronics (microcontrollers, motors, sensors, etc). But often you might find yourself using them in your projects. We have compiled some tips and tricks about how to get started, where to find good resources but also where you can work and lend/buy the components necessary. 
 
