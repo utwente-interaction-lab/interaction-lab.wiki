@@ -1,6 +1,10 @@
 # What to do, when you want to 3D print something? 
 
-The printer is meant for people to try the 3D printing process themself or if you want to try some materials that other places do not want to do. If you just need to get something 3D printed you can go to the smartXP or the designLab. Before you start to experiment with printing there are some basic things you need to know about the process. Also, make sure you have done the following tutorial [Prusa MK3S Academy](https://academy.prusa3d.com/en/course/3d-printing-and-modeling-for-beginners-mk3s_59). You do need to make an account for this to do it but it is free. This tutorial goes through the basic things when using the printer that is available at the designLab. And most **important ask permission if you something else than basic PLA or PETG with no additives (glitter, glow in the dark, carbon fiber, wood).**
+The Interaction Lab printer is meant for people to try the 3D printing process themself or if you want to try some materials that other places do not want to do. If you just need to get something 3D printed you can go to the SmartXP or the DesignLab. Before you start to experiment with printing there are some basic things you need to know about the process. Also, make sure you have done the following tutorial [Prusa MK3S Academy](https://academy.prusa3d.com/en/course/3d-printing-and-modeling-for-beginners-mk3s_59). You do need to make an account for this to do it but it is free. This tutorial goes through the basic things when using the Prusa i3 MK3s+ printer that is available at the Interaction Lab. 
+
+The printer needs to be [reserved](https://utwente-interaction-lab.github.io/reservations.html) when you plan to print. Keep in mind you are only allowed to print during office hours (so no overnight print jobs). For longer prints you should go to one of the other labs.
+
+**And most important: ask permission if you print something else than basic PLA or PETG with no additives (glitter, glow in the dark, carbon fiber, wood).**
 
 ## Basic overview 
 
