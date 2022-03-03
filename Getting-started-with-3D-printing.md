@@ -74,7 +74,7 @@ Infill is used to reduce print time and plastic use with a print. A higher infil
 
 Support is exactly what it says it is, support. Because the printer can not print in the air and usually needs something below it. The slicer builds supports under what are called overhangs. A big disadvantage of supports is that they can be hard to remove and usually leave some marks on the print. Especially when there is support in between sections of the print like within a hole. 
 
-In prusa slicer, you can choose areas that never get support or should get support. But if you leave as is the slicer decides where they are needed and usually does that pretty well. You can choose to turn them off, only have them start at the print bed, only where you tell the slicer you want them, or everywhere. This is up to you to decide since it depends per print where you would like to have support.
+In Prusa slicer, you can choose areas that never get support or should get support. But if you leave as is the slicer decides where they are needed and usually does that pretty well. You can choose to turn them off, only have them start at the print bed, only where you tell the slicer you want them, or everywhere. This is up to you to decide since it depends per print where you would like to have support.
 
 #### Speed/accelaration
 
@@ -82,8 +82,30 @@ In general, these settings decide how fast the printer makes moves in certain ar
 
 ## 3D printing
 
-Since Prusa has made a lot of profiles for lots of filament for their printers. Getting the right settings for the chosen filament and 3D printer combinations should not be something to worry about. But here is some basic information about how the print process self works.
+Since Prusa has made a lot of profiles for lots of filament for their printers. Getting the right settings for the chosen filament and 3D printer combinations should not be something to worry about. But here is some basic information about how the print process self works. A quick **warning** never run gcode from the internet, always make sure u slice .stl, .obj or .3mf files. Prusa does have them if you find it on there print catalogue for there printers. But those only work if you have there printer and there filament. It is better to just slice your own gcode
 
 ### Basic principles
 
-3D  printing is not 3D but more 2.5D since it layers 2D on top of each other. Every layer is done by extruding plastic through the nozzle at a temperature where the plastic used is in its glass transition phase. In this phase, the plastic is solid anymore but also not fluid. This makes it easy the push the filament through the nozzle with the help of the extruder, without having it leaking or burning. Getting this temperature just right is important but is mostly done by Prusa already for most plastics. The printer moves the nozzle over the print bed with the help of two stepper motors. The printer knows how to move due to instructions from the slicer in the form of gcode. After the layer is done the printer moves the nozzle up by the thickness of the layer it does the same process again. To help cool the plastic and thus have it droop less, the printer uses a fan that blows over the plastic. To make sure the print stays in place the bed is usually heated, this temperature varies per plastic. Sometimes the use of something like a glue stick or hairspray is needed. Sometimes this is needed since otherwise, the print sticks too good. This is the case with PETG for example. If there is not a layer inbetween the print and the bed it can take chunks of the bed with it
+3D  printing is not 3D but more 2.5D since it layers 2D on top of each other. Every layer is done by extruding plastic through the nozzle at a temperature where the plastic used is in its glass transition phase. In this phase, the plastic is solid anymore but also not fluid. This makes it easy the push the filament through the nozzle with the help of the extruder, without having it leaking or burning. Getting this temperature just right is important but is mostly done by Prusa already for most plastics. The printer moves the nozzle over the print bed with the help of two stepper motors. The printer knows how to move due to instructions from the slicer in the form of GCODE. After the layer is done the printer moves the nozzle up by the thickness of the layer it does the same process again. To help cool the plastic and thus have it droop less, the printer uses a fan that blows over the plastic. To make sure the print stays in place the bed is usually heated, this temperature varies per plastic. Sometimes the use of something like a glue stick or hairspray is needed. Sometimes this is needed since otherwise, the print sticks too good. This is the case with PETG for example. If there is not a layer in between the print and the bed it can take chunks of the bed with it. When starting a print make sure to watch it for the first few layers. If these go right the print will probably turn out fine unless the filament spool is close to being empty.
+
+### Fillament runout
+
+When you are printing, especially when it is something big there is a chance that the spool of filament will run out. The printer available in the interactionlab does have a filament runout sensor. That means it can detect when there is no meer filament going in the extruder and pauses the print. In that situation, you can follow the screen on the printer that will guide you through removing the little leftover filament and putting the new spool in. This sensor is also triggered when the filament breaks due to some reason. If that is the case, you can remove the little piece in the printer, and put in the filament from the spool again. If it happens very often there is probably something wrong with the spool of filament you use.
+
+### Warping
+When printing something with a large footprint, there is a chance that the corners start to lift from the bed. When this is the case there are a few factors that can cause this. But it is hard to diagnose which one exactly, these are:
+- The distance between nozzle and bed is too large
+- The print bed temperature to low or high
+- The print bed is filthy/oily
+- You need to use hairspray or gluestick
+
+The best place to start is cleaning the bed with some isopropyl alcohol or warm water with some dish soap. When using water and soap please do it in the sink and not on the printer, just remove the sheet of the printer. But best to use the alchohol wipes that should be besides the printer.  It is always good to check if the distance between the nozzle and the bed is correct. This is easily done with [this guide](https://help.prusa3d.com/en/article/first-layer-calibration_112364) from Prusa. This is also necessary if you try a new filament or change the side of the print surface. If it still happens it might be the bed temperature but this is harder to get right and mostly requires trying if the suggested temperature by the manufacturer does not work.
+
+### Extrusion
+Not all filaments keep their original volume when heating and cooling down. This is why every type of filament requires a different type of extrusion multiplier. If you use a preset with the correct filament does should be correct. But it can still be that you have under or over extrusion in your prints. Under extrusion is when there is not enough filament deposited, which will result in gaps in the layers.
+
+
+If this happens the value of the **Extrusion multiplier** has to be higher. With over extrusion the get the opposite, the print will get some layers that will stick out. You get some kind of banding in the print, in that case it need to be lower. But you can also calibrate it with the help of [this guide](https://help.prusa3d.com/en/article/extrusion-multiplier-calibration_2257/) from Prusa.
+
+![over extrusion](images/3Dprinting/ExtrusionIssues.png)
+
