@@ -109,3 +109,16 @@ If this happens the value of the **Extrusion multiplier** has to be higher. With
 
 ![over extrusion](images/3Dprinting/ExtrusionIssues.png)
 
+## Usefill links
+
+If you still have some issues with your prints you can use google or start with one of these three websites:
+
+- [rigid.ink](https://rigid.ink/pages/ultimate-troubleshooting-guide)
+
+- [simplify 3D](https://www.simplify3d.com/support/print-quality-troubleshooting/)
+
+- [all3dp](https://all3dp.com/1/common-3d-printing-problems-troubleshooting-3d-printer-issues/)
+
+They have the most common issues with 3D printing with pictures of how to recognize them. And have possible suggestions of how to solve them.
+
+If you want to calibrate your fillament you can use this website. Do not change things about the printer unless you have permission. But the parts about filament can be very usefull. [Teching Tech calibrition guids](https://teachingtechyt.github.io/calibration.html)
