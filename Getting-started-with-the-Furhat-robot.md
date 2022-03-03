@@ -10,6 +10,7 @@ Furhat is programmed through an SDK and API using the [Kotlin language](https://
 - [Installing dependencies](#installing-dependencies)
 - [Installing the SDK](#installing-the-sdk)
 - [Running the SDK](#running-the-sdk)
+    - [Creating a skill](#Creating-the-skill)
 - [Connecting to the web interface](#connecting-to-the-web-interface)
 - [Basic - Remote controlling the robot](#basic---remote-controlling-the-robot)
 - [Advanced - Making your first skill](#advanced---making-your-first-skill)
@@ -101,13 +102,15 @@ You can change the Furhat's default text-to-speech language and voice in the set
 
 
 # Advanced - Making your first skill
-Due to covid, you will not be able to work with the physical robot. Instead you can use the virtual robot that is part of the SDK. It supports most of the interaction capabilities of the real robot: interactive gaze, facial expressions, speech recognition, speech synthesis. It does not support camera vision for detecting the user, but you can add virtual users through the SDK web interface instead.
+In case you are not be able to work with the physical robot. Instead you can use the virtual robot that is part of the SDK. It supports most of the interaction capabilities of the real robot: interactive gaze, facial expressions, speech recognition, speech synthesis. It does not support camera vision for detecting the user, but you can add virtual users through the SDK web interface instead.
 
 Programs that run on the robot are called `skills`. Before you continue, make sure you have [installed all the requirements](#advanced---intellij-idea--java-jdk-8) first. 
 
 There is an excellent [tutorial](https://docs.furhat.io/tutorials/your_first_skill/) in the official documentation for creating your first skill. There is also more [in-depth documentation about skills](https://docs.furhat.io/skills/#creating-a-skill). Here we highlight some of the important steps to help you get started.
 
 ## Creating the skill
+> Note: The new Furhat SDK Desktop Launcher makes it easy to create a new skill from within the SDK Launcher. Just click 'Create Skill project', and select a location for your project. Then proceed to the section [Importing the skill in IntelliJ](#Importing-the-skill-in-IntelliJ)
+
 The Furhat SDK includes a command line tool for generating a new empty skill. Open a terminal (on Windows, open a command prompt `cmd.exe`) and navigate to your SDK installation folder `cd <YOUR-FURHAT-INSTALL-DIRECTORY>`, then type `gradlew createSkill --name=GettingStarted --folder=skills`. This will first download and install all dependencies, then it will generate an empty project that you can import in your IntelliJ. The generated project files will be located under `<YOUR-FURHAT-INSTALL-DIRECTORY>/skills/GettingStarted`.
 
 [[images/furhat/gradlew-createskill.png]]
