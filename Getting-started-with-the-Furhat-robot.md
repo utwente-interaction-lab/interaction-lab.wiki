@@ -10,10 +10,10 @@ Furhat is programmed through an SDK and API using the [Kotlin language](https://
 - [Installing dependencies](#installing-dependencies)
 - [Installing the SDK](#installing-the-sdk)
 - [Running the SDK](#running-the-sdk)
-    - [Creating a skill](#Creating-the-skill)
 - [Connecting to the web interface](#connecting-to-the-web-interface)
 - [Basic - Remote controlling the robot](#basic---remote-controlling-the-robot)
 - [Advanced - Making your first skill](#advanced---making-your-first-skill)
+    - [Creating a skill](#Creating-the-skill)
 - [Troubleshooting](#troubleshooting)
 
 # Installing dependencies
