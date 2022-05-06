@@ -89,3 +89,12 @@ While editing animations it may help to turn `autonomous life` off.
 
 [[images/pepper/autonomous-life.png]]
 
+# Android Studio
+
+For some time, it is now also possible to work with Pepper through Android Studio with the Pepper QiSDK. Through a plug-in, Pepper can now be fully programmed in Android Studio. This has the advantage that all operations can now be done through one application, unifying several parts that were done separately before when using Choregraphe. The programming of Pepper through Android Studio is mainly done in Java. In the future, the QiSDK will most likely become the main way to work with Pepper. [Here](https://www.inovex.de/de/blog/when-pepper-met-android/) you can find some more background information about the QiSDK. 
+
+## Installing the SDK
+Softbank Robotics offers a quite well [documentation](https://developer.softbankrobotics.com/pepper-qisdk/getting-started/installing-pepper-sdk-plug) of the steps to follow for installing the SDK in Android Studio. A pre-requisite is of course to have installed Android Studio on your laptop or computer. Android Studio can be downloaded [here](https://developer.android.com/studio#downloads). 
+
+When you have Android Studio installed, you can easily follow the steps of the installation guide of Softbank Robotics to install the SDK plug-in. First, you need to install the Android SDK and the respective built-in tools. You might not be able immediately to see the main menu where you can find the installation of the SDK. In that case you can add a shortcut for the menu so you can more easily get to it. 
+
