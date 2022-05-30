@@ -22,7 +22,7 @@ Seal your data in an envelope and write the following information on the cover:
 * Name of main project where your work falls under (if applicable / known)
 * Main project contact person at UT (if applicable)
 * Description of the data:
-  * Type of data (physical data and/or encrypted digital data, see below)
+  * Type of data ([physical data](#physical-data) and/or [encrypted digital data](#digital-data), see below)
   * Brief description / summary
   * Date of collection
   * Date of destruction (if applicable) 
