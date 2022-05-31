@@ -36,14 +36,22 @@ Depending on the type of data we have additional instructions below. We will con
 
 ## Physical data
 For example, this type of data could be signed consent forms, printed questionnaires, or other physical artifacts from your study. Keep in mind the following:
-* Clearly label and bundle data packages so they can be archived an retrieved
-* If possible you should digitize the data so it can be stored more securely on an encrypted storage device (you can then destroy the paper originals)
-* If the data is otherwise anonymous, besides the consent name and signature, you should consider creating a key file that links the participant name to an anonymous participant ID. This key file should be archived separate from the actual data.
+* Clearly label and bundle data packages so they can be neatly archived, searched, and retrieved
+* If possible you should digitize the data so it can be stored more securely on an encrypted storage device. You can then destroy the paper originals, there is a large blue paper bin near the secretaries office.
+
+If the data is otherwise anonymous, besides the consent name and signature, you should consider creating a key file that links the participant name to an anonymous participant ID. Without this key file it is impossible to trace back a particular data point to a personally identifiable individual. This key file should be archived separate from the actual data and consent forms. An example of such a key file could look like this:
+
+| Participant name <br> (only mentioned on the consent form) | Anonymous Participant ID <br> (only used to label the data) |
+| --- | --- |
+| Micky Mouse | 12 |
+| Donald Duck | 22 |
+| Buzz Lightyear | 5 |
+| Winnie the Pooh | 3 |
 
 ## Digital data
 For example, this type of data could be video/audio files, logbooks, digital questionnaire results, scanned consent forms, etc.
 
-Make sure you clearly document what is stored where and how it can be accessed (e.g. print on A4 or include a README.TXT file). Authorized people must be able to retrieve, read and interpret the data in the archive, even after you yourself might leave the project. 
+Make sure you clearly document what is stored where (e.g. folder hierarchy, naming conventions, study details, etc) and how it can be accessed (e.g. which OS, file system, encryption tools, etc). You should print these instructions or include an unencrypted README.TXT file. Authorized people must be able to retrieve, read and interpret the data in the archive, even after you yourself might leave the project. 
 
 If you store digital data in our lockers, you must ensure it is securely encrypted on an external HDD or USB drive. [The UT has some general tips regarding encryption](https://areda.utwente.nl/protected/pub/archiving-and-encryption.html#encryption). Most operating systems have the ability to encrypt an entire USB storage device with a password (e.g. Windows: Bitlocker, MacOS: FileVault, Linux: LUKS). Make sure that encryption passwords and recovery keys are shared with your supervisor or the main project contact person separately; _**do not put the encryption passwords/keys in the same locker with your data!**_ 
 
