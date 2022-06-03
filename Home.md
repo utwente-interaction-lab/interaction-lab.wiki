@@ -66,17 +66,17 @@ With haptics you add the modality of touch as part of your interaction. Although
 
 ---
 layout: default
-nav order: 0
+nav order: 1
 Title: In-House Devices
 has children: True 
 ---
 layout: default
-nav order: 1
+nav order: 2
 Title: Vibration Sleeve
 parent: In-House Devices
-
+---
 layout: default
-nav order: 2
+nav order: 3
 Title: McKibben Sleeve
 parent: In-House Devices
 ---
