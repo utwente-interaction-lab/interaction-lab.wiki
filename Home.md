@@ -69,7 +69,7 @@ layout: default
 nav order: 0
 Title: In-House Devices
 has children: True 
-
+---
 layout: default
 nav order: 1
 Title: Vibration Sleeve
