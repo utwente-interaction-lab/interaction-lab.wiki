@@ -1,4 +1,5 @@
-#bHaptics: TactSuit X40
+# bHaptics: TactSuit X40
+
 WIP
 ## Introduction
 
