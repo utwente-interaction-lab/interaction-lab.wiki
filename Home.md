@@ -63,7 +63,22 @@ With haptics you add the modality of touch as part of your interaction. Although
 * [[Getting started with the Hey Bracelet]]
 * [[Getting started with the bHaptics: Haptics Sleeves]]
 * [[Getting started with the bHaptics: TactSuit X40]]
-* [[Getting started with the In-House Devices]]
+
+layout: default
+nav order: 0
+Title: In-House Devices
+has children: True 
+
+layout: default
+nav order: 1
+Title: Vibration Sleeve
+parent: In-House Devices
+
+layout: default
+nav order: 2
+Title: McKibben Sleeve
+parent: In-House Devices
+
 
 # Virtual Reality and Augmented Reality
 
