@@ -64,7 +64,7 @@ With haptics you add the modality of touch as part of your interaction. Although
 * [[Getting started with the bHaptics: Haptics Sleeves]]
 * [[Getting started with the bHaptics: TactSuit X40]]
 * [[Our In-House Devices for Research]]
-* [[Other Haptics Devices at Other Departments]]
+* [[Haptics Devices at Other Departments]]
 
 # Virtual Reality and Augmented Reality
 
