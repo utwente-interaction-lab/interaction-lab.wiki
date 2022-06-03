@@ -1,6 +1,6 @@
-The lockers are located in the HMI hallway. They are used for storing and long-term archiving of research data and consent forms for verification and replication purposes. Most projects have a designated locker that can only be opened by the main researcher(s). Archived data is stored securely for a predetermined period of time before it is destroyed.
-
 [[images/data-lockers/lockers.jpg]]
+
+The lockers are located in the HMI hallway. They are used for storing and long-term archiving of research data and consent forms for verification and replication purposes. Most projects have a designated locker that can only be opened by the main researcher(s). Archived data is stored securely for a predetermined period of time before it is destroyed.
 
 # Requesting a locker
 Projects affiliated with HMI can request a dedicated locker for storing and archiving research data and consent forms. There is limited capacity so we cannot give individual people their own personal locker. You can store data of multiple studies by multiple people in the same overall project locker. Lockers are programmed to individual employee cards, so you must be physically present in order to have your locker assigned.
