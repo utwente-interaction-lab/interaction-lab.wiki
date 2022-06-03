@@ -60,6 +60,10 @@ Virtual agents can be a great way to add a human embodiment to your project. We 
 With haptics you add the modality of touch as part of your interaction. Although most implementations are custom-built (using e.g. vibration motors) we have some off-the-shelf products for you to use:
 
 * [[Getting started with the Ultrahaptics]]
+* [[Getting started with the Hey Bracelet]]
+* [[Getting started with the bHaptics: Haptics Sleeves]]
+* [[Getting started with the bHaptics: TactSuit X40]]
+* [[Getting started with the In-House Devices]]
 
 # Virtual Reality and Augmented Reality
 
