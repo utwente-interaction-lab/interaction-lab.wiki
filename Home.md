@@ -31,7 +31,7 @@ The lab has a bunch of equipment available that you can use for your projects. Y
 
 # Reserving lab spaces
 
-Depending on availability it is possible to reserve the lab for user studies, demos, project meetings, etc. For information you can contact [interaction-lab-eemcs@utwente.nl](mailto:interaction-lab-eemcs@utwente.nl). To check the availability you can add the lab agenda to your Outlook.
+Depending on availability it is possible to reserve the lab for user studies, demos, project meetings, etc. For information you can contact [interaction-lab-eemcs@utwente.nl](mailto:interaction-lab-eemcs@utwente.nl). To check the availability you can [add the lab agenda to your Outlook](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Checking-the-availability-of-lab-spaces-in-Outlook).
 
 # Gather Town
 
