@@ -19,7 +19,7 @@ We have programming access to control the bracelets individually which can be us
 - 1x Quick Start Guide
 
 ## How to Get it Started
-- General Setup
+- **General Setup**
   - Charge the bracelets.
   - Download Hey App
     - Setup Account
@@ -30,7 +30,12 @@ We have programming access to control the bracelets individually which can be us
     - Send invite
   - Test bracelet <br />
 
-- Windows Setup
+- **Additional Customisation Support:**
+  - Bluetooth setup for Windows
+    The company's node-js snippet uses noble (node-js bluetooth low energy), which has problems on Windows because it requires raw access to bluetooth devices, which is not supported on newer Windows workstations.
+This can be bypassed in some cases by installing an external WinUSB driver, which registers the bluetooth device as a USB device for raw access [can be referred here] (https://github.com/noble/node-bluetooth-hci-socket#windows, https://stackoverflow.com/questions/61210365/node-js-ble-api-for-windows-requires-external-dongle)
+
+
 
 
 ## Useful Links and Documents
