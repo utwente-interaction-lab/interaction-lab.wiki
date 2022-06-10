@@ -49,7 +49,7 @@ Can be read (returns byte[2], [0] = some sort of id, [1] = touch value) outputs 
      - CUSTOM_CHARGE_STATE_CHAR = '2d86686a53dc25b30c4af0e10c8dee23'; 
 (returns 0, 1 (?))
      - CUSTOM_MODE_CHAR = '2d86686a53dc25b30c4af0e10c8dee22'; (returns 0, 1 (?))
-     – Because the returned values are in byte [] format, some of them may throw an exception, which may be solved by adding something like this snippet to the output.
+     – Because the returned values are in byte [] format, some of them may throw an exception, which may be solved by adding something like this snippet to the output. <br />
        foreach (byte b in data) { System.Diagnostics.Debug.WriteLine(b); }
 
 
