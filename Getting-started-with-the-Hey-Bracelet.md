@@ -20,8 +20,8 @@ We have programming access to control the bracelets individually which can be us
 
 ## How to Get it Started
 - Charge the bracelets.
-- Download Hey App
-- Setup Account
+  - Download Hey App
+    - Setup Account
 - Device Setup
 - Pair Hey bracelet to smartphone
 - Connect to remote user 
