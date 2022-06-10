@@ -31,14 +31,14 @@ We have programming access to control the bracelets individually which can be us
   - Test bracelet <br />
 
 - **Additional Customisation Support:**
-  **1.Bluetooth setup for Windows:**
+  ** 1.Bluetooth setup for Windows:**
     The company's node-js snippet uses noble (node-js bluetooth low energy), which has problems on Windows because it requires raw access to bluetooth devices, which is not supported on newer Windows workstations.
 This can be bypassed in some cases by installing an external WinUSB driver, which registers the bluetooth device as a USB device for raw access (can be referred here (https://github.com/noble/node-bluetooth-hci-socket#windows, https://stackoverflow.com/questions/61210365/node-js-ble-api-for-windows-requires-external-dongle))
      - Further support on this:
 (https://docs.microsoft.com/en-us/samples/microsoft/windows-universal-samples/bluetoothle/ , https://docs.microsoft.com/en-us/windows/uwp/devices-sensors/bluetooth-low-energy-overview)
 (https://github.com/microsoft/Windows-universal-samples/tree/main/Samples/BluetoothLE) 
 
-  **2. Custom Programming in WIndows:**
+  ** 2. Custom Programming in WIndows:**
      – There is an option to enumerate accessible GATT-Servers in the app's first window. Look for HEY-Bracelet here.
 To access exposed services, select and connect in the following window after the first.
      - **'edfec62e99100bac5241d8bda6932a2f'** should be chosen as the custom service.The node-js snippet also mentions the qualities that can be addressed from there:
