@@ -5,6 +5,8 @@ Our lab is often used for working with equipment, (group) projects and preparing
 This wiki page explains how you can add the lab's calendar to your Office 365 Outlook so you can view the availability and plan your visit more effectively. If you would like to reserve the lab exclusively for your own project, please discuss with [the lab team](mailto:interaction-lab-eemcs@utwente.nl).
 
 # Outlook Desktop
+<details>
+<summary>Click to see details</summary>
 
 Open your Calendar in the desktop Outlook 365 application. Then from the `Home` menu click `+ Add ∨` and click `From Room List...`. 
 
@@ -22,7 +24,12 @@ Finally, in your main Calendar window you can see the lab availability under `Sh
 
 [[images/lab-reservations/desktop-shared-calendars.png]]
 
+</details>
+
 # Outlook 365 Web App
+
+<details>
+<summary>Click to see details</summary>
 
 Login to the [Outlook 365 Calendar](https://outlook.office.com/calendar/) with your University of Twente account. Then click on `Add Calendar`.
 
@@ -39,3 +46,5 @@ Optionally, you can change the folder to which this shared calendar will be adde
 In your main Calendar window you can now see the lab availability by clicking the shared calendar.
 
 [[images/lab-reservations/web-finished.png]]
+
+</details>
