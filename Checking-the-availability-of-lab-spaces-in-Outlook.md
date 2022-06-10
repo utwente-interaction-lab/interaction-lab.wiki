@@ -8,11 +8,11 @@ This wiki page explains how you can add the lab's calendar to your Office 365 Ou
 <details>
 <summary>Click to see details</summary>
 
-Open your Calendar in the desktop Outlook 365 application. Then from the `Home` menu click `+ Add ∨` and click `From Room List...`. 
+Open your Calendar in the desktop Outlook 365 application. Then from the `Home` menu click `+ Add ∨` and click `From Room List...`
 
 [[images/lab-reservations/desktop-add-from-room-list.png]]
 
-Then in the search bar enter `Zilverling-Room-2070` and make sure you have the correct address book selected: `All rooms`. Then press the arrow button to search: `→`.
+Then in the search bar enter `Zilverling-Room-2070` and make sure you have the correct address book selected: `All rooms`. Then press the arrow button to search: `→`
 
 [[images/lab-reservations/desktop-search-1.png]]
 
