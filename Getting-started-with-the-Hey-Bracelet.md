@@ -6,8 +6,8 @@ It's a wearable that mimics human touch by producing a gentle squeeze of various
 - **Feedback:** Sensation of someone squeezing your wrist lightly with their thumb and index finger.
 - **Made of Materials:** ABS plastic and Silicon.
 - **Dimensions:**  Length Hey body = 5,5cm, <br />
-                   Height Hey body = 1,4cm (at highest point), <br />
-                   Total length incl. wristband = 23,5cm
+                   <br /> Height Hey body = 1,4cm (at highest point), <br />
+                   <br /> Total length incl. wristband = 23,5cm
 
 - **Connectivity:** Hey App is supported in Android 9 and up, plus iOS 12 and up. Connected via Bluetooth to the smartphone with an active Internet connection.
 
