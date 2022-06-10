@@ -61,8 +61,8 @@ With haptics you add the modality of touch as part of your interaction. Although
 
 * [[Getting started with the Ultrahaptics]]
 * [[Getting started with the Hey Bracelet]]
-* [[Getting started with the bHaptics: Haptics Sleeves]]
-* [[Getting started with the bHaptics: TactSuit X40]]
+* [[Getting started with the bHaptics Tactosy for Arms]]
+* [[Getting started with the bHaptics TactSuit X40]]
 * [[Our In-House Devices for Research]]
 * [[Haptics Devices at Other Departments]]
 
