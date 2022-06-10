@@ -1,5 +1,5 @@
 # Hey Bracelet
-WIP
+
 ## Introduction
 It's a wearable that mimics human touch by producing a gentle squeeze of various intensities on the wrist remotely through Bluetooth and internet. The wristband contracts a bit to give a squeezing sensation. This touch is sent via Bluetooth to the smartphone and the HEY app, which then sends the touch to the other connected phone and HEY Bracelet via the Internet 
 
@@ -11,10 +11,22 @@ It's a wearable that mimics human touch by producing a gentle squeeze of various
 
 - **Connectivity:** Hey App is supported in Android 9 and up, plus iOS 12 and up. Connected via Bluetooth to the smartphone with an active Internet connection.
 
-We have programming access to control the bracelets individually which can be used further in other use cases and projects. Contact Lab Manager 
+We have programming access to control the bracelets individually which can be used further in other use cases and projects. Contact Lab Manager [Daniel Davison](mailto:d.p.davison@utwente.nl) or use general contact e-mail address: [interaction-lab-eemcs@utwente.nl](mailto:interaction-lab-eemcs@utwente.nl).
 
 ## In the Box
+- 2x HEY Bracelets in either black or white
+- 2x Micro USB cable for charging in either black or white
+- 1x Quick Start Guide
 
 ## How to Get it Started
+- Charge the bracelets.
+- Download Hey App
+- Setup Account
+- Device Setup
+- Pair Hey bracelet to smartphone
+- Connect to remote user 
+- Email address of remote user
+- Send invite
+- Test bracelet
 
 ## Useful Links and Documents
