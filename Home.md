@@ -29,6 +29,10 @@ The lab has various disinfection supplies available and a few "mobile COVID kits
 
 The lab has a bunch of equipment available that you can use for your projects. You check the availability and make a reservation: [https://utwente-interaction-lab.github.io/reservations.html](https://utwente-interaction-lab.github.io/reservations.html). If the equipment is not listed or if you have questions or remarks please contact us: [interaction-lab-eemcs@utwente.nl](interaction-lab-eemcs@utwente.nl)
 
+# Reserving lab spaces
+
+Depending on availability it is possible to reserve the lab for user studies, demos, project meetings, etc. For information you can contact [interaction-lab-eemcs@utwente.nl](mailto:interaction-lab-eemcs@utwente.nl). To check the availability you can [add the lab agenda to your Outlook](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Checking-the-availability-of-lab-spaces-in-Outlook).
+
 # Gather Town
 
 We have a license for [Gather Town](https://gather.town/), a social meeting platform. Check out the tutorials below to see if this platform is something for you:
@@ -56,6 +60,11 @@ Virtual agents can be a great way to add a human embodiment to your project. We 
 With haptics you add the modality of touch as part of your interaction. Although most implementations are custom-built (using e.g. vibration motors) we have some off-the-shelf products for you to use:
 
 * [[Getting started with the Ultrahaptics]]
+* [[Getting started with the Hey Bracelet]]
+* [[Getting started with the bHaptics Tactosy for Arms]]
+* [[Getting started with the bHaptics TactSuit X40]]
+* [[Our In-House Devices for Research]]
+* [[Haptics Devices at Other Departments]]
 
 # Virtual Reality and Augmented Reality
 
@@ -90,6 +99,7 @@ The Interaction Lab currently does not have the necessary equipment to work with
 # Overview of common study activities
 The Interaction Lab is developing a set of starting guilds to help you in your studies. Here are the resources that have been collected so far.
 
-*  [Questionnaires](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Questionnaires)
+*  [[Questionnaires and surveys]]
+*  [[Archiving research data in HMI lockers]]
 *  [GDPR: Working with Personal Data](https://www.utwente.nl/en/cyber-safety/privacy/guideline-for-research/)
  

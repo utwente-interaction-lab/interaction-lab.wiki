@@ -69,18 +69,18 @@ Other integrations might exist or be created, but these two are the most support
 * When starting, try finding a 'how to set up' video or guide. This can help figuring out how to best approach  
 
 * When starting with a HMD it is okay to just play around with it. This will give you a feel of what the device can do, but also what VR itself can do. The HMI steam account has some VR games.
-* Dont be afraid to play with the focus distance and between-eye distance of the HMD, this might with finding a comfortable experience.
+* Don't be afraid to play with the focus distance and between-eye distance of the HMD, this might with finding a comfortable experience.
 * Keep your accessories charged when you expect you will need them. They don't have large batteries.
 
 ### Development
 
-* Don't change the core of your developping set-up too often. It might be tempting to try out a new update of a piece of software, but in the case of VR integrations this generally causes a lot of headaches and fixing problems. Stick with the versions available when you started developping something
+* Don't change the core of your developing set-up too often. It might be tempting to try out a new update of a piece of software, but in the case of VR integrations this generally causes a lot of headaches and fixing problems. Stick with the versions available when you started developing something
 * Make back-ups! VR is sometimes finicky and you can loose progress or break something with a few wrongly placed clicks. 
 * Explore what other people have done on the internet!
 
 
 # Good information Sources
-
+* [Learn Unity Basics](https://m.youtube.com/watch?v=pwZpJzpE2lQ): A tutorial about Unity (not VR) that goes over all the essential basic skills and knowledge for setting up and developing games in Unity with C#
 * [raywenderlich.com](https://www.raywenderlich.com/): A programming website which can be helpful for a lot of general progamming/implementation topics in VR.
 * [reddit.com/r/virtualreality/](https://www.reddit.com/r/virtualreality/): Community full of VR enthusiasts, can give a good grasp on experiences which exist/are possible.
 * [Youtube](https://www.youtube.com/): Fairly self-explanatory, but most games video's of people playing them on Youtube. Easy to check out. Also useful for developing

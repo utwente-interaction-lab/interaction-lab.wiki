@@ -1,6 +1,14 @@
+# Survey tool pilot
+We are running a pilot in the coming months to compare several survey and questionnaire tools. Please [send us a message](mailto:d.p.davison@utwente.nl) if you like to help!
+
+# Using questionnaires and surveys in your research
 Questionnaires are a data collection method that you may choose to use for your projects/studies. These data collection methods involve gathering information from or about individuals, their perceptions and/or actions.  
 
-**IMPORTANT NOTICE REGARDING GDPR:** The UT and faculty are working on more centralized policies and procedures regarding [Personally Identifiable Information (PII) and GRPD](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/). There is a flowchart available to help you understand how your research complies with GDPR (open de PDF listed under "[Appropriate use of personal data in scientific research](https://www.utwente.nl/en/cyber-safety/privacy/guideline-for-research/)"). When preparing a study, you must always [follow proper procedures](https://www.utwente.nl/en/eemcs/research/ethics/) by submitting your request to the Ethics Committee . 
+***
+> **IMPORTANT NOTICE REGARDING GDPR AND ETHICS:** The UT and faculty are working on more centralized policies and procedures regarding [Personally Identifiable Information (PII) and GRPD](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/). There is a flowchart available to help you understand how your research complies with GDPR (open de PDF listed under "[Appropriate use of personal data in scientific research](https://www.utwente.nl/en/cyber-safety/privacy/guideline-for-research/)"). 
+> 
+> When preparing a study, you must always follow proper procedures by [submitting your request to the Ethics Committee](https://www.utwente.nl/en/eemcs/research/ethics/). 
+***
 
 Below are general tips and suggestions which are subject to change, always discuss your detailed research plans with your supervisor, as well as the ethics check that is required by the university. 
 
