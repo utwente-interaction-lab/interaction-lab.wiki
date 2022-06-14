@@ -1,6 +1,6 @@
 # bHaptics: TactSuit X40
 
-WIP, doing stuff 
+WIP change it back
 
 ## Introduction
 
