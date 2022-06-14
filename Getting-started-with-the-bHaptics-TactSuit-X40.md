@@ -1,6 +1,7 @@
 # bHaptics: TactSuit X40
 
-WIP
+WIP, doing stuff 
+
 ## Introduction
 
 ## In the Box
