@@ -17,7 +17,7 @@ To request a new locker please send an email to [Daniel Davison](mailto:d.p.davi
 # Dropping off data
 **This is ideal for student projects or external collaborations**: you can use the drop-off postbox to add your collected data to an existing project locker without needing additional authorization.
 
-Seal your data in an envelope (available at the lockers) and write the following information on the cover:
+Seal your data in a **properly labelled envelope**, available at the lockers or as [digital template](https://raw.githubusercontent.com/wiki/utwente-interaction-lab/interaction-lab/files/data-archive/envelop_labels_v20220614.docx). It should at least contain the following details:
 * Your contact details: name, student e-mail address, phone number
 * Your project details: course or project title and brief description
 * Your UT supervisor’s contact details: name, e-mail address
@@ -31,13 +31,13 @@ Seal your data in an envelope (available at the lockers) and write the following
   * Ethics request number (if applicable)
   * GDPR registration number (if applicable)
 
-You can place the labeled envelope with the data in the general postbox locker. Every few days we will empty the postbox and redistribute the data to your supervisor, or place it in the respective project lockers and inform the main contact person for that project. They will then check the integrity of the data.
+You can place the labelled envelope with the data in the general postbox locker. Every few days we will empty the postbox and redistribute the data to your supervisor, or place it in the respective project lockers and inform the main contact person for that project. They will then check the integrity of the data.
 
 # Further instructions
 Depending on the type of data we have additional instructions below. We will continue to expand instructions and guidelines as they arise in practice. There may be other exceptions for your particular situation, in case of doubt you can discuss with [Daniel Davison](mailto:d.p.davison@utwente.nl). Please always take into account general [GDPR guidelines](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/).
 
 ## Physical data
-For example, this type of data could be signed consent forms, printed questionnaires, or other physical artifacts from your study. Keep in mind the following:
+For example, this type of data could be signed consent forms, printed questionnaires, or other physical artefacts from your study. Keep in mind the following:
 * Clearly label and bundle data packages so they can be neatly archived, searched, and retrieved
 * If possible you should digitize the data so it can be stored more securely on an encrypted storage device. You can then destroy the paper originals, there is a large blue paper bin near the secretaries office.
 
@@ -60,4 +60,4 @@ If you store digital data in our lockers, you must ensure it is securely encrypt
 Digital datasets can also be archived online through the [Areda portal offered by LISA](https://www.utwente.nl/en/service-portal/university-library/research-data-management/preserving-and-publishing-data-fair/preserving-data-at-the-ut-areda).
 
 ## Keeping track of data in your archive
-As your locker fills up with data from multiple studies it can be difficult to maintain an overview. This becomes especially problematic when the project ends or after you leave the UT, when somebody else needs to take care of archiving the data. Please keep a good administration of the data that is maintained in your locker. You can use the labeled envelopes available at the lockers for this purpose. These list the essential details about your project/study/data that allows us to trace it back if necessary.
+As your locker fills up with data from multiple studies it can be difficult to maintain an overview. This becomes especially problematic when the project ends or after you leave the UT, when somebody else needs to take care of archiving the data. Please keep a good administration of the data that is maintained in your locker. You can use the labelled envelopes available at the lockers (or [digital template](https://raw.githubusercontent.com/wiki/utwente-interaction-lab/interaction-lab/files/data-archive/envelop_labels_v20220614.docx)) for this purpose. These list the essential details about your project/study/data that allows us to trace it back if necessary.
