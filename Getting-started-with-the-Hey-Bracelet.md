@@ -3,6 +3,8 @@
 ## Introduction
 It's a wearable that mimics human touch by producing a gentle squeeze of various intensities on the wrist remotely through Bluetooth and internet. The wristband contracts a bit to give a squeezing sensation. This touch is sent via Bluetooth to the smartphone and the HEY app, which then sends the touch to the other connected phone and HEY Bracelet via the Internet 
 
+oeps i made a conflict
+
 - **Feedback:** Sensation of someone squeezing your wrist lightly with their thumb and index finger.
 - **Made of Materials:** ABS plastic and Silicon.
 - **Dimensions:**  Length Hey body = 5,5cm, <br />
