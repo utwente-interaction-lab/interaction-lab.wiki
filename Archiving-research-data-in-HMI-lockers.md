@@ -17,7 +17,7 @@ To request a new locker please send an email to [Daniel Davison](mailto:d.p.davi
 # Dropping off data
 **This is ideal for student projects or external collaborations**: you can use the drop-off postbox to add your collected data to an existing project locker without needing additional authorization.
 
-Seal your data in an envelope and write the following information on the cover:
+Seal your data in an envelope (available at the lockers) and write the following information on the cover:
 * Your contact details: name, student e-mail address, phone number
 * Your project details: course or project title and brief description
 * Your UT supervisor’s contact details: name, e-mail address
@@ -26,7 +26,7 @@ Seal your data in an envelope and write the following information on the cover:
 * Description of the data:
   * Type of data ([physical data](#physical-data) and/or [encrypted digital data](#digital-data), see below)
   * Brief description / summary
-  * Date of collection
+  * Period when the data was collected
   * Date of destruction (if applicable) 
   * Ethics request number (if applicable)
   * GDPR registration number (if applicable)
@@ -58,3 +58,6 @@ Make sure you clearly document what is stored where (e.g. folder hierarchy, nami
 If you store digital data in our lockers, you must ensure it is securely encrypted on an external HDD or USB drive. [The UT has some general tips regarding encryption](https://areda.utwente.nl/protected/pub/archiving-and-encryption.html#encryption). Most operating systems have the ability to encrypt an entire USB storage device with a password (e.g. Windows: Bitlocker, MacOS: FileVault, Linux: LUKS). Make sure that encryption passwords and recovery keys are shared with your supervisor or the main project contact person separately; _**do not put the encryption passwords/keys in the same locker with your data!**_ 
 
 Digital datasets can also be archived online through the [Areda portal offered by LISA](https://www.utwente.nl/en/service-portal/university-library/research-data-management/preserving-and-publishing-data-fair/preserving-data-at-the-ut-areda).
+
+## Keeping track of data in your archive
+As your locker fills up with data from multiple studies it can be difficult to maintain an overview. This becomes especially problematic when the project ends or after you leave the UT, when somebody else needs to take care of archiving the data. Please keep a good administration of the data that is maintained in your locker. You can use the labeled envelopes available at the lockers for this purpose. These list the essential details about your project/study/data that allows us to trace it back if necessary.
