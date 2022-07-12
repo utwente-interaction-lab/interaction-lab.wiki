@@ -42,24 +42,24 @@ Tableau desktop, public and online, is a drag and drop system with a dashboard d
 Microsoft Power BI is a dashboard and report drag and drop system, there is a free trial available for anyone but no special student option (at time of writing). The system layout is similar to other Microsoft products so will be familiar to most.[Documentation](https://docs.microsoft.com/en-us/power-bi/) and information on [accessible reports](https://docs.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-creating-reports) are available. 
  
 # Computer Vision 
-There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. there are many opportunities for this technology so it may be helpful to ask yourself and your team about the possible impact can be. a few questions to get you started are: Does testing show that all races, genders and ages are equally accurate? If not, how may that impact your application/deployment? What are the consequences if the application/deployment misidentify someone? Are there mitigations we can put in place? 
+There are many applications for computer vision, one of the most useful ones for Interaction tech is that of facial identification and emotional recognition. There are many opportunities for this technology, both intentional and unforeseen/harmful, so it may be helpful to ask yourself and your team about the possible ethical societal impact of your work. A few questions to get you started are: Does testing show that all races, genders and ages are equally accurate? If not, how may that impact your application/deployment? What are the consequences if the application/deployment misidentify someone? Are there mitigations we can put in place? 
 
  
 Scikit-image is an open-source library for python that lets you process images. The [gallery](https://scikit-image.org/docs/dev/auto_examples/index.html) is a good starting point. If you can not find your starting point in the gallery then the [user guide](https://scikit-image.org/docs/stable/user_guide.html) may be more useful. 
 
 To convert between OpenCV and scikit-image or vis-versa see https://scikit-image.org/docs/dev/user_guide/data_types.html#working-with-opencv
 
-OpenCV (https://opencv.org/)  is another good option that is more geared towards faces and this makes it useful in Interaction Technologies, this tutorial is a good start https://realpython.com/face-recognition-with-python/ with this extension being relevant if you want to use a webcam https://realpython.com/face-detection-in-python-using-a-webcam/. 
+[OpenCV](https://opencv.org/)  is another good option that is more geared towards faces and this makes it useful in Interaction Technologies, this tutorial is a good start https://realpython.com/face-recognition-with-python/ with this extension being relevant if you want to use a webcam https://realpython.com/face-detection-in-python-using-a-webcam/. 
 
 [Google cloud vision AI](https://cloud.google.com/vision) has several built-in options or objects and faces. (Requires credit card even for free use) 
 
 [Deep AI](https://deepai.org/machine-learning-model/facial-expression-recognition) does very poorly on age prediction as well as other demographic information. It is also bad at predicting emotion in quick testing with a younger white woman’s face. 
 
-[Media Pipe]( https://google.github.io/mediapipe/) is an option that has face detection, face mesh, iris, hand and pose tracking. This option also has [Model cards](https://dl.acm.org/doi/10.1145/3287560.3287596) available. 
+[Media Pipe](https://google.github.io/mediapipe/) is an option that has face detection, face mesh, iris, hand and pose tracking. This option also has [Model cards](https://dl.acm.org/doi/10.1145/3287560.3287596) available. 
 
 IBM no longer does face recognition in Watson or any other platform. 
 
-[AWS Rekognition] (https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc) is the ASW option and has 5000 images free per month for 12 months. This AWS service requires a credit card for free use. 
+[AWS Rekognition](https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc) is the ASW option and has 5000 images free per month for 12 months. This AWS service requires a credit card for free use. 
 
 [OpenFace 2.0](https://github.com/TadasBaltrusaitis/OpenFace) is an open source facial behaviour analysis toolkit, capable of facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation with available source code for both running and training the models.
 
