@@ -61,6 +61,9 @@ IBM no longer does face recognition in Watson or any other platform.
 
 [AWS Rekognition] (https://aws.amazon.com/rekognition/?blog-cards.sort-by=item.additionalFields.createdDate&blog-cards.sort-order=desc) is the ASW option and has 5000 images free per month for 12 months. This AWS service requires a credit card for free use. 
 
+[OpenFace 2.0](https://github.com/TadasBaltrusaitis/OpenFace) is an open source facial behaviour analysis toolkit, capable of facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation with available source code for both running and training the models.
+
+[OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) is an open source real-time full-body pose detection system. It is capable of multi-person tracking to jointly detect human body, hand, facial, and foot keypoints (in total 135 keypoints) on single 2D images.
 
 # ASR (Automatic Speech Recognition) and STT (Speech To Text) 
 
