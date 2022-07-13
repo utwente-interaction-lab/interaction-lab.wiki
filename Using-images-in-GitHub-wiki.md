@@ -28,20 +28,29 @@ In the `images` folder you can create a new subfolder to store the images for yo
 
 # Embedding images in the wiki page
 
-There are various ways to embed an image in the wiki page: 
+Now you can start writing / editing your markdown page content, and add images where required. There are various ways to embed an image in the wiki page: 
+
 
 <details>
-	<summary>Markdown syntax</summary>
-	Wiki pages use [Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images) for embedding images. Here is an easy shorthand way to embed an image that gets scaled to the default page width: `[[images/git-wiki-tutorial/image-example.png]]`
-	
-	[[images/git-wiki-tutorial/image-example.png]]
+<summary>Markdown syntax</summary>
+<p>
+Wiki pages use <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images">Markdown syntax</a> for embedding images. Here is an easy shorthand way to embed an image that gets scaled to the default page width: 
+
+`[[images/git-wiki-tutorial/image-example.png]]`
+
+[[images/git-wiki-tutorial/image-example.png]]
+</p>
 </details>
 
 <details>
-	<summary>HTML `<img>` tag</summary>
-	Wiki pages also support some basic HTML tags that can be used for embedding images. For example using the `<img>` tag you can position and scale the image as required: `<img width="200px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/git-wiki-tutorial/image-example.png">` 
+<summary>HTML '&lt;img&gt;' tag</summary>
+<p>
+<img width="400px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/git-wiki-tutorial/image-example.png">
+Wiki pages also support some basic HTML tags that can be used for embedding images. For example using the '&lt;img&gt;' tag you can position and scale the image as required: 
+
+`<img width="400px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/git-wiki-tutorial/image-example.png">` 
 	
-	<img width="150px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/git-wiki-tutorial/image-example.png">
+</p>
 </details>
 
 # Pull latest version from central online repo
