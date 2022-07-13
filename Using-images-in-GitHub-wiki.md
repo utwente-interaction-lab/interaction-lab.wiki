@@ -7,7 +7,7 @@ A much better approach is to maintain control over our images by hosting them ou
 
 There are several requirements before starting the tutorial:
 
-* A basic understanding of git repositories and the associated workflow. There are many good tutorials on this online (e.g. [tutorial 1](https://github.com/git-guides), [tutorial 2](https://thenewstack.io/tutorial-git-for-absolutely-everyone/), [tutorial 3](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/), [tutorial 4](https://www.atlassian.com/git), [tutorial 5](https://rogerdudler.github.io/git-guide/index.html))
+* A basic understanding of git repositories and the associated workflow. There are many good tutorials on this online (e.g. [tutorial 1](https://github.com/git-guides), [tutorial 2](https://thenewstack.io/tutorial-git-for-absolutely-everyone/), [tutorial 3](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/), [tutorial 4](https://happygitwithr.com/index.html), [tutorial 5](https://rogerdudler.github.io/git-guide/index.html))
 * An [installed git client](https://github.com/git-guides/install-git) on your computer. For this tutorial we use only terminal commands, but there are are also many [graphical clients](https://git-scm.com/downloads/guis) that offer similar functionality.
 
 # Setting up the local repository
@@ -54,11 +54,21 @@ If there are errors at this point you should try to fix them. In some cases you 
 1. `git pull` - pull the latest changes from the online central repository and apply them to your local clone
 1. `git stash pop` - re-apply you changes on top of the most recent version
 
-# Adding and committing changes to the local repo
+# Add and commit changes to the local repo
 Once you have added your image files and have embedded them in the wiki page you need to add the files to your local clone of the git repository. First, check the status of your repo, to ensure it lists only changes that you actually intend to add: `git status`
 
 [[images/git-wiki-tutorial/git-status-new.png]]
 
-Then you `add` the files that you modified or created, for example: `git add Using-images-in-GitHub-wiki.md` and `git add images/git-wiki-tutorial/`
+Then you `add` the files that you modified or created to your `staging area`, for example: `git add Using-images-in-GitHub-wiki.md` and `git add images/git-wiki-tutorial/`
 
 Then the new and modified files should show up in green with `git status`.
+
+[[images/git-wiki-tutorial/git-status-added.png]]
+
+Then you can `commit` the staged changes so they are tracked in your local repository: `git commit -m "write a short descriptive commit message to explain what was changed"`
+
+# Push changes to central online repo
+
+Finally, once you have added and committed your changes, have pulled the remore changes, and fixed all potential merge conflicts, you can `push` your local changes to the online repository: `git push`
+
+You should now see the modifications in the regular github wiki web interface.
