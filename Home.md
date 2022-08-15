@@ -72,7 +72,7 @@ Many of our projects use Virtual Reality to immerse users in a 3D virtual world.
 
 * [[Getting started with VR]]
 * [[Getting started with the Oculus Quest]]
-* [Our collection of basic scripts](https://github.com/utwente-interaction-lab/unity-xr-basics)
+* [VR tutorial and collection of basic scripts and assets](https://github.com/utwente-interaction-lab/unity-xr-basics)
 
 # Unity Assets
 We have a curated collection of open source [Unity game assets](https://github.com/utwente-interaction-lab/unity-assets) available to use in your projects. This includes models, textures, prefabs, scripts, scenes, etc. that have been created as part of projects and courses.
