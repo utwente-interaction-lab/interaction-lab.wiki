@@ -94,10 +94,10 @@ The LED indicators at the back have various modes, each with a specific meaning.
 **SDK**  
 The SDK contains a big library of haptic effects. SDKs are available for - Unity, Unreal, C++, C#, Python, Javascript, Android. See installation steps for each at [SDK](https://www.bhaptics.com/support/developers).
 
-**bHaptics Designer**
+**bHaptics Designer**  
 bHaptics Designer is a web-based haptic feedback designer. It can be used to create and integrate custom haptic patterns into your content. All you need to do is simply click and drag between feedback points. This tool will help you minimize development time and effort significantly. See [designer tutorial](https://www.youtube.com/watch?v=Pyq9GHdchzc). Needs login.
 
-**bHaptics Studio**
+**bHaptics Studio**  
 bHaptics Studio is geared towards audio-based haptics. You can create or edit the profile by selecting the range of frequencies, threshold and activation area of the vest to feel the sound. Needs login. See [studio tutorial](https://youtu.be/W2eMnOoI7o0)
 
 ## Useful Links and Documents
