@@ -1,5 +1,6 @@
 # bHaptics: TactSuit X40
 
+![testing](https://github.com/utwente-interaction-lab/interaction-lab/blob/master/wiki%20images/Picture2.png)
 
 ## Introduction
 
