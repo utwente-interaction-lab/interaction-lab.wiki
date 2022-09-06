@@ -7,9 +7,83 @@ BHaptics Tactsuit X40 is a wireless wearable haptic vest with 40 individually co
 
 The suit connects to a PC and mobile using bHaptics Player. You can control the play mode (In-game/Music), haptic intensity, visualization, and access to the bHaptics portal. bHaptics portal contains configurations for games such as Superhot, CS:GO, VR Chat, Half Life Alyx, and many more. You can also design custom interactions using bHaptics studio and designer, or by installing the SDKs (see [support](https://www.bhaptics.com/support/developers))
 
+## Technical Specs
+
+#### Interaction
+Controllability: Adjustable vibration intensity, patterns, front/back activation
+Haptic point: 40 ERM motors with individual control through bHaptics studio/designer
+Haptic type: In-game vibrotactile, audio-based haptics
+
+#### Connectivity 
+Compatibility : PC, Mobile, console, standalone VR
+Modes: Bluetooth 4.0 (BLE), 3.5mm audio jack
+
+#### Battery
+Battery: Lithium-ion rechargeable, 9800 mAh, 3.63 V, 35.574 Wh
+Battery Life: 18 hrs (when all motors operate for 1s every 10s at max intensity)
+Charging: 5hrs with 5V 2A
+
+#### Physical Aspects 
+Weight: 1.7kg / 3.7lbs
+Body circumference: 25”-50”
+Length: 22.5”-24”
+
+#### Compatible headset types:
+HP Reverb G2, HTC Vive, HTC Vive Cosmos Elite, HTC VIVE Focus 3, HTC Vive Focus Plus, HTC Vive Pro / Eye, HTC VIVE Pro 2, HTC Vive Cosmos, Oculus Quest, Oculus Quest 2, Oculus Rift S, Pico Neo 2 / Eye, Pimax 5K Plus / Super / XR, Pimax 8K Plus / X, PSVR, Valve Index
+
+#### More 
+Mesh Lining is detachable and washable
+
 
 ## In the Box
 
+1 x bHaptics TactSuit X40 + Mesh Lining
+1 x Bluetooth dongle
+1 x USB-C charging cable
+1 x User manual & Warranty
+
+Additional components needed (only for wired audio-haptics)
+1 x Audio cable
+1 x Y-jack
+
+
 ## How to Get it Started
+
+For initializing the suit for the first time, plug in the charger to bring it out of sleep mode.
+
+#### Powering on/off the suit
+Push the power button at the back. The LED indicator will flash yellow in 3 stages. Once it turns blue, the suit is ready for pairing.
+Suit automatically turns off after 3 mins if unpaired.
+To manually power off, hold the power button for 3 seconds. Lights will turn off in 3 stages.
+
+#### PC setup
+1. Turn on the suit and pair via bluetooth in Windows settings.
+2. If using bluetooth dongle,
+..a. Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
+..b. If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
+..c. In this case, do not try pairing on Windows settings.
+
+3. bHaptics Player
+..a. Install and run bHaptics Player (see [downloads](https://www.bhaptics.com/support/download))
+..b. Right click on the blinking device and click “Pair”.
+..c. If the device doesn’t show, it means bluetooth is not set up properly. Reset the connection and try again.
+
+4. bHaptics Portal
+..a. Click on the gamepad icon. It opens up the portal.
+..b. Click on the game you want to play and install the configuration.
+..c. Some games will require mod tool installation. You can find the guide by clicking “i” icon from each game page.
+
+
+**Console and mobile** (Y-jack, audio cable and wired headphones needed)
+1. Can be set up only using wired audio haptics.
+2. Connect a Y-jack into the phone/console/controller. Plug your headphones into one port and connect an audio cable from the Y-jack to the Tactsuit.
+3. To configure haptic settings, install bHaptics Player app on your smartphone.
+4. Turn on the suit.
+5. Pair your phone to the suit using the Player app without removing audio connection.
+6. Tap “Audio-to-Haptic” from the bottom menu.
+
+**VR setup** available for Steam VR and Meta Quest (see [setup](https://www.bhaptics.com/support/setup))
+
+The LED indicators at the back have various modes, each with a specific meaning. See [manual](https://www.bhaptics.com/docs/manuals/TactsuitX_Manual_Rev.6.3.pdf) page 8
 
 ## Useful Links and Documents
