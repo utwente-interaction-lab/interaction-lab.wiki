@@ -37,7 +37,7 @@ Mesh Lining is detachable and washable
 
 ## In the Box
 
-1 x bHaptics TactSuit X40 + Mesh Lining
+.. 1 x bHaptics TactSuit X40 + Mesh Lining
 1 x Bluetooth dongle
 1 x USB-C charging cable
 1 x User manual & Warranty
