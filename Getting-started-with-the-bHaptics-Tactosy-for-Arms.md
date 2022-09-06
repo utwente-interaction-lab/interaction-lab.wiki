@@ -52,27 +52,51 @@ HP Reverb G2, HTC Vive, HTC Vive Cosmos Elite, HTC VIVE Focus 3, HTC Vive Focus 
 For initializing the devices for the first time, plug in the charger to bring it out of sleep mode.
 
 **Powering on/off the device**  
-Push the power button on top of the device. The LED indicator will flash blue indicating it is ready for pairing.
-Device automatically turns off after 3 mins if unpaired.
-To manually power off, if the device is paired hold the power button for 3 seconds. Short press, if unpaired.
+1. Push the power button on top of the device. The LED indicator will flash blue indicating it is ready for pairing.
+2. Device automatically turns off after 3 mins if unpaired.
+3. To manually power off, if the device is paired hold the power button for 3 seconds. Short press, if unpaired.
 
 **PC setup**  
-Turn on the device and pair via bluetooth in Windows settings.
-If using bluetooth dongle,
-Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
-If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
-In this case, do not try pairing on Windows settings.
+1. Turn on the device and pair via bluetooth in Windows settings.
+2. If using bluetooth dongle,
+- Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
+- If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
+- In this case, do not try pairing on Windows settings.
 
 **bHaptics Player**  
-Install and run bHaptics Player (see [downloads](https://www.bhaptics.com/support/download))
-Right click on the blinking device and click “Pair”.
-If the device doesn’t show, it means bluetooth is not set up properly. Reset the connection and try again.
+- Install and run bHaptics Player (see [downloads](https://www.bhaptics.com/support/download))
+- Right click on the blinking device and click “Pair”.
+- If the device doesn’t show, it means bluetooth is not set up properly. Reset the connection and try again.
 
 **bHaptics Portal**  
-Click on the gamepad icon. It opens up the portal.
-Click on the game you want to play and install the configuration.
-Some games will require mod tool installation. You can find the guide by clicking “i” icon from each game page.
+- Click on the gamepad icon. It opens up the portal.
+- Click on the game you want to play and install the configuration.
+- Some games will require mod tool installation. You can find the guide by clicking “i” icon from each game page.
+
+## Developer Options
+
+**SDK**  
+The SDK contains a big library of haptic effects. SDKs are available for - Unity, Unreal, C++, C#, Python, Javascript, Android. See installation steps for each at [SDK](https://www.bhaptics.com/support/developers).
+
+**bHaptics Designer**  
+bHaptics Designer is a web-based haptic feedback designer. It can be used to create and integrate custom haptic patterns into your content. All you need to do is simply click and drag between feedback points. This tool will help you minimize development time and effort significantly. See [designer tutorial](https://www.youtube.com/watch?v=Pyq9GHdchzc). Needs login.
+
+**bHaptics Studio**  
+bHaptics Studio is geared towards audio-based haptics. You can create or edit the profile by selecting the range of frequencies, threshold and activation area of the vest to feel the sound. Needs login. See [studio tutorial](https://youtu.be/W2eMnOoI7o0)
+
 
 ## Useful Links and Documents
 
-Official Website: https://www.bhaptics.com/tactsuit/tactosy-for-arms 
+**Documents**  
+- Manual: https://www.bhaptics.com/docs/manuals/Tactosy_for_Arms_Manual_Rev1.1.pdf
+- Product page: https://www.bhaptics.com/tactsuit/tactosy-for-arms
+- bHaptics downloads: https://www.bhaptics.com/support/download
+- bHaptics SDK: https://www.bhaptics.com/support/developers
+
+
+**Videos**  
+- Review by a user: https://youtu.be/21Ada7Z83S4
+- bHaptics Designer Tutorial: https://youtu.be/Pyq9GHdchzc
+- bHaptics Studio Tutorial: https://youtu.be/W2eMnOoI7o0
+
+
