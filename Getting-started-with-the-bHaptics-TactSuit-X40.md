@@ -59,19 +59,19 @@ To manually power off, hold the power button for 3 seconds. Lights will turn off
 #### PC setup
 1. Turn on the suit and pair via bluetooth in Windows settings.
 2. If using bluetooth dongle,
-..a. Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
-..b. If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
-..c. In this case, do not try pairing on Windows settings.
+- Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
+- If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
+- In this case, do not try pairing on Windows settings.
 
 3. bHaptics Player
-..a. Install and run bHaptics Player (see [downloads](https://www.bhaptics.com/support/download))
-..b. Right click on the blinking device and click “Pair”.
-..c. If the device doesn’t show, it means bluetooth is not set up properly. Reset the connection and try again.
+- Install and run bHaptics Player (see [downloads](https://www.bhaptics.com/support/download))
+- Right-click on the blinking device and click “Pair”.
+- If the device doesn’t show, it means bluetooth is not set up properly. Reset the connection and try again.
 
 4. bHaptics Portal
-..a. Click on the gamepad icon. It opens up the portal.
-..b. Click on the game you want to play and install the configuration.
-..c. Some games will require mod tool installation. You can find the guide by clicking “i” icon from each game page.
+- Click on the gamepad icon. It opens up the portal.
+- Click on the game you want to play and install the configuration.
+- Some games will require mod tool installation. You can find the guide by clicking “i” icon from each game page.
 
 
 **Console and mobile** (Y-jack, audio cable and wired headphones needed)
