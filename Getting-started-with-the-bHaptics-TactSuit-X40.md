@@ -91,7 +91,7 @@ The LED indicators at the back have various modes, each with a specific meaning.
 
 ## Developer Options
 
-**SDK**
+**SDK**  
 The SDK contains a big library of haptic effects. SDKs are available for - Unity, Unreal, C++, C#, Python, Javascript, Android. See installation steps for each at [SDK](https://www.bhaptics.com/support/developers).
 
 **bHaptics Designer**
