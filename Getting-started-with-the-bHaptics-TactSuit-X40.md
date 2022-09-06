@@ -57,7 +57,9 @@ Suit automatically turns off after 3 mins if unpaired.
 To manually power off, hold the power button for 3 seconds. Lights will turn off in 3 stages.
 
 #### PC setup
+
 1. Turn on the suit and pair via bluetooth in Windows settings.
+
 2. If using bluetooth dongle,
 - Insert the dongle into a USB port on your PC. Drivers will be automatically installed.
 - If you have previously installed other Bluetooth drivers, open Device Manager > Bluetooth on Windows, and disable all previously installed Bluetooth drivers except ‘Generic Bluetooth Radio’, ‘Bluetooth Enumerator’, ‘Bluetooth LE enumerator.’
