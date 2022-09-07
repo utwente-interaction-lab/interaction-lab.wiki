@@ -77,7 +77,7 @@ Microsoft has Speech to Text under cognitive services, this services documentati
 
 DeepSpeech is an open-source option that is supported by Mozilla. See the [GitHub](https://github.com/mozilla/DeepSpeech/wiki) and [tutorial](train-your-own-speech-recognition-model-in-5-simple-steps-512d5ac348a5) for more information. The documentation can be found at https://deepspeech.readthedocs.io/en/r0.9/. 
 
-If you wish to easily compare various online/offline ASR tools in one package, you could consider using a wrapper like [Uberi Speech Recognition](https://github.com/Uberi/speech_recognition), which abstracts away much of the underlying API's by offering a common speech recognition interface.
+If you wish to easily compare and use various online/offline ASR tools in one package, you could consider using a wrapper like [Uberi Speech Recognition](https://github.com/Uberi/speech_recognition), which abstracts away much of the underlying API's by offering [a common speech recognition interface](https://realpython.com/python-speech-recognition/).
 
 Once you have your transcript you can apply sentiment analysis or other NLP components. 
 
