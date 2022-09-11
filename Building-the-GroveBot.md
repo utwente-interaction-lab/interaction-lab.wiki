@@ -51,7 +51,7 @@ The robot is based on the [EyePi](https://edwindertien.nl/animatronics/eyepi/)
 
 Now run the following code:
 
-```
+```cpp
 // Let's start by including the needed libraries
 #include <MP3Player_KT403A.h>
 #include <SoftwareSerial.h>
@@ -135,10 +135,18 @@ The provided servo's are the MG996R, and can rotate 180 degrees. Since they cons
 
 ## Assembly
 Now that we’ve connected and tested all components, we can build the robot. 
+
+If done correctly, the connections should be as follows:
+* MP3 MODULE -> D2
+* LED MATRIX -> D3
+* SERVOS ->     D6
+* TOUCH SENSOR -> A0
+* HUSKYLENS -> I2C
+
+The head can be assembled from a piece of cardboard as shown in the image.
+
 The whole robot can be built from 2 A4’s of cardboard. [link to pdf template]
 Cut out the cardboard and follow the steps
-
-Steps here
 
 # Upload the code
 We’ve already done the hard work for you and written some code to make this robot come alive:
@@ -163,7 +171,7 @@ You can download and install Processing [here](https://processing.org/download)
 
 After downloading, run the following code. This will connect to the Arduino, and allow you to change the servo positions and emotion from a GUI
 
-```
+```processing
 import processing.serial.*;  // Import the Processing Serial library
 
 Serial port;
