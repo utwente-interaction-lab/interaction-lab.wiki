@@ -95,7 +95,7 @@ You should now be able to press the touch sensor and make a MP3 file play!
 
 ## LED Matrices
 
-<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/ledmatrix.jpeg">
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/processing.png">
 
 Next, connect the 2 **_hexagonal LED matrices_** to **_D3_** on the Grove shield. Since the LED matrices are built upon the WS2812B LEDs, commonly used in LED strips, we can **_chain together_** as many as we want, while only using one Grove connector.
 
@@ -112,6 +112,8 @@ We can make sure everything is connected properly by running the example code:
 This should display some colorful animations on the matrices. Fancy!
 
 ## HuskyLens
+
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/husky.jpeg">
 
 The HuskyLens is a very easy-to-use AI camera. It has an on-board mini computer to do all the computations, and a built-in screen to provide real-time feedback.
 
@@ -136,6 +138,8 @@ Now, run the example code in **_"File->Examples->HUSKYLENS->HUSKYLENS_I2C"_**
 * https://wiki.dfrobot.com/HUSKYLENS_V1.0_SKU_SEN0305_SEN0336#target_4
 
 ## Servo’s
+
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/servos.jpeg">
 
 In order to move the head of the robot, we use 2 servo's in a pan/tilt configuration.
 
@@ -170,6 +174,7 @@ Feel free to take a few minutes to play around with it.
 Also take a look at the code and try to understand what it’s doing. Code has been commented so should be understandable.
 
 ## Processing
+
 An Arduino is great at many things, but only has a fraction of the processing power of your PC. It would therefore be great if we could connect the Arduino to your PC to be able to code even more complex interactions like speech recognition, more complex image vision, internet-based remote interactions, etc.
 
 Luckily, the Arduino can talk to your PC using the Serial protocol, which most coding languages provide. You can connect the Arduino to a Python sketch, NodeJS, C++, etc.
@@ -254,6 +259,8 @@ void receiveData() {
   }
 }
 ```
+
+[[images/grovebot/processing.png]]
 
 ## Further steps
 Now that you have a working robot, it’s up to you to add, remove or change things. In the Grove kit, there are many other modules for you to experiment with.
