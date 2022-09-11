@@ -8,6 +8,8 @@ Grove provides an easy way to connect sensors(components that can measure things
 
 ## 1. Installing the Arduino IDE
 
+<img width="150px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/arduino_logo.png">
+
 _(If you already used Arduino before, feel free to skip steps 1 & 2)_
 
 In order to be able to upload code to the Arduino, the Arduino IDE is needed.
@@ -37,7 +39,12 @@ We’ll be recreating the example below, consisting of 2 hexagonal LED-matrices 
 
 The robot is based on the [EyePi](https://edwindertien.nl/animatronics/eyepi/)
 
+[[images/grovebot/grovebot.gif]]
+
+
 ## MP3 Player/Touch sensor
+
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/speakers_touch.jpeg">
 
 * First, put the **_Grove shield_** onto the Arduino.
 * Make sure the little VCC switch on the side is set to **_+5V_**
@@ -87,6 +94,8 @@ void loop() {
 You should now be able to press the touch sensor and make a MP3 file play!
 
 ## LED Matrices
+
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/ledmatrix.jpeg">
 
 Next, connect the 2 **_hexagonal LED matrices_** to **_D3_** on the Grove shield. Since the LED matrices are built upon the WS2812B LEDs, commonly used in LED strips, we can **_chain together_** as many as we want, while only using one Grove connector.
 
