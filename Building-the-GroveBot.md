@@ -4,6 +4,8 @@
 
 Grove provides an easy way to connect sensors(components that can measure things) and actuators(components that produce movement/light/sound) to an Arduino microcontroller. Where the usual prototyping is done on breadboards, with messy wiring, Grove uses an uniform connection system so all modulus are plug-and-play. This means you don’t have to worry as much about connecting everything correctly, and can spend more time on ideation and implementations.
 
+[[images/grovebot/messybreadboard_tidygrove.png]]
+
 ## 1. Installing the Arduino IDE
 
 In order to be able to upload code to the Arduino, the Arduino IDE is needed.
