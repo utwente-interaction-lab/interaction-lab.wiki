@@ -95,7 +95,7 @@ You should now be able to press the touch sensor and make a MP3 file play!
 
 ## LED Matrices
 
-<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/ledmatrix.png">
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/ledmatrix.jpeg">
 
 Next, connect the 2 **_hexagonal LED matrices_** to **_D3_** on the Grove shield. Since the LED matrices are built upon the WS2812B LEDs, commonly used in LED strips, we can **_chain together_** as many as we want, while only using one Grove connector.
 
