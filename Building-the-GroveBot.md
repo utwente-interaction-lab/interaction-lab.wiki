@@ -4,7 +4,7 @@
 
 <img width="400px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/messybreadboard_tidygrove.png">
 
-Grove provides an easy way to connect sensors(components that can measure things) and actuators(components that produce movement/light/sound) to an Arduino microcontroller. Where the usual prototyping is done on breadboards, with messy wiring, Grove uses an uniform connection system so all modulus are plug-and-play. This means you don’t have to worry as much about connecting everything correctly, and can spend more time on ideation and implementations.
+Grove provides an easy way to connect sensors(components that can measure things) and actuators(components that produce movement/light/sound) to an Arduino microcontroller. Where the usual prototyping is done on breadboards, with messy wiring, Grove uses an uniform connection system so all modulus are plug-and-play. This means you don’t have to worry as much about connecting everything correctly, and can spend more time on ideation and implementation.
 
 ## 1. Installing the Arduino IDE
 
@@ -54,7 +54,7 @@ The robot is based on the [EyePi](https://edwindertien.nl/animatronics/eyepi/)
 * Connect the **_USB cable_** to any USB power source (Laptop, power brick, powerbank, etc.).
 * We’ll still need some files to play. Put a few **_MP3 files_** onto the micro-SD card and put the micro-SD into the MP3 module. You can create your own audio files, by recording them yourself or using e.g. https://ttsmp3.com/. For simplicity we’ll just use [link to zip containing example MP3] for now.
 
-* Next, we’ll need to install the Grove MP3 library. To do this, go to **_Sketch->Import Library->Manage Libraries_**. Search for **_‘Grove Serial MP3 Player V2.0’_** and click ‘install’
+* Next, we’ll need to install the Grove MP3 library. To do this, go to **_Sketch->Import Library->Manage Libraries_**. Search for **_‘Grove Serial MP3 Player V2.0’_** and click **_‘install’_**
 
 Now run the following code:
 
@@ -95,19 +95,19 @@ You should now be able to press the touch sensor and make a MP3 file play!
 
 ## LED Matrices
 
-<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/processing.png">
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/ledmatrix.png">
 
 Next, connect the 2 **_hexagonal LED matrices_** to **_D3_** on the Grove shield. Since the LED matrices are built upon the WS2812B LEDs, commonly used in LED strips, we can **_chain together_** as many as we want, while only using one Grove connector.
 
 Make sure that the signal from the Arduino goes to the connector marked as **_‘in’_** on the LED module, and goes out from the connector market as **_‘out’_**.
 
-Next, we’ll need to install the Adafruit Neopixel library. To do this, go to **_Sketch->Import Library->Manage Libraries_**. Search for ‘Adafruit NeoPixel’ and click ‘install’
+Next, we’ll need to install the Adafruit Neopixel library. To do this, go to **_Sketch->Import Library->Manage Libraries_**. Search for **_‘Adafruit NeoPixel’_** and click **_‘install’_**
 
 We can make sure everything is connected properly by running the example code:
 
-* Go to File->Examples->Adafruit NeoPixel->strandtest
+* Go to **_File->Examples->Adafruit NeoPixel->strandtest_**
 
-* Change LED_PIN to 4 and LED_COUNT to 74, then verify and upload the sketch.
+* Change **_LED_PIN to 4_** and **_LED_COUNT to 74_**, then verify and upload the sketch.
 
 This should display some colorful animations on the matrices. Fancy!
 
@@ -117,21 +117,21 @@ This should display some colorful animations on the matrices. Fancy!
 
 The HuskyLens is a very easy-to-use AI camera. It has an on-board mini computer to do all the computations, and a built-in screen to provide real-time feedback.
 
-If you want to ensure the best performance, you can update the firmware of the HuskyLens by connecting the module to your PC with a micro-USB cable, and following the steps on the [HuskyLens wiki](https://wiki.dfrobot.com/HUSKYLENS_V1.0_SKU_SEN0305_SEN0336#target_5). However, this is not required and this tutorial should work fine with the out-of-the-box version.
+If you want to ensure the best performance, you can **_update the firmware_** of the HuskyLens by connecting the module to your PC with a micro-USB cable, and following the steps on the [HuskyLens wiki](https://wiki.dfrobot.com/HUSKYLENS_V1.0_SKU_SEN0305_SEN0336#target_5). However, this is **_not required_** and this tutorial should work fine with the out-of-the-box version.
 
-As the HuskyLens uses a different connector, we can’t use the standard Grove cable for this one. Instead, use the special cable to connect it to any I2C port on the Grove shield. (red = VCC, black = GND, blue = SCL, green = SDA)
+As the HuskyLens uses a different connector, we can’t use the standard Grove cable for this one. Instead, use the **_special cable_** to connect it to any I2C port on the Grove shield. You can use some jumper wires to connect it to a normal grove cable as shown in the image. (red = VCC, black = GND, blue = SCL, green = SDA)
 
 Once the HuskyLens is connected, it should automatically turn on and show the live camera feed on the built-in display. There are 2 buttons on the HuskyLens:
-* The normal push button is for learning. Point the camera at a face/object, click the button, and the HuskyLens will ‘remember’ that face/object. Pressing it again will forget it. (In normal operations only 1 face/object can be learnt at any given time. If you want to identify more, please refer to the guide below)
-* The dial button is for selecting different functions. Dial to the left/right to switch between face, object, line, etc. detection.
+* **_The normal push button is for learning_**. Point the camera at a face/object, click the button, and the HuskyLens will ‘remember’ that face/object. Pressing it again will forget it. (In normal operations only 1 face/object can be learnt at any given time. If you want to identify more, please refer to the guide below)
+* **_The dial button is for selecting different functions/settings_**. Dial to the left/right to switch between face, object, line, etc. detection.
 
 In order to make Arduino talk with the HuskyLens, we will need to install a library. Since the library isn’t available in Arduino’s built-in library manager, we have to install it manually. To do this, download [the following folder from Github](https://github.com/HuskyLens/HUSKYLENSArduino). You can click on the green ‘Code’ button and select ‘Download ZIP’. 
 
 Unpack the zip, and copy only the ‘HUSKYLENS’ folder (we don’t need the .md files) to the Arduino/libraries directory on your PC/laptop. A restart of the Arduino IDE is needed to make it load in the library.  (In case it doesn’t work, you can also zip the HUSKYLENS folder and use Sketch->Include Library->Add .ZIP Library)
 
-Next, we'll have to set up the HuskyLens to talk over I2C. To do this, turn on the HuskyLens and dial to the right until you see 'General Settings'. Click the dial to enter the settings. Then dial and select 'Protocol Type' and then dial and select 'I2C'. Make sure to also 'Save&Return' to save your changes. After that, you can set it to 'Face Tracking' again.
+Next, we'll have to set up the HuskyLens to talk over **_I2C_**. To do this, turn on the HuskyLens and dial to the right until you see **_'General Settings'_**. Click the dial to enter the settings. Then dial and select **_'Protocol Type'_** and then dial and select **_'I2C'_**. Make sure to also **_'Save&Return'_** to save your changes. After that, you can set it to **_'Face Tracking'_** again.
 
-Now, run the example code in **_"File->Examples->HUSKYLENS->HUSKYLENS_I2C"_**
+Now, run the example code in **_"File->Examples->HUSKYLENS->HUSKYLENS_I2C"_** and confirm that everything works
 
 (For more in-depth information of all the abilities and modes of the HuskyLens, the following resources may be helpful:)
 * https://www.youtube.com/watch?v=E140gPLPz4A
@@ -143,23 +143,20 @@ Now, run the example code in **_"File->Examples->HUSKYLENS->HUSKYLENS_I2C"_**
 
 In order to move the head of the robot, we use 2 servo's in a pan/tilt configuration.
 
-The provided servo's are the MG996R, and can rotate 180 degrees. Since they consume quite a bit of power, we cannot connect them directly to the Arduino. Instead, we need to power them sepperately. For this tutorial, we power them using a powerbank and a custom made connector. 
-* Connect the servo's as shown in the image to D6 of the Grove shield.
+The provided servo's are the MG996R, and can rotate 180 degrees. Since they consume quite a bit of power, we cannot connect them directly to the Arduino. Instead, we need to power them sepperately. For this tutorial, we power them using **_a powerbank and a custom made connector_**. 
+* Connect the servo's as shown in the image to **_D6_** of the Grove shield.
 
 ## Assembly
-Now that we’ve connected and tested all components, we can build the robot. 
+Now that we’ve connected and tested all components, we can build the robot!
 
 If done correctly, the connections should be as follows:
 * MP3 MODULE -> D2
 * LED MATRIX -> D3
-* SERVOS ->     D6
+* SERVOS -> D6
 * TOUCH SENSOR -> A0
 * HUSKYLENS -> I2C
 
-The head can be assembled from a piece of cardboard as shown in the image.
-
-The whole robot can be built from 2 A4’s of cardboard. [link to pdf template]
-Cut out the cardboard and follow the steps
+The head can be assembled from a piece of cardboard. Hexagonal holes are cut into the cardboard to press fit the eyes in. As an example I created a base from cardboard as well to place the touch sensor and huskylens on, but feel free to create your own creative solution for this.
 
 # Upload the code
 We’ve already done the hard work for you and written some code to make this robot come alive:
@@ -174,6 +171,8 @@ Feel free to take a few minutes to play around with it.
 Also take a look at the code and try to understand what it’s doing. Code has been commented so should be understandable.
 
 ## Processing
+
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/processing.png">
 
 An Arduino is great at many things, but only has a fraction of the processing power of your PC. It would therefore be great if we could connect the Arduino to your PC to be able to code even more complex interactions like speech recognition, more complex image vision, internet-based remote interactions, etc.
 
@@ -259,8 +258,6 @@ void receiveData() {
   }
 }
 ```
-
-[[images/grovebot/processing.png]]
 
 ## Further steps
 Now that you have a working robot, it’s up to you to add, remove or change things. In the Grove kit, there are many other modules for you to experiment with.
