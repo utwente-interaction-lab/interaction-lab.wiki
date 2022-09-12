@@ -69,9 +69,9 @@ IBM no longer does face recognition in Watson or any other platform.
 
 Google Cloud speech-to-text is an API that returns a transcript of an audio file.  https://cloud.google.com/speech-to-text/docs/quickstart-gcloud is a quick start guide of the API. The API supports some English accents fully and Dutch. There are several how-to guides at https://cloud.google.com/speech-to-text/docs/how-to, there are guides for transcription, detecting language and separating different speakers. 
 	
-AWS has Amazon Transcribe which has (the free Tier is 60 min per month so this may not work well for a student project where prototyping and testing are on a short time frame but more intensively). https://aws.amazon.com/transcribe/getting-started/ is the get started guide, with additional links to more information. This AWS service requires a credit card for free use. 
+AWS has Amazon Transcribe which has (the free Tier is 60 min per month so this may not work well for a student project where prototyping and testing are on a short time frame but more intensively). Take a look at the [get started guide](https://aws.amazon.com/transcribe/getting-started/), with additional links to more information. This AWS service requires a credit card for free use. 
 
-In IBM cloud there is Speech to text via the speech to text service (add it via Catalog) see the [getting started guide] (https://cloud.ibm.com/docs/speech-to-text?topic=speech-to-text-gettingStarted). Dutch is supported and the lite plan has 500 minutes per month. 
+In IBM cloud there is Speech to text via the speech to text service (add it via Catalog) see the [getting started guide](https://cloud.ibm.com/docs/speech-to-text?topic=speech-to-text-gettingStarted). Dutch is supported and the lite plan has 500 minutes per month. 
 
 Microsoft has Speech to Text under cognitive services, this services documentation can be found [here](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/index-speech-to-text). Dutch is supported and the free Instance has 5 audio hours per month. 
 
