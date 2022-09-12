@@ -147,6 +147,11 @@ The provided servo's are the MG996R, and can rotate 180 degrees. Since they cons
 * Connect the servo's as shown in the image to **_D6_** of the Grove shield.
 
 ## Assembly
+
+<img width="250px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/headtemplate.jpeg">
+
+<img width="200px" align="left" src="/utwente-interaction-lab/interaction-lab/wiki/images/grovebot/grovebot_final.jpeg">
+
 Now that we’ve connected and tested all components, we can build the robot!
 
 If done correctly, the connections should be as follows:
@@ -156,7 +161,7 @@ If done correctly, the connections should be as follows:
 * TOUCH SENSOR -> A0
 * HUSKYLENS -> I2C
 
-The head can be assembled from a piece of cardboard. Hexagonal holes are cut into the cardboard to press fit the eyes in. As an example I created a base from cardboard as well to place the touch sensor and huskylens on, but feel free to create your own creative solution for this.
+The head can be assembled from a piece of cardboard. Hexagonal holes are cut into the cardboard to press fit the eyes in. As an example I created a base from cardboard as well to place the touch sensor and huskylens on, but feel free to create your own creative solution for this. The head I built is 6x4x14 cm.
 
 # Upload the code
 We’ve already done the hard work for you and written some code to make this robot come alive:
@@ -518,9 +523,11 @@ void communication() {
   }
 
   // data is a string of what we received, we will split it into the different values
+  // We receive multiple values from our PC as in "123,abc,123,"
+  // We can then split this string and extract the values out.
   if (data.length() > 1 && data.charAt(data.length() - 1) == ',') {
     Serial.print(data);
-    pc_connected = true;
+    pc_connected = true; // Once we get a message from the PC, we turn off the touch sensor and do everything with input from the PC
 
     String value;
     for (int i = 0; data.length() > 0; i++){
@@ -536,6 +543,7 @@ void communication() {
         if (value == "ANGRY") emotion = ANGRY;
         if (value == "SAD") emotion = SAD;
       }
+      // If more values are needed, add other lines here, e.g. if (i == 3) ...
     }
   }
 }
