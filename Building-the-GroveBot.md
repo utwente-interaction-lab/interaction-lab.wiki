@@ -486,6 +486,9 @@ void husky_lens() {
 // ---------------------------------- SERVO MOTORS --------------------------------- //
 // --------------------------------------------------------------------------------- //
 void move_servos(){
+  // We apply some smoothing to the servos and limit the speed
+  // We do this because abrubt movements cause a big spike in current draw
+  // If we are connected to the PC, we use the PC angles. Otherwise we use the angles from the Arduino
   float servo1_target_ = (pc_connected) ? servo1_target_pc : servo1_target;
   float servo2_target_ = (pc_connected) ? servo2_target_pc : servo2_target;
 
