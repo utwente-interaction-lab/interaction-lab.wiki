@@ -26,7 +26,7 @@ If that is not the case, you may need to do a [factory reset](https://support.oc
 
 Then install the Oculus app on your phone (or borrow a smartphone from the lab): [Android](https://play.google.com/store/apps/details?id=com.oculus.twilight) or [IOS](https://itunes.apple.com/us/app/oculus-vr/id1366478176). Pair a Quest 1 or Quest 2 device and follow the instructions. Log in with the Test User Facebook account listed on the box. Complete the setup on the headset and allow it to fully update to the latest firmware version.
 
-When the initial headset setup is completed, open the app and [enable the development mode](https://developer.oculus.com/documentation/unity/unity-enable-device/). In the Oculus app, go to `Settings -> select the Quest device -> More Settings -> Developer Mode -> toggle On`.
+When the initial headset setup is completed, open the app and [enable the development mode](https://developer.oculus.com/documentation/unity/unity-enable-device/). In the Oculus app, go to `Menu -> Devices -> select the Quest or Quest 2 device -> Scroll down to 'Headset settings' -> Developer Mode -> toggle On`.
 
 # Developing native applications in Unity
 If you want, you can use the headset as a regular tethered headset through e.g. SteamVR by connecting it to the PC with a regular USB-C cable (see [Oculus Link](https://support.oculus.com/394778968099974/)). 
