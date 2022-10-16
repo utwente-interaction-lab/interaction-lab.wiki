@@ -7,14 +7,14 @@
 The corresponding code can also be found in [this](https://colab.research.google.com/drive/1IiegwdTjkvE47xOGKaVWdCTGG2pqoAPK?usp=sharing) Google Colab Notebook. 
 
 ## Advanced
-When trying to build more complicated functions with the DialogFlow API, you can use the following site as a starting point for finding documentation:
-* https://cloud.google.com/python/docs/reference/dialogflow/latest
-For sentiment analysis:
-* https://cloud.google.com/dialogflow/es/docs/how/sentiment
-Extra quick-start built-a-chatbot:
-* https://medium.com/velotio-perspectives/chatbots-with-google-dialogflow-build-a-fun-reddit-chatbot-in-30-minutes-d9105fe83cd8
-TTS with DialogFlow:
-* https://cloud.google.com/dialogflow/es/docs/how/detect-intent-tts
+* When trying to build more complicated functions with the DialogFlow API, you can use the following site as a starting point for finding documentation:
+https://cloud.google.com/python/docs/reference/dialogflow/latest
+* For sentiment analysis:
+https://cloud.google.com/dialogflow/es/docs/how/sentiment
+* Extra quick-start built-a-chatbot:
+https://medium.com/velotio-perspectives/chatbots-with-google-dialogflow-build-a-fun-reddit-chatbot-in-30-minutes-d9105fe83cd8
+* TTS with DialogFlow:
+https://cloud.google.com/dialogflow/es/docs/how/detect-intent-tts
 
 # Getting started with Rasa
 
