@@ -26,19 +26,22 @@ Follow the steps with Windows Powershell
 * Initialise a new rasa application: `rasa run -enable-api`
 * Run the following python script:
 
-`import requests`
+```Python
+import requests
+import json
 
-`import json`
+payload = {'text':'hi how are you?'}
+headers = {'content-type': 'application/json'}
 
-`payload = {'text':'hi how are you?'}`
+r = requests.post('http://localhost:5005/model/parse', json=payload, headers=headers)
 
-`headers = {'content-type': 'application/json'}`
+print(r.content)
+```
 
-`r = requests.post('http://localhost:5005/model/parse', json=payload, headers=headers)`
-
-`print(r.content)`
 * Server response will be:
-`{"text":"hi how are you?","intent":{"name":"bot_challenge","confidence":0.9699272513389587},"entities":[],"text_tokens":[[0,2],[3,6],[7,10],[11,14]],"intent_ranking":[{"name":"bot_challenge","confidence":0.9699272513389587},{"name":"greet","confidence":0.029042799025774002},{"name":"goodbye","confidence":0.000709471118170768},{"name":"mood_great","confidence":0.00016511892317794263},{"name":"affirm","confidence":5.772636359324679e-5},{"name":"deny","confidence":5.0280494178878143e-5},{"name":"mood_unhappy","confidence":4.738435018225573e-5}],"response_selector":{"all_retrieval_intents":[],"default":{"response":{"responses":null,"confidence":0.0,"intent_response_key":null,"utter_action":"utter_None"},"ranking":[]}}}'`
+```JSON
+{"text":"hi how are you?","intent":{"name":"bot_challenge","confidence":0.9699272513389587},"entities":[],"text_tokens":[[0,2],[3,6],[7,10],[11,14]],"intent_ranking":[{"name":"bot_challenge","confidence":0.9699272513389587},{"name":"greet","confidence":0.029042799025774002},{"name":"goodbye","confidence":0.000709471118170768},{"name":"mood_great","confidence":0.00016511892317794263},{"name":"affirm","confidence":5.772636359324679e-5},{"name":"deny","confidence":5.0280494178878143e-5},{"name":"mood_unhappy","confidence":4.738435018225573e-5}],"response_selector":{"all_retrieval_intents":[],"default":{"response":{"responses":null,"confidence":0.0,"intent_response_key":null,"utter_action":"utter_None"},"ranking":[]}}}'
+```
 
 
 ## Advanced
