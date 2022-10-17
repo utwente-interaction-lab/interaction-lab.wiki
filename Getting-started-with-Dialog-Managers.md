@@ -24,7 +24,8 @@ Follow the steps with Windows Powershell
 * Activate the venv: `.\venv\Scripts\activate`
 * Install Rasa: `pip install rasa`
 * Initialise a new rasa application: `rasa run -enable-api`
-* Run the following python script:
+* You can now use the [HTTP API](https://rasa.com/docs/rasa/pages/http-api) to interface with the RASA dialogue
+* For example, run the following python script to estimate the conversational intent for a given text:
 
 ```Python
 import requests
