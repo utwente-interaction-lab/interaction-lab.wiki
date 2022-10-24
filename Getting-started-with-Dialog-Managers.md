@@ -6,6 +6,24 @@
 
 The corresponding code can also be found in [this](https://colab.research.google.com/drive/1IiegwdTjkvE47xOGKaVWdCTGG2pqoAPK?usp=sharing) Google Colab Notebook. 
 
+## Running locally
+You can also run DialogFlow locally. Follow the next steps to set up authentication:
+1. Go to the Google Cloud console ([this link](https://console.cloud.google.com/))
+2. Set up a service account for your project. Navigate to 'IAM & Admin' > 'Service Accounts'
+3. Fill in the information, and set the role to 'owner'. Save the service account
+4. Naviate to 'APIs & Services'> 'Credentials', scroll down to the tab 'Service Accounts' and click your service account link
+5. Go to the tab 'Keys' and click 'Add key' > 'Create new key' and choose 'json'. 
+6. Click 'Create' and your download will start immediately. Save the .json file to your computer. 
+7. Add to your python file: 
+```Python
+import os
+from google.cloud import dialogflow
+
+credential_path = (r'[path to json key file]')
+os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = credential_path
+```
+8. Now you can run the code as described in the 'Getting started' above, good luck!
+
 ## Advanced
 * When trying to build more complicated functions with the DialogFlow API, you can use the following site as a starting point for finding documentation:
 https://cloud.google.com/python/docs/reference/dialogflow/latest
