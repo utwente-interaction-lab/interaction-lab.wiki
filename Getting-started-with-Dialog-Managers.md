@@ -24,6 +24,8 @@ os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = credential_path
 ```
 8. Now you can run the code as described in the 'Getting started' above, good luck!
 
+* Keep your key private as it allows access to all of your project files, without asking for an additional password!
+
 ## Advanced
 * When trying to build more complicated functions with the DialogFlow API, you can use the following site as a starting point for finding documentation:
 https://cloud.google.com/python/docs/reference/dialogflow/latest
