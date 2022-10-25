@@ -13,7 +13,7 @@ You can also run DialogFlow locally. Follow the next steps to set up authenticat
 3. Fill in the information, and set the role to 'owner'. Save the service account
 4. Naviate to 'APIs & Services'> 'Credentials', scroll down to the tab 'Service Accounts' and click your service account link
 5. Go to the tab 'Keys' and click 'Add key' > 'Create new key' and choose 'json'. 
-6. Click 'Create' and your download will start immediately. Save the .json file to your computer. 
+6. Click 'Create' and your download will start immediately. Save the .json file to your computer. **Keep your key private as it allows access to all of your project files, without asking for an additional password!**
 7. Add to your python file: 
 ```Python
 import os
@@ -24,7 +24,6 @@ os.environ['GOOGLE_APPLICATION_CREDENTIALS'] = credential_path
 ```
 8. Now you can run the code as described in the 'Getting started' above, good luck!
 
-* Keep your key private as it allows access to all of your project files, without asking for an additional password!
 
 ## Advanced
 * When trying to build more complicated functions with the DialogFlow API, you can use the following site as a starting point for finding documentation:
