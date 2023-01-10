@@ -65,7 +65,7 @@ IBM no longer does face recognition in Watson or any other platform.
 
 [OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) is an open source real-time full-body pose detection system. It is capable of multi-person tracking to jointly detect human body, hand, facial, and foot keypoints (in total 135 keypoints) on single 2D images. 
 
-Facebook/Meta also makes their open source detection and segmentation tool [Detectron](https://github.com/facebookresearch/detectron2) available.
+[Detectron](https://github.com/facebookresearch/detectron2) is Facebook/Meta's open source object and person detection and segmentation tool.
 
 # ASR (Automatic Speech Recognition) and STT (Speech To Text) 
 
