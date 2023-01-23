@@ -1,6 +1,12 @@
-# Introduction
-This tutorial is about the Hololens 2. Our lab also has several older original Hololenses which work very similarly. However, since these have been discontinued by Microsoft you can only use versions up until Unity 2018.1.0f2 and Visual Studio 2017. The [official documentation](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/tutorials/holograms-100) is a good starting point for developers.
 
+
+# Introduction
+
+## Hololens 1 and Hololens 2
+The tutorial on this wiki page is about the Hololens 2. Our lab also has several older original Hololens 1 which work very similarly. However, since these have been discontinued by Microsoft you can only use versions up until Unity 2018.1.0f2 and Visual Studio 2017. The official documentation is a good starting point for developers:
+
+* [Hololens 1](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/tutorials/holograms-100)
+* [Hololens 2](https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/tutorials/mrlearning-base)
 
 ## In the box
 
