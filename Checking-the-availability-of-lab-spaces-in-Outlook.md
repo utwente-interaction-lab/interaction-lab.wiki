@@ -1,5 +1,7 @@
 <img width="420px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/lab-reservations/outlook-busy-example.png">
 
+**This page is currently outdated -- Please discuss room availability with the [lab administration team](mailto:interaction-lab-eemcs@utwente.nl)**
+
 Our lab is often used for working with equipment, (group) projects and preparing research studies. In regular day-to-day activities multiple people may work there at the same time (during COVID: max 5 people). However on special occasions the lab may be reserved exclusively, for example while running user studies, project meetings, demo's, etc. During those moments the lab is closed and it is not possible to work there.
 
 This wiki page explains how you can add the lab's calendar to your Office 365 Outlook so you can view the availability and plan your visit more effectively. If you would like to reserve the lab exclusively for your own project, please discuss with [the lab team](mailto:interaction-lab-eemcs@utwente.nl).
