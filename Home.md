@@ -8,23 +8,6 @@ General contact e-mail address: [interaction-lab-eemcs@utwente.nl](mailto:intera
 
 Your input for this Wiki is very welcome! Please contact the lab manager or create a [GitHub issue](https://github.com/utwente-interaction-lab/interaction-lab/issues) if you have any questions or suggestions, or if you want to request (or contribute) specific tutorials or documentation.
 
-**Currently we have a reduced capacity due to COVID-19: please consult with the lab manager if you want to work in the lab or pick up / drop off equipment.**
-
-# User studies during COVID
-
-Most activities have been severely impacted during the global pandemic. In many cases our research has moved online (e.g. interviews through Teams, a shift to video-based studies, etc). In some cases we can still conduct research face-to-face with participants, as long as we minimise the risks of spreading the virus. Please refer to the [general Corona regulations of the UT](https://www.utwente.nl/en/service-portal/health-safety/coronavirus-covid-19/covid-19-information). Always consult with your supervisor and the lab manager regarding the proper procedures.
-
-The lab has various disinfection supplies available and a few "mobile COVID kits" that contain the essentials. Please take what you need and return what is left after your study is completed.
-
-* Printed health & viral infection risk checklist ([online version](https://apps.utwente.nl/covidcheck/home))
-* Disposable face masks
-* Alcohol hand gel
-* Alcohol wipes (for cleaning small objects / surfaces like tablets, keyboards, etc)
-* Alcohol spray bottle & tissues (for cleaning large objects / surfaces like tables, chairs, etc)
-* Disposable gloves (mandatory when physical contact with participant is required)
-* Disposable paper eye masks (for VR/AR headsets)
-* [An Ultraviolet disinfection box](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Using-the-UV-cleanbox)
-
 # Reserving equipment
 
 The lab has a bunch of equipment available that you can use for your projects. You check the availability and make a reservation: [https://utwente-interaction-lab.github.io/reservations.html](https://utwente-interaction-lab.github.io/reservations.html). If the equipment is not listed or if you have questions or remarks please contact us: [interaction-lab-eemcs@utwente.nl](interaction-lab-eemcs@utwente.nl)
