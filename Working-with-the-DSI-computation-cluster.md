@@ -15,16 +15,17 @@ Korenvliet (the main pc) runs Ubuntu. This guide assumes you know how to work wi
 * Lines prefixed with "`>`" are Python interpreter lines.
 
 # About the cluster
-Cluster documentation can be found on the [CTIT wiki](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki)
-Read at least this page before you start doing anything: [https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/Wiki](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/Wiki) 
-The relevant bits are about the [HPC/SLURM subsystem](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/HPC)
+Cluster documentation can be found on the [HPC wiki wiki](https://hpc.wiki.utwente.nl/start) (read at least [the basic instructions & workflow](https://hpc.wiki.utwente.nl/start#basics) before you start doing anything).
+
+# Do I _need_ to use the cluster?
+The cluster is powerful but generally very busy and harder to debug (your program cannot run in interactive mode). For smaller projects (e.g. things that require less than 16-24Gb of VRAM) it is easier and faster to try with alternative platform, such as those suggested [here](https://hpc.wiki.utwente.nl/eemcs-hpc#alternatives).
 
 # Getting access to the cluster
 First discuss with the supervisor of your project/course and the lab manager that you would like to use the resources of the cluster. Then send an email with your AD username (the username you use to log in to your email) to Jan Flokstra (Flokstra, J. (EEMCS) <jan.flokstra@utwente.nl>) so he can activate your account (add your supervisor and the lab manager in CC). 
 
 Example: if your name is "First Middle Lastname" then your AD username is "LastnameFM". We will use `your_ad_username` throughout this tutorial, replace it with your own credentials.
 
-You need to be at the campus or [connected to the VPN of the UT](https://www.utwente.nl/en/service-portal/hardware-software-network/network-eduroam-vpn-etc/vpn-openvpn) if you want ssh access to Korenvliet:
+You need to be at the campus or [connected to the VPN of the UT](https://utwente.nl/vpn) if you want ssh access to Korenvliet:
 
 Access Korenvliet by logging in via SSH, use your regular UTwente password when prompted. Download [Putty](https://www.putty.org/) if you use Windows. If you use MacOS or Linux you can enter this command in the terminal to connect with SSH: `$ ssh your_ad_username@korenvliet.ewi.utwente.nl`
 
@@ -45,29 +46,29 @@ if you don't see these files in your home folder, copy them from `/etc/skel/.pro
 We will use these files to activate certain properties of the development environment, such as a specific versions of Python and CUDA.
 
 ## Python
-Cluster nodes do not always have the latest release version available, so you need to check here which is the most recent installed version in the cluster: https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/Local_Software 
+Cluster nodes do not always have the latest release version available, so you need to [check here](https://hpc.wiki.utwente.nl/eemcs-hpc:software) which is the most recent installed version in the cluster. 
 
-At the time of writing, the latest official release of Python is 3.9. The latest version available on Korenvliet however is version 3.7, so we'll just have to work with that. 
+At the time of writing, the latest official release of Python is 3.11. The latest version available on Korenvliet however is version 3.10, so we'll just have to work with that. 
 
 Add this line to your .bashrc file: `/home/your_ad_username/.bashrc` on Korenvliet:
 
-* `module load python/3.7.3`
+* `module load python/3.10.7`
 
-watch out: when you want to run the Python interpreter, always use `$ python3.7`, as `$ python` might in unexpected cases revert to python3.5 (the default version), leading to weird errors.
+**Watch out**: when you want to run the Python interpreter, always use `$ python3` or `python3.10`, as `$ python` might in unexpected cases revert to an older python (3.8.5 being the default version at the time of writing), leading to weird errors.
 
 ## CUDA
 We are going to need CUDA support (support for running pytorch/transformers on a GPU instead of CPU). Check the software list of the HPC cluster to find the latest version of CUDA that is supported by the cluster. 
 Add the following line to your .bashrc file: `/home/your_ad_username/.bashrc`
 
-* `module load nvidia/cuda-10.1`
+* `module load nvidia/cuda-11.2`
 
 ## Check your settings
-Log out of Korenvliet and log in again to reload your environment and make the changes to your bashrc persistent. You can check whether it worked by running `$ python -V` after login. It should show Python version 3.7.3.
+Log out of Korenvliet and log in again to reload your environment and make the changes to your bashrc persistent. You can check whether it worked by running `$ python -V` after login. It should show Python version 3.10.7.
 
 Before installing or running anything, double-check that you are running the right version of Python and Pip:
 
-* `$ python3 -V` should print "`Python 3.7.3`"
-* `$ pip -V` should print "`pip 19.1.1 from /deepstore/software/python/3.7.3/lib/python3.7/site-packages/pip (python 3.7)`"
+* `$ python3 -V` should print "`Python 3.10.7`"
+* `$ pip -V` should print "`pip 19.x.x from /deepstore/software/python/3.10.7/lib/python3.10/site-packages/pip (python 3.10)`"
 
 ## Python library transformers
 To work with BERT we need Python library transformers (by huggingface). [Transformers documentation](https://huggingface.co/transformers/). 
@@ -80,11 +81,11 @@ To install Transformers, follow the regular [installation instructions](https://
 [[images/hpcc/pytorch.png]]
 
 TL;DR:
-* create a venv with Python version 3.7:
-    * `$ python3.7 -m venv venv`
+* create a venv with Python version 3.10:
+    * `$ python3.10 -m venv venv`
     * `$ source venv/bin/activate`
 * install Pytorch according to [the docs here](https://pytorch.org/get-started/locally/#start-locally) (select the CUDA version that you added to .bashrc in an earlier step)
-    * You command will look something like this: `$ pip install torch==1.7.0+cu101 torchvision==0.8.1+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html`
+    * You command will look something like this (with different torch versions): `$ pip install torch==1.7.0+cu101 torchvision==0.8.1+cu101 torchaudio==0.7.0 -f https://download.pytorch.org/whl/torch_stable.html`
 * install transformers with pip:
     * `$ pip install transformers`
 
@@ -98,7 +99,7 @@ And then run the following oneliner to check transformer-functionality: `$ pytho
 Output:
 
 ```
-/home/your_ad_username/git/affective_BERT/venv/lib/python3.7/site-packages/torch/cuda/__init__.py:52: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 8000). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at  /pytorch/c10/cuda/CUDAFunctions.cpp:100.)
+/home/your_ad_username/git/affective_BERT/venv/lib/python3.10/site-packages/torch/cuda/__init__.py:52: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 8000). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at  /pytorch/c10/cuda/CUDAFunctions.cpp:100.)
   return torch._C._cuda_getDeviceCount() > 0
 Downloading: 100%|██████████████████████████████████████████████████████| 629/629 [00:00<00:00, 303kB/s]
 Downloading: 100%|███████████████████████████████████████████████████| 268M/268M [00:04<00:00, 56.5MB/s]
@@ -164,12 +165,12 @@ To download a model (in the case of `preloaded_sentiment.py`, the "`distillbert-
 This downloads the `distilbert-base-uncased-finetuned-sst-2-english` model to a folder with the same name. Refer to the new local model file in your Python script. 
 
 # Submitting Jobs on the High Performance Computing cluster
-Please take a look at the information about the [different GPU's and information on usage](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/HPC). Before submitting jobs please note the maximum number of jobs and maximum number of job steps per job which can be scheduled. These numbers can be obtained using the `scontrol show config` command on the Korenvliet. `sbatch` is used to submit a job script for later execution. The script will typically contain one task or (if required) multiple `srun` commands to launch parallel tasks.
+Please take a look at the information about the [different GPU's and information on usage](https://hpc.wiki.utwente.nl/eemcs-hpc:specifics). Before submitting jobs please note the maximum number of jobs and maximum number of job steps per job which can be scheduled. These numbers can be obtained using the `scontrol show config` command on the Korenvliet. `sbatch` is used to submit a job script for later execution. The script will typically contain one task or (if required) multiple `srun` commands to launch parallel tasks.
 
-See the slurm_sbatch and slurm_srun wiki page for more details.
+See the slurm_sbatch and slurm_srun wiki page for more details:
 
-* [Submitting one job](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/Slurm_sbatch)
-* [Submitting multiple jobs in parallel](https://fmt.ewi.utwente.nl/redmine/projects/ctit_user/wiki/Slurm_srun)
+* [Submitting one job](https://hpc.wiki.utwente.nl/slurm:sbatch)
+* [Submitting multiple jobs in parallel](https://hpc.wiki.utwente.nl/slurm:srun)
 
 To run a job, you create a `.sbatch` file in which you specify the resources needed for your program. For example, this is our main Python program `src/preloaded_sentiment.py`, with a simple example taken from the Transformers tutorial:
 
