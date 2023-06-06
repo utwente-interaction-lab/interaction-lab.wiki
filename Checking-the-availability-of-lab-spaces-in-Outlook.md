@@ -10,21 +10,23 @@ This wiki page explains how you can add the lab's calendar to your Office 365 Ou
 <details>
 <summary>Click to see details</summary>
 
-Open your Calendar in the desktop Outlook 365 application. Then from the `Home` menu click `+ Add ∨` and click `From Room List...`
+Open your Calendar in the desktop Outlook 365 application. Then from the `Home` menu click `...` then `+ Add ∨` and click `From Room List...`
 
-[[images/lab-reservations/desktop-add-from-room-list.png]]
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/22f0382b-5f2d-4998-9a34-4134464b7d6d)
 
-Then in the search bar enter `Zilverling-Room-2070` and make sure you have the correct address book selected: `All rooms`. Then press the arrow button to search: `→`
 
-[[images/lab-reservations/desktop-search-1.png]]
+Then in the search bar enter `Citadel-Room` and make sure you have the correct address book selected: `All rooms`. Then press the arrow button to search: `→`
 
-From the search results double-click on item `Zilverling-Room-2070 Interaction Lab` and it will be added to the selection field at the bottom of the screen. You can now click the `Ok` button.
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/bb3346c6-2b70-44d4-8eb6-4ebee45b40bf)
 
-[[images/lab-reservations/desktop-search-2.png]]
+The lab consists of multiple rooms `H104 , H106, H107, H109, T200`. These are indicated with XXXX.
+From the search results double-click on item `Citadel-Room-XXXX` and it will be added to the selection field at the bottom of the screen. You can now click the `Ok` button.
+
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/196299a8-df70-4331-a637-611dada94e7b)
 
 Finally, in your main Calendar window you can see the lab availability under `Shared Calendars`.
 
-[[images/lab-reservations/desktop-shared-calendars.png]]
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/59183cf6-5937-43ad-9df2-0a5ff32f3627)
 
 </details>
 
@@ -35,18 +37,20 @@ Finally, in your main Calendar window you can see the lab availability under `Sh
 
 Login to the [Outlook 365 Calendar](https://outlook.office.com/calendar/) with your University of Twente account. Then click on `Add Calendar`.
 
-[[images/lab-reservations/web-add-calendar.png]]
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/ce626b93-7526-47a2-9974-ebb0799cfdd7)
 
-Then select option `Add from directory` and search for `Zilverling-Room-2070`. The dropdown will automatically show the available calendars. Select option `Zilverling-Room-2070 Interaction Lab zilverling-room-2070@utwente.nl`.
+The lab consists of multiple rooms `H104 , H106, H107, H109, T200`. These are indicated with XXXX.
+Then select option `Add from directory` and select your account to search from, search for `Citadel-Room-XXXX`. The dropdown will automatically show the available calendars. Select option `Citadel-Room-XXXX  citadel-room-XXXX@utwente.nl`.
 
-[[images/lab-reservations/web-add-from-directory-1.png]]
+
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/2eec5941-c63b-49d5-9ee0-995d80369894)
 
 Optionally, you can change the folder to which this shared calendar will be added. Then press the `Add` button.
 
-[[images/lab-reservations/web-add-from-directory-2.png]]
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/df6f3a79-8299-4250-a884-fd2fabd34547)
 
 In your main Calendar window you can now see the lab availability by clicking the shared calendar.
 
-[[images/lab-reservations/web-finished.png]]
+![image](https://github.com/utwente-interaction-lab/interaction-lab/assets/64590885/bbb8c281-1c80-413a-afc4-1478a08077ec)
 
 </details>
