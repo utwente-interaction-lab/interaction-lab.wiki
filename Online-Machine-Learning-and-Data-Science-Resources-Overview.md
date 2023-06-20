@@ -2,7 +2,7 @@
 
 [[images/cloud-ml-ds/big-four.png]]
 
-As part of our interactive projects we often need to run Machine Learning or other Data Science models to detect and interpret human behaviour. While you can often do that on your own computer, on the [DSI cluster](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Working-with-the-DSI-computation-cluster), or through the University's [Virtual Research Environment](https://www.utwente.nl/en/service-portal/research-support/research-support-topics/it-facilities-for-research/virtual-research-environment-vre#virtual-research-environment) it can be helpful to use tools available on the various cloud computing platforms. The "big four" cloud platforms (IBM Watson, Microsoft Azure, Amazon Web Services, Google Cloud) each offer some specialized tools. The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not excessive but can act as a starting point for projects. 
+As part of our interactive projects we often need to run Machine Learning or other Data Science models to detect and interpret human behaviour. While you can often do that on your own computer, it can be helpful to use tools available on the various cloud computing platforms. The "big four" cloud platforms (IBM Watson, Microsoft Azure, Amazon Web Services, Google Cloud) each offer some specialized tools. The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not exhaustive but can act as a starting point for projects. 
 
 **Before you get started: before using external data processing tools make sure to get consent from your participants to send the data to that tool, also where possible do not gather, process or use PII. If you do use PII you must make a GRPD registration via the University. Note that audio/video recordings of people are also considered PII.**
 
@@ -13,7 +13,11 @@ When doing a study you must always [follow proper procedures](https://www.utwent
 
 If you [use or collect Personally Identifiable Information (PII)](https://www.utwente.nl/en/cyber-safety/privacy/gdpr/) in your project you must make a [GDPR registration](https://webapps.utwente.nl/dmp). Note that audio/video recordings of people are also considered PII.
 
-# To gain student access
+# Resources hosted at University of Twente
+
+The UT has several options for students and researchers for running and hosting your data science projects. Intensive compute tasks or machine learning / training workloads can be run on one of our [HPC clusters](https://hpc.wiki.utwente.nl/), most notable the [EEMCS DSI cluster](https://github.com/utwente-interaction-lab/interaction-lab/wiki/Working-with-the-DSI-computation-cluster). Dedicated (long-term) computing resources can be purchased through the [Virtual Research Environment](https://www.utwente.nl/en/service-portal/research-support/research-support-topics/it-facilities-for-research/virtual-research-environment-vre#virtual-research-environment). Finally, the [UT-JupyterLab](https://jupyter.wiki.utwente.nl/) can be used for creating and running Jupyter projects, though this is not intended for heavy compute loads.
+
+# To gain student access to cloud resources
  
 IBM Watson has student access via CAS Benelux and the IBM Academic Initiative. Go to [the IBM Academic Initiative](https://www.ibm.com/academic/home) and register with your UTwente email to get lite access. The [tutorials library](https://cloud.ibm.com/docs?tab=tutorials) and has many demos, use the filters on the side to narrow down the search.  From cloud.ibm.com --> catalog (in the upper bar, Right side) you can add services to your workspace. 
  
