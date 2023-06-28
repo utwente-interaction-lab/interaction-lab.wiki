@@ -1,4 +1,4 @@
-[[images/data-lockers/lockers.jpg]]
+<img width="300px" align="right" src="/utwente-interaction-lab/interaction-lab/wiki/images/data-lockers/lockers.jpg">
 
 The lockers are located in the HMI hallway. They are used for storing and long-term archiving of research data and consent forms for verification and replication purposes. Most projects have a designated locker that can only be opened by the main researcher(s). Archived data is stored securely for a predetermined period of time before it is destroyed.
 
