@@ -1,5 +1,5 @@
 # How to document a student/PHD project
-Below is the standard format for how students and professors should document their project for the interaction lab. The language currently used is Markdown, though this is subject to change. To get started request access from the github admin, once access has been gained create a new folder in the repository to start your Interaction lab documentation journey 
+Below is the standard format for how students and professors should document their project for the interaction lab. The language currently used is Markdown, though this is subject to change. To get started request access from the Github admin, once access has been granted, create a new folder in the repository to start your Interaction lab documentation journey. 
 
 Interaction-lab-eemcs@utwente.nl<div style="position: absolute; top: 0; right: 200;">
   <img width="50px" src="/images/Template/Interactionlab-Logo.png" alt="Interaction Lab Logo"/>
