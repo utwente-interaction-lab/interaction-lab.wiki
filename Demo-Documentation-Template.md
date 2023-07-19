@@ -38,5 +38,7 @@ List common issues and their solutions related to the demo.
     - **Solution**: Explain the solution.
  
 **Link to detailed documentation**
+
 **Credits**
+
 Interaction Lab footer 
