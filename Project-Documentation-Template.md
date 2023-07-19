@@ -85,7 +85,6 @@ Include proper IEEE format attribution for any resources used in the project, su
 
 ---
 
-Interaction Lab - [Website](https://example.com) <!-- Replace with the actual website URL -->
-Interaction-lab-eemcs@utwente.nl<div style="position: absolute; top: 0; right: 200;">
-  <img width="500px" src="/images/Template/Footer.png" alt="Interaction Lab Logo"/>
-</div>
+Interaction Lab - [Website](https://www.utwente.nl/en/eemcs/facilities/interaction-lab/) <!-- Replace with the actual website URL -->
+Interaction-lab-eemcs@utwente.nl
+![](https://github.com/utwente-interaction-lab/interaction-lab/blob/master/wiki%20images/template/Footer.png)
