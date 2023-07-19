@@ -54,4 +54,4 @@ List common issues and their solutions related to the demo.
 
 **Credits**
 
-Interaction Lab footer 
+![](https://github.com/utwente-interaction-lab/interaction-lab/blob/master/wiki%20images/template/Footer.png)
