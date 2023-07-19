@@ -9,7 +9,7 @@ Below is the standard format for how students and professors should document the
 
 
 
-## An example of what it should look like
+### An example of the documentation template
 
 
 Interaction-lab-eemcs@utwente.nl<div style="position: absolute; top: 0; right: 200;">
