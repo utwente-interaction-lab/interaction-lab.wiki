@@ -67,7 +67,7 @@ Wrap up the documentation with a summary of the project, its outcomes, and any f
 
 ## Attribution
 
-Include proper attribution for any resources used in the project, such as images, code snippets, and other assets.
+Include proper IEEE format attribution for any resources used in the project, such as images, code snippets, and other assets.
 
 - [Resource 1](https://example.com/resource1): Briefly describe the resource.
 - [Resource 2](https://example.com/resource2): Briefly describe the resource.
