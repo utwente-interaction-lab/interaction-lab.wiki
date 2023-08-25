@@ -4,13 +4,20 @@
 1. Create a Google Cloud Platform account via [this link](https://cloud.google.com/free/?utm_source=google&utm_medium=cpc&utm_campaign=emea-none-all-none-dr-sitelink-all-all-trial-e-gcp-1011340&utm_content=text-ad-none-any-DEV_c-CRE_495030366143-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20GCP%20~%20General%23v3-KWID_43700060393215878-kwd-26415313501-userloc_9103100&utm_term=KW_google%20cloud%20platform-ST_google%20cloud%20platform-NET_g-&gclid=CjwKCAjwqJSaBhBUEiwAg5W9py5abLoTojikKge43Y-9Prdj_Ulw04I8TYaCfhACuD50BC8mJPbDBhoCDAAQAvD_BwE&gclsrc=aw.ds).
 
 2. If you want to run DialogFlow locally (if not, you can skip this step), follow the next steps to set up authentication:
-A. Go to the Google Cloud console ([this link](https://console.cloud.google.com/))
-B. Set up a service account for your project. Navigate to 'IAM & Admin' > 'Service Accounts'
-C. Fill in the information, and set the role to 'owner'. Save the service account
-D. Click your service account link. If you cant find it, navigate to 'APIs & Services'> 'Credentials', scroll down to the tab 'Service Accounts' and click your service account link, or go to 'IAM & Admin'> 'Service Accounts'.
-E. Go to the tab 'Keys' and click 'Add key' > 'Create new key' and choose 'json'. 
-F. Click 'Create' and your download will start immediately. Save the .json file to your computer. **Keep your key private as it allows access to all your project files, without asking for an additional password!**
-G. Add to your python file: 
+
+    A. Go to the Google Cloud console ([this link](https://console.cloud.google.com/)).
+
+    B. Set up a service account for your project. Navigate to 'IAM & Admin' > 'Service Accounts'.
+    
+    C. Fill in the information, and set the role to 'owner'. Save the service account.
+
+    D. Click your service account link. If you cant find it, navigate to 'APIs & Services'> 'Credentials', scroll down to the tab 'Service Accounts' and click your service account link, or go to 'IAM & Admin'> 'Service Accounts'.
+
+    E. Go to the tab 'Keys' and click 'Add key' > 'Create new key' and choose 'json'. 
+
+    F. Click 'Create' and your download will start immediately. Save the .json file to your computer. **Keep your key private as it allows access to all your project files, without asking for an additional password!**.
+
+    G. Add to your python file: 
 ```Python
 import os
 from google.cloud import dialogflow
