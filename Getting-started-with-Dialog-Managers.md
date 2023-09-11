@@ -45,6 +45,9 @@ https://cloud.google.com/dialogflow/es/docs/how/detect-intent-tts
 
 ## Getting started
 Follow the steps with Windows Powershell
+* Make sure you are running python 3.9. Newer did not seem to work, a older version might work.
+* For windows to be able to run batch files and run the activate command make sure "Change execution policy to allow local PowerShell scripts to run
+without signing. Require signing for remote scripts." is enabled
 * In an empty folder, run: `python -m venv ./venv`
 * Activate the venv: `.\venv\Scripts\activate`
 * Install Rasa: `pip install rasa`
