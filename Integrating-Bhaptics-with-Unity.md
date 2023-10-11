@@ -35,7 +35,9 @@ Below are steps on how to install and integrate the bhaptics tactile vibration S
 ## Send Haptic Feedback
 
 To send haptic feedback call:
+```
 BhapticsManager.instance.SubmitRegistered("HapticKey", position, intensity);
+```
 
 ## Conclusion
 
