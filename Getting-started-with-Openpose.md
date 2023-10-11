@@ -62,3 +62,15 @@ public class OpenPoseExample : MonoBehaviour
         Debug.Log($"Pose Confidence: {poseData.PoseConfidence}");
     }
 }
+
+4. In the Update method, we get the current pose data from the OpenPoseReceiver component and print it to the console.
+
+### Testing OpenPose
+
+1.In the Unity editor, select the OpenPoseReceiver object and click on the Test button in the Inspector window.
+Follow the on-screen instructions to test the OpenPose camera.
+
+2.That's it! You have now successfully integrated OpenPose into your Unity project and can use it to track the positions and orientations of objects in 3D space.
+
+
+
