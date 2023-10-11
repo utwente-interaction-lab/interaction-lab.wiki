@@ -62,6 +62,7 @@ public class OpenPoseExample : MonoBehaviour
         Debug.Log($"Pose Confidence: {poseData.PoseConfidence}");
     }
 }
+```
 
 4. In the Update method, we get the current pose data from the OpenPoseReceiver component and print it to the console.
 
