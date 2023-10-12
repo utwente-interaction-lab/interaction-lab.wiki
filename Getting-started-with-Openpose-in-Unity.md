@@ -9,10 +9,12 @@
 
 ### Installing OpenPose SDK
 
-1. Download the OpenPose SDK from the official website [here](https://github.com/CMU-Perceptual-Computing-Lab/openpose_unity_plugin) and extract the contents of the zip file to a folder on your computer.
+1. Download the OpenPose ZIP from the official website [here](https://github.com/CMU-Perceptual-Computing-Lab/openpose_unity_plugin) and extract the contents of the zip file to a folder on your computer.
 2. Open Unity and create a new project.
 3. In the Unity editor, go to **Assets** > **Import Package** > **Custom Package** and select the OpenPose SDK folder that you extracted earlier.
 4. Click **Import** to import the OpenPose SDK into your Unity project.
+
+Additionally in the ZIP there is a demo project, such that you can better understand how open pose works with unity
 
 ### Configuring OpenPose
 
