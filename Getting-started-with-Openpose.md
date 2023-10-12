@@ -3,6 +3,7 @@
 ### Requirements
 
 - Unity 2019.4 or later
+- A 3D scene 
 - OpenPose SDK (available for Windows, Mac, and Linux)
 - A computer with a webcam or a smartphone with a camera
 
