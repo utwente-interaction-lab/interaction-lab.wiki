@@ -8,7 +8,7 @@ The NAO robot is programmed through a graphical editor "Choregraphe", which also
 
 # Installing Choregraphe
 
-Go to the main documentation page for NAO and go to the download page for your operating system: [https://developer.softbankrobotics.com/nao6](https://developer.softbankrobotics.com/nao6)
+Go to the main documentation page for NAO and go to the download page for your operating system: [https://www.aldebaran.com/en/support/nao-6/downloads-softwares](https://www.aldebaran.com/en/support/nao-6/downloads-softwares)
 
 [[images/nao/download.png]]
 
