@@ -54,12 +54,13 @@ The robot is based on the [EyePi](https://edwindertien.nl/animatronics/eyepi/)
 * Connect the **_USB cable_** to any USB power source (Laptop, power brick, powerbank, etc.).
 * We’ll still need some files to play. Put a few **_MP3 files_** onto the micro-SD card and put the micro-SD into the MP3 module. You can create your own audio files, by recording them yourself or using e.g. https://ttsmp3.com/. The latter should be a bit quicker for now
 
-* Next, we’ll need to install the Grove MP3 library. To do this, download the library from https://github.com/guitarmasaki/Grove_Serial_MP3_Player_V2.0 and install this (unpack and put the folder in your Arduino Sketchbook/libraries folder) The structure should be like 
+* Next, we’ll need to install the Grove MP3 library. To do this, download the library from https://github.com/guitarmasaki/Grove_Serial_MP3_Player_V2.0 and install this (unpack and put the folder in your Arduino Sketchbook/libraries folder) The structure should be like the following. Make sure to restart Arduino after copying the library, it needs to plow through all associated directories to find libraries it can use...
 
 ``` 
 Arduinosketchbook\libraries\Seeed_Serial_MP3_Player
                                                    \examples
                                                    \src
+                                                   Readme.md
 ```
 
 
