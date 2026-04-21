@@ -54,7 +54,7 @@ The robot is based on the [EyePi](https://edwindertien.nl/animatronics/eyepi/)
 * Connect the **_USB cable_** to any USB power source (Laptop, power brick, powerbank, etc.).
 * We’ll still need some files to play. Put a few **_MP3 files_** onto the micro-SD card and put the micro-SD into the MP3 module. You can create your own audio files, by recording them yourself or using e.g. https://ttsmp3.com/. The latter should be a bit quicker for now
 
-* Next, we’ll need to install the Grove MP3 library. To do this, download the library from https://github.com/guitarmasaki/Grove_Serial_MP3_Player_V2.0 and install this (unpack and put the folder in your Arduino Sketchbook/libraries folder) The structure should be like the following. Make sure to restart Arduino after copying the library, it needs to plow through all associated directories to find libraries it can use...
+* Next, we’ll need to install the Grove MP3 library. Depending on the version of the audio board you have two different approaches. When you have the old version 2.0, you have to download the 2015 version of the library. To do this, download the library from https://github.com/guitarmasaki/Grove_Serial_MP3_Player_V2.0 and install this (unpack and put the folder in your Arduino Sketchbook/libraries folder) The structure should be like the following. Make sure to restart Arduino after copying the library, it needs to plow through all associated directories to find libraries it can use...
 
 ``` 
 Arduinosketchbook\libraries\Seeed_Serial_MP3_Player
@@ -63,10 +63,10 @@ Arduinosketchbook\libraries\Seeed_Serial_MP3_Player
                                                    Readme.md
 ```
 
+When you have a version 3.0 or 4.0, you have to download and install the library through the Arduino library manager. You might need to adjust the code below a bit (see the example code for your specific version) to use the correct functions. 
 
 
-
-Now run the following code:
+Now run the following code (for version 2.0, for version 3.0 and 4.0 you have to adjust the #include statement, see the pre-packaged library examples)
 
 ```cpp
 // Let's start by including the needed libraries
